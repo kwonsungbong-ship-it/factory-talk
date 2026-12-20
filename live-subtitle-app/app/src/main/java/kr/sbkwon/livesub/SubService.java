@@ -82,11 +82,18 @@ public class SubService extends Service implements Engine.Listener {
 
     @Override public int onStartCommand(Intent intent, int flags, int startId) {
         String a = intent != null ? intent.getAction() : null;
+        if (a == null) {
+            // 시스템이 서비스를 죽였다 되살린 경우(START_STICKY). 화면 투사 토큰은 복구가
+            // 안 되니 마이크 모드로 되살린다. (백그라운드 마이크 FGS 가 막히면 조용히 종료.)
+            try { begin(new Intent(this, SubService.class).setAction(A_START)); }
+            catch (Throwable t) { stopSelf(); }
+            return START_STICKY;
+        }
         if (A_START.equals(a)) begin(intent);
-        else if (A_STOP.equals(a)) { end(); }
+        else if (A_STOP.equals(a)) { end(); return START_NOT_STICKY; }
         else if (A_LOCK.equals(a)) { P.put(this, P.LOCK, !P.b(this, P.LOCK, false)); applyPrefs(); }
         else if (A_CLEAR.equals(a)) { if (engine != null) engine.clear(); }
-        return START_NOT_STICKY;
+        return START_STICKY;   // 죽으면 다시 켜지게
     }
 
     private void begin(Intent intent) {

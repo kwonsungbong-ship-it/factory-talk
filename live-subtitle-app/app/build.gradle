@@ -3,7 +3,9 @@ plugins {
 }
 
 def verCode = (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as Integer
-def geminiKey = (System.getenv('GEMINI_API_KEY') ?: '').replace('"', '')
+// 토큰 발급 함수 주소(비밀 아님)와 함수 호출용 공유 암호(저위험·교체 가능).
+def tokenUrl = (System.getenv('TOKEN_URL') ?: 'https://xzkpfuhknkkzdeucuweo.supabase.co/functions/v1/gemini-token').replace('"', '')
+def appSecret = (System.getenv('TOKEN_FN_SECRET') ?: '').replace('"', '')
 
 android {
     namespace 'kr.sbkwon.livesub'
@@ -15,7 +17,8 @@ android {
         targetSdk 34
         versionCode verCode
         versionName "1.0.${verCode}"
-        buildConfigField 'String', 'GEMINI_KEY', "\"${geminiKey}\""
+        buildConfigField 'String', 'TOKEN_URL', "\"${tokenUrl}\""
+        buildConfigField 'String', 'APP_SECRET', "\"${appSecret}\""
     }
 
     buildFeatures { buildConfig true }

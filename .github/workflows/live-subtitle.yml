@@ -25,7 +25,7 @@ jobs:
           if [ -n "$SIGNING_KEYSTORE_B64" ]; then echo "$SIGNING_KEYSTORE_B64" | base64 -d > app/sub.keystore; echo "signing: stable key"; else echo "signing: debug key"; fi
       - name: Build APK
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TOKEN_FN_SECRET: ${{ secrets.TOKEN_FN_SECRET }}
         run: |
           gradle assembleRelease --no-daemon --stacktrace
           cp app/build/outputs/apk/release/app-release.apk LiveSubtitle.apk

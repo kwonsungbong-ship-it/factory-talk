@@ -7,11 +7,10 @@ import android.content.SharedPreferences;
 public final class P {
     public static SharedPreferences p(Context c) { return c.getSharedPreferences("sub", Context.MODE_PRIVATE); }
 
+    /** 사용자가 직접 넣은 키 (없으면 "" → 서버에서 ephemeral token 을 받아 연결). */
     public static String key(Context c) {
-        String k = p(c).getString("key", "").trim();
-        return k.isEmpty() ? BuildConfig.GEMINI_KEY : k;
+        return p(c).getString("key", "").trim();
     }
-    public static boolean builtinKey() { String k = BuildConfig.GEMINI_KEY; return k.startsWith("AIza") || k.startsWith("AQ."); }
 
     public static int i(Context c, String k, int d) { return p(c).getInt(k, d); }
     public static boolean b(Context c, String k, boolean d) { return p(c).getBoolean(k, d); }

@@ -11,6 +11,7 @@ import android.media.projection.MediaProjectionManager;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.PowerManager;
 import android.provider.Settings;
 import android.text.Editable;
 import android.text.InputType;
@@ -140,10 +141,10 @@ public class MainActivity extends Activity {
         check(c3, "위치 고정 (자막을 눌러도 뒤 앱이 눌림)", P.LOCK, false);
 
         // 키
-        LinearLayout c4 = card("Gemini API 키");
+        LinearLayout c4 = card("Gemini API 키 (선택)");
         EditText key = new EditText(this);
         key.setText(P.s(this, "key", ""));
-        key.setHint(P.builtinKey() ? "비워두면 내장 키 사용" : "aistudio.google.com 에서 받은 키");
+        key.setHint("비워두면 서버가 토큰을 발급해요 (직접 키를 넣어도 됨)");
         key.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_PASSWORD);
         key.setTextColor(Color.WHITE); key.setHintTextColor(0xFF6B7585);
         key.addTextChangedListener(new TextWatcher() {
@@ -220,6 +221,17 @@ public class MainActivity extends Activity {
 
     private void applyLive() { if (SubService.I != null) SubService.I.applyPrefs(); }
 
+    /** 백그라운드에서 서비스가 안 죽게 배터리 최적화 예외를 한 번 요청. */
+    private void askBattery() {
+        if (Build.VERSION.SDK_INT < 23 || P.b(this, "asked_batt", false)) return;
+        PowerManager pm = (PowerManager) getSystemService(POWER_SERVICE);
+        if (pm == null || pm.isIgnoringBatteryOptimizations(getPackageName())) return;
+        P.put(this, "asked_batt", true);
+        try {
+            startActivity(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:" + getPackageName())));
+        } catch (Exception ignored) { }
+    }
+
     private void restartIfRunning() {
         if (SubService.running()) { SubService.send(this, SubService.A_STOP); startBtn.postDelayed(this::tryStart, 600); }
     }
@@ -248,7 +260,7 @@ public class MainActivity extends Activity {
             startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName())));
             return;
         }
-        if (P.key(this).isEmpty()) { Toast.makeText(this, "Gemini API 키를 입력해 주세요", Toast.LENGTH_LONG).show(); return; }
+        askBattery();
         String src = P.s(this, P.SOURCE, "mic");
         if (!"mic".equals(src) && Build.VERSION.SDK_INT >= 29) {
             MediaProjectionManager mpm = (MediaProjectionManager) getSystemService(MEDIA_PROJECTION_SERVICE);
