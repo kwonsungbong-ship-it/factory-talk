@@ -1,0 +1,1083 @@
+{
+ "generated_at": "2026-12-20T21:22:23.500672Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=LR1rkEj4CiQ",
+   "topic": "Chinese–Vietnamese conversation for shoe factory (part 2): shoe parts and structure terms",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Tiếng Trung giao tiếp chủ đề xí nghiệp giày dép - Phần 2: Sản xuất giày dép",
+   "language_of_video": "vi, zh",
+   "terms": [
+    {
+     "ko": "토 라스팅기 (앞압착기)",
+     "vi": "Máy gò mũi",
+     "zh": "前帮机",
+     "en": "toe lasting machine",
+     "ja": "トウラスティングマシン",
+     "evidence": "05:49",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 라스팅기 (뒤압착기)",
+     "vi": "Máy gò gót",
+     "zh": "后帮机",
+     "en": "heel lasting machine",
+     "ja": "ヒールラスティングマシン",
+     "evidence": "05:45",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "사이드 라스팅기 (허리압착기)",
+     "vi": "Máy gò eo",
+     "zh": "腰帮机",
+     "en": "waist lasting machine",
+     "ja": "サイドラスティングマシン",
+     "evidence": "05:41",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "압착기 (솔 압착기)",
+     "vi": "Máy ép đế",
+     "zh": "压底机",
+     "en": "sole attaching press machine",
+     "ja": "圧着機",
+     "evidence": "04:06",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "버핑기 (러핑기)",
+     "vi": "Máy mài thô",
+     "zh": "打粗机",
+     "en": "roughing machine",
+     "ja": "バフ掛け機",
+     "evidence": "07:14",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스키빙기 (피혁 피삭기)",
+     "vi": "Máy gọt da",
+     "zh": "削皮机",
+     "en": "leather skiving machine",
+     "ja": "革漉き機",
+     "evidence": "05:57",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "탈라스트기",
+     "vi": "Máy nhổ phom",
+     "zh": "拔楦头机",
+     "en": "delasting machine",
+     "ja": "脱型機",
+     "evidence": "07:41",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 대차",
+     "vi": "Xe phom",
+     "zh": "楦头车",
+     "en": "shoe last trolley",
+     "ja": "靴型台車",
+     "evidence": "12:27",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "절단 칼 (프레스 금형칼)",
+     "vi": "Dao chặt",
+     "zh": "斩刀",
+     "en": "cutting die",
+     "ja": "裁断刃 (抜型)",
+     "evidence": "11:48",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "건조로 (오븐)",
+     "vi": "Thùng sấy",
+     "zh": "烤箱",
+     "en": "drying oven",
+     "ja": "乾燥オーブン",
+     "evidence": "13:19",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "냉각 챔버 (냉각기)",
+     "vi": "Giàn lạnh",
+     "zh": "冷冻箱",
+     "en": "chilling chamber",
+     "ja": "冷却チャンバー",
+     "evidence": "12:13",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가황 가마",
+     "vi": "Giàn lưu hóa",
+     "zh": "加硫箱",
+     "en": "vulcanizing chamber",
+     "ja": "加硫釜",
+     "evidence": "12:08",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "처리제 (프라이머)",
+     "vi": "Chất xử lý",
+     "zh": "处理剂",
+     "en": "primer / treatment agent",
+     "ja": "処理剤 (プライマー)",
+     "evidence": "13:09",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아웃솔 처리제",
+     "vi": "Chất xử lý đế",
+     "zh": "大底处理剂",
+     "en": "outsole primer",
+     "ja": "アウトソール処理剤",
+     "evidence": "13:27",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "어퍼 처리제",
+     "vi": "Chất xử lý mặt giày",
+     "zh": "鞋面处理剂",
+     "en": "upper primer",
+     "ja": "アッパー処理剤",
+     "evidence": "13:33",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "핫멜트 접착제",
+     "vi": "Keo nóng chảy",
+     "zh": "热熔胶",
+     "en": "hot melt adhesive",
+     "ja": "ホットメルト接着剤",
+     "evidence": "11:57",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "솔 부착",
+     "vi": "Dán đế",
+     "zh": "贴底",
+     "en": "sole attaching",
+     "ja": "底貼り",
+     "evidence": "13:16",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "러핑 (버핑)",
+     "vi": "Làm thô",
+     "zh": "打粗",
+     "en": "roughing / buffing",
+     "ja": "バフ掛け",
+     "evidence": "13:45",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "뜀땀 (땀 건너뜀)",
+     "vi": "Bỏ mũi",
+     "zh": "掉针",
+     "en": "skipped stitch",
+     "ja": "目飛び",
+     "evidence": "14:31",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "땀수 (스티치 간격)",
+     "vi": "Mũi chỉ",
+     "zh": "针距",
+     "en": "stitch length / pitch",
+     "ja": "縫い目ピッチ",
+     "evidence": "11:19",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "선심 (토퍼프)",
+     "vi": "Pho mũi",
+     "zh": "前衬",
+     "en": "toe puff",
+     "ja": "先芯",
+     "evidence": "14:28",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "월형 (카운터)",
+     "vi": "Pho hậu",
+     "zh": "后衬",
+     "en": "heel counter",
+     "ja": "月型芯",
+     "evidence": "14:25",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "탑라인 (칼라)",
+     "vi": "Vành cổ",
+     "zh": "领口",
+     "en": "collar / topline",
+     "ja": "履き口",
+     "evidence": "14:22",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "풀스트랩 (풀탭)",
+     "vi": "Que cài",
+     "zh": "拉带",
+     "en": "pull strap / pull tab",
+     "ja": "プルストラップ",
+     "evidence": "14:19",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "컨베이어 벨트",
+     "vi": "Băng chuyền",
+     "zh": "输送带",
+     "en": "conveyor belt",
+     "ja": "コンベアベルト",
+     "evidence": "11:16",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "제조 지시서",
+     "vi": "Lệnh sản xuất",
+     "zh": "制令单",
+     "en": "production order",
+     "ja": "製造指示書",
+     "evidence": "09:32",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "패턴 보드 (종이 패턴)",
+     "vi": "Bản giấy",
+     "zh": "纸板",
+     "en": "paper pattern / cardboard",
+     "ja": "型紙",
+     "evidence": "09:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원자재 불출증",
+     "vi": "Phiếu lĩnh nguyên liệu",
+     "zh": "领料单",
+     "en": "material requisition form",
+     "ja": "出庫伝票",
+     "evidence": "09:40",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "타공 (펀칭)",
+     "vi": "Đột lỗ",
+     "zh": "冲孔",
+     "en": "punching / perforation",
+     "ja": "穴あけ (パンチング)",
+     "evidence": "12:17",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무줄 (탄성 밴드)",
+     "vi": "Dây chun",
+     "zh": "松紧带",
+     "en": "elastic band",
+     "ja": "ゴム紐 (エラスティックバンド)",
+     "evidence": "12:59",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "벨크로 (매직테이프)",
+     "vi": "Dán đai khuy",
+     "zh": "粘扣带",
+     "en": "hook and loop fastener / velcro",
+     "ja": "面ファスナー",
+     "evidence": "12:54",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검침기",
+     "vi": "Máy rà kim",
+     "zh": "验针机",
+     "en": "needle detector",
+     "ja": "検針機",
+     "evidence": "07:49",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스프레이 접착기",
+     "vi": "Máy phun keo",
+     "zh": "喷胶机",
+     "en": "spray cementing machine",
+     "ja": "スプレー糊付け機",
+     "evidence": "07:46",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유압 재단기 (클리커)",
+     "vi": "Máy chặt bàn thủy lực",
+     "zh": "平面式油压裁",
+     "en": "hydraulic clicking machine",
+     "ja": "油圧裁断機 (クリッカー)",
+     "evidence": "02:42",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "열성형기 (세팅기)",
+     "vi": "Máy định hình",
+     "zh": "定型机",
+     "en": "heat setting machine",
+     "ja": "熱成型機",
+     "evidence": "03:28",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "미드솔 (중창)",
+     "vi": "Đế giữa",
+     "zh": "中底",
+     "en": "midsole",
+     "ja": "ミッドソール",
+     "evidence": "11:22",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉제사 (재봉실)",
+     "vi": "Chỉ may",
+     "zh": "车线",
+     "en": "sewing thread",
+     "ja": "縫製糸",
+     "evidence": "11:25",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "동 몰드",
+     "vi": "Khuôn đồng",
+     "zh": "铜模",
+     "en": "copper mold / brass mold",
+     "ja": "銅金型",
+     "evidence": "11:45",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "위치 어긋남",
+     "vi": "Lệch",
+     "zh": "跑位",
+     "en": "misalignment / off-position",
+     "ja": "位置ズレ",
+     "evidence": "14:07",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수선 (재작업)",
+     "vi": "Sửa lại",
+     "zh": "重修",
+     "en": "rework / repair",
+     "ja": "手直し (リワーク)",
+     "evidence": "11:02",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 84.8
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XDZ0a0sX0UU",
+   "topic": "Anatomy of a running shoe: upper, midsole, outsole, heel counter and other parts",
+   "errors": [],
+   "video_title": "Anatomy of a Running Shoe: Upper, Midsole, Outsole and More!",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "갑피",
+     "vi": "quai giày",
+     "zh": "鞋面",
+     "en": "upper",
+     "ja": "アッパー",
+     "evidence": "02:36 \"The upper is the thing that sits on top of the midsole\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "중창",
+     "vi": "đế giữa",
+     "zh": "中底",
+     "en": "midsole",
+     "ja": "ミッドソール",
+     "evidence": "02:26 \"The midsole is the area where you find the foam and the cushion\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "겉창",
+     "vi": "đế ngoài",
+     "zh": "大底",
+     "en": "outsole",
+     "ja": "アウトソール",
+     "evidence": "02:14 \"you have the outsole which not every shoe has\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안창",
+     "vi": "lót giày",
+     "zh": "鞋垫",
+     "en": "insole",
+     "ja": "インソール",
+     "evidence": "02:44 \"This and the insole provide the most contact against the foot\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 카운터",
+     "vi": "pho gót",
+     "zh": "港宝",
+     "en": "heel counter",
+     "ja": "ヒールカウンター",
+     "evidence": "03:24 \"One of the most common things you'll hear about is a heel counter\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 칼라",
+     "vi": "cổ giày",
+     "zh": "鞋领",
+     "en": "heel collar",
+     "ja": "ヒールカラー",
+     "evidence": "04:08 \"The heel collar is the area up here\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "설포",
+     "vi": "lưỡi gà",
+     "zh": "鞋舌",
+     "en": "tongue",
+     "ja": "シュータン",
+     "evidence": "04:36 \"you're going to get up here into the tongue\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발끈",
+     "vi": "dây giày",
+     "zh": "鞋带",
+     "en": "laces",
+     "ja": "シューレース",
+     "evidence": "04:55 \"The laces are the things that you can tie and adjust\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "거싯",
+     "vi": "lưỡi gà liền",
+     "zh": "鞋舌翼",
+     "en": "gusseting",
+     "ja": "ガセット",
+     "evidence": "05:35 \"this thing called gusseting where the tongue is actually locked down\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오버레이",
+     "vi": "chi tiết ép phủ",
+     "zh": "补强片",
+     "en": "overlay",
+     "ja": "オーバーレイ",
+     "evidence": "06:05 \"a lot of these things called overlays... additional pieces on the outer part\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전족부",
+     "vi": "phần mũi bàn chân",
+     "zh": "前掌",
+     "en": "forefoot",
+     "ja": "前足部",
+     "evidence": "02:05 \"The front of the shoe is called the forefoot\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토박스",
+     "vi": "khoang mũi giày",
+     "zh": "鞋头空间",
+     "en": "toe box",
+     "ja": "トゥボックス",
+     "evidence": "06:38 \"and then you get the toe box\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "중족부",
+     "vi": "phần thân giữa",
+     "zh": "中足部",
+     "en": "midfoot",
+     "ja": "中足部",
+     "evidence": "02:02 \"The middle part of the shoe, this is called the midfoot\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 베벨",
+     "vi": "vát gót",
+     "zh": "后跟倒角",
+     "en": "heel bevel",
+     "ja": "ヒールベベル",
+     "evidence": "08:58 \"there's something called the bevel here... this is the upward curve\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "사이드월",
+     "vi": "thành đế bên",
+     "zh": "侧壁",
+     "en": "sidewalls",
+     "ja": "サイドウォール",
+     "evidence": "10:31 \"extensions of the midsole that come up around the foot... called sidewalls\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내측 지지대",
+     "vi": "trụ đỡ mặt trong",
+     "zh": "内侧支撑柱",
+     "en": "medial post",
+     "ja": "メディアルポスト",
+     "evidence": "11:21 \"there's something called a medial post\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "로커솔",
+     "vi": "đế bập bênh",
+     "zh": "滚动外底",
+     "en": "rocker sole",
+     "ja": "ロッカーソール",
+     "evidence": "13:06 \"outside of having a rockered sole\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 스프링",
+     "vi": "độ cong mũi giày",
+     "zh": "翘头度",
+     "en": "toe spring",
+     "ja": "トウスプリング",
+     "evidence": "14:33 \"This used to be called toe spring\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 드롭",
+     "vi": "chênh lệch gót-mũi",
+     "zh": "后跟前掌落差",
+     "en": "heel drop",
+     "ja": "ヒールドロップ",
+     "evidence": "16:21 \"Heel drop refers to the difference between the height of the heel and the height of the forefoot\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스택 하이트",
+     "vi": "độ dày đế",
+     "zh": "鞋底堆叠高度",
+     "en": "stack height",
+     "ja": "スタックハイト",
+     "evidence": "10:01 \"shoes that don't have a lot of stack height\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "솔 플레어",
+     "vi": "đế xòe",
+     "zh": "鞋底外扩",
+     "en": "sole flare",
+     "ja": "ソールフレア",
+     "evidence": "17:44 \"The amount that extends beyond the foot is called sole flare\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "러그",
+     "vi": "vấu đế",
+     "zh": "底纹凸耳",
+     "en": "lugs",
+     "ja": "ラグ",
+     "evidence": "01:44 \"trail shoes which have lugs on the bottom\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "플렉스 그루브",
+     "vi": "rãnh uốn gập",
+     "zh": "易折弯槽",
+     "en": "flex grooves",
+     "ja": "フレックスグルーブ",
+     "evidence": "14:18 \"you'll often see flex grooves and they should flex in this area\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "플레이트",
+     "vi": "tấm đệm trợ lực",
+     "zh": "推进板",
+     "en": "plate",
+     "ja": "プレート",
+     "evidence": "01:27 \"often times plates and stuff like that\"",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 79.2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=uuDvrVuLNco",
+   "topic": "Shoe anatomy: every part of a shoe explained with diagrams",
+   "errors": [],
+   "video_title": "Footwear Construction 101 - Parts of a sneaker and shoe assembly",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "갑피",
+     "vi": "thân trên giày",
+     "zh": "鞋面",
+     "en": "upper",
+     "ja": "アッパー",
+     "evidence": "01:32",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "겉창",
+     "vi": "đế ngoài",
+     "zh": "大底",
+     "en": "outsole",
+     "ja": "アウトソール",
+     "evidence": "01:32",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "중창",
+     "vi": "đế giữa",
+     "zh": "中底",
+     "en": "midsole",
+     "ja": "ミッドソール",
+     "evidence": "01:32",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트",
+     "vi": "phom giày",
+     "zh": "鞋楦",
+     "en": "last",
+     "ja": "靴型",
+     "evidence": "01:32",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "컵솔",
+     "vi": "đế cúp",
+     "zh": "盒式鞋底",
+     "en": "cupsole",
+     "ja": "カップソール",
+     "evidence": "02:20",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 팁",
+     "vi": "đầu mũi giày",
+     "zh": "鞋头",
+     "en": "toe tip",
+     "ja": "トゥキャップ",
+     "evidence": "03:39",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 스프링",
+     "vi": "độ cong mũi giày",
+     "zh": "翘头高度",
+     "en": "toe spring",
+     "ja": "トウスプリング",
+     "evidence": "03:45",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "뱀프",
+     "vi": "mui giày",
+     "zh": "鞋盖",
+     "en": "vamp",
+     "ja": "ヴァンプ",
+     "evidence": "04:13",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "머드가드",
+     "vi": "viền chắn bùn",
+     "zh": "包头挡泥片",
+     "en": "mudguard",
+     "ja": "マッドガード",
+     "evidence": "04:26",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "컬러 브레이크",
+     "vi": "đường ranh giới màu",
+     "zh": "分色线",
+     "en": "color break",
+     "ja": "カラーブレーク",
+     "evidence": "04:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "파팅 라인",
+     "vi": "đường phân khuôn",
+     "zh": "合模分型线",
+     "en": "parting line",
+     "ja": "パーティングライン",
+     "evidence": "04:50",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "채널 스티치",
+     "vi": "đường may rãnh đế",
+     "zh": "开槽车缝线",
+     "en": "channel stitch",
+     "ja": "チャネルステッチ",
+     "evidence": "05:14",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "탑라인",
+     "vi": "đường mép cổ giày",
+     "zh": "鞋口线",
+     "en": "topline",
+     "ja": "トップライン",
+     "evidence": "05:22",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쓰로트",
+     "vi": "họng giày",
+     "zh": "鞋喉",
+     "en": "throat",
+     "ja": "スロート",
+     "evidence": "05:37",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "롤드 에지",
+     "vi": "mép gấp cuốn",
+     "zh": "折边",
+     "en": "rolled edge",
+     "ja": "折り込み端",
+     "evidence": "05:58",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아이레이",
+     "vi": "nẹp lỗ xỏ dây",
+     "zh": "鞋眼片",
+     "en": "eyestay",
+     "ja": "アイステイ",
+     "evidence": "06:06",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아일렛 홀",
+     "vi": "lỗ xỏ dây giày",
+     "zh": "鞋眼孔",
+     "en": "eyelet hole",
+     "ja": "アイレット穴",
+     "evidence": "06:00",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쿼터 패널",
+     "vi": "má hông giày",
+     "zh": "鞋帮侧片",
+     "en": "quarter panel",
+     "ja": "クォーターパネル",
+     "evidence": "06:33",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "언더레이",
+     "vi": "chi tiết lót dưới",
+     "zh": "底层片",
+     "en": "underlay",
+     "ja": "アンダーレイ",
+     "evidence": "06:48",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오버레이",
+     "vi": "chi tiết đắp trên",
+     "zh": "面层贴片",
+     "en": "overlay",
+     "ja": "オーバーレイ",
+     "evidence": "06:27",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "바인딩 에지",
+     "vi": "viền bọc mép",
+     "zh": "包边",
+     "en": "binding edge",
+     "ja": "バインディングエッジ",
+     "evidence": "07:14",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "설포",
+     "vi": "lưỡi gà",
+     "zh": "鞋舌",
+     "en": "tongue",
+     "ja": "シュータン",
+     "evidence": "07:16",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "도메",
+     "vi": "lại mũi chỉ",
+     "zh": "倒针回针",
+     "en": "back stitching",
+     "ja": "返し縫い",
+     "evidence": "07:37",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "배색 스티치",
+     "vi": "đường may chỉ phối màu",
+     "zh": "配色车缝线",
+     "en": "contrast color stitching",
+     "ja": "配色ステッチ",
+     "evidence": "07:54",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "단침 스티치선",
+     "vi": "đường may một kim",
+     "zh": "单针车线",
+     "en": "single needle stitch line",
+     "ja": "一本針ステッチ",
+     "evidence": "08:06",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쌍침 스티치선",
+     "vi": "đường may hai kim",
+     "zh": "双针车线",
+     "en": "double needle stitch line",
+     "ja": "二本針ステッチ",
+     "evidence": "08:06",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "엠보싱 로고",
+     "vi": "logo dập nổi",
+     "zh": "压花标志",
+     "en": "emboss logo",
+     "ja": "エンボスロゴ",
+     "evidence": "08:24",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "칼라",
+     "vi": "cổ giày",
+     "zh": "鞋领",
+     "en": "top collar",
+     "ja": "トップカラー",
+     "evidence": "08:31",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "월형",
+     "vi": "pho gót",
+     "zh": "后套港宝",
+     "en": "heel counter",
+     "ja": "ヒールカウンター",
+     "evidence": "08:35",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스트로벨 제법",
+     "vi": "gò Strobel",
+     "zh": "斯脱贝尔拉帮",
+     "en": "Strobel lasting",
+     "ja": "ストロベル製法",
+     "evidence": "08:58",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보드 라스팅",
+     "vi": "gò đế lót cứng",
+     "zh": "中底板拉帮",
+     "en": "board lasting",
+     "ja": "ボードラスティング",
+     "evidence": "09:34",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "트레드 패턴",
+     "vi": "hoa văn mặt đế",
+     "zh": "大底花纹",
+     "en": "outsole tread pattern",
+     "ja": "トレッドパターン",
+     "evidence": "10:18",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아웃솔 웹",
+     "vi": "màng đế cao su",
+     "zh": "大底连结底胶",
+     "en": "outsole web",
+     "ja": "アウトソールウェブ",
+     "evidence": "10:25",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "컬러 댐",
+     "vi": "gờ ngăn màu cao su",
+     "zh": "阻胶槽",
+     "en": "color dam",
+     "ja": "カラーダム",
+     "evidence": "10:42",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "산 에칭 부식가공",
+     "vi": "ăn mòn axit tạo nhám khuôn",
+     "zh": "酸洗咬花",
+     "en": "acid etching",
+     "ja": "エッチング加工",
+     "evidence": "11:20",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "벌커나이징",
+     "vi": "lưu hóa",
+     "zh": "硫化",
+     "en": "vulcanizing",
+     "ja": "加硫",
+     "evidence": "11:51",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "폭싱 테이프",
+     "vi": "dây viền cao su foxing",
+     "zh": "围条",
+     "en": "foxing tape",
+     "ja": "フォクシングテープ",
+     "evidence": "12:03",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내측",
+     "vi": "phía trong giày",
+     "zh": "内腰",
+     "en": "medial side",
+     "ja": "内側",
+     "evidence": "12:19",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외측",
+     "vi": "phía ngoài giày",
+     "zh": "外腰",
+     "en": "lateral side",
+     "ja": "外側",
+     "evidence": "12:19",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔",
+     "vi": "lót giày",
+     "zh": "鞋垫",
+     "en": "sock liner",
+     "ja": "インソール",
+     "evidence": "13:28",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 93.9
+  }
+ ]
+}
