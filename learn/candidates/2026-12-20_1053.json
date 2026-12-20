@@ -1,0 +1,662 @@
+{
+ "generated_at": "2026-12-20T10:48:25.960524Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=OW2oK-5xseQ",
+   "topic": "Korean phrases for factory workers (instructions, safety, daily work talk)",
+   "errors": [],
+   "video_title": "Korean Expressions for Factory Workers and Production Floor",
+   "language_of_video": "ko",
+   "terms": [
+    {
+     "ko": "안전모",
+     "vi": "mũ bảo hộ",
+     "zh": "安全帽",
+     "en": "safety helmet",
+     "ja": "安全ヘルメット",
+     "evidence": "02:42 안전모를 꼭 착용하세요",
+     "confusable": "안전화",
+     "confidence": "high"
+    },
+    {
+     "ko": "보호안경",
+     "vi": "kính bảo hộ",
+     "zh": "护目镜",
+     "en": "safety goggles",
+     "ja": "保護メガネ",
+     "evidence": "03:02 보호안경을 쓰세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정전기",
+     "vi": "tĩnh điện",
+     "zh": "静电",
+     "en": "static electricity",
+     "ja": "静電気",
+     "evidence": "03:44 정전기 주의하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고온 주의",
+     "vi": "chú ý nhiệt độ cao",
+     "zh": "注意高温",
+     "en": "caution high temperature",
+     "ja": "高温注意",
+     "evidence": "03:54 고온에 주의하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전원 끄기",
+     "vi": "tắt nguồn",
+     "zh": "关电源",
+     "en": "turn off the power",
+     "ja": "電源を切る",
+     "evidence": "04:13 전원을 꺼 주세요",
+     "confusable": "전원 켜기",
+     "confidence": "high"
+    },
+    {
+     "ko": "비상벨",
+     "vi": "chuông báo động khẩn cấp",
+     "zh": "紧急警报铃",
+     "en": "emergency bell",
+     "ja": "非常ベル",
+     "evidence": "04:22 비상벨은 여기 있어요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화기",
+     "vi": "bình chữa cháy",
+     "zh": "灭火器",
+     "en": "fire extinguisher",
+     "ja": "消火器",
+     "evidence": "04:32 소화기는 이쪽에 있어요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "구급상자",
+     "vi": "hộp sơ cứu",
+     "zh": "急救箱",
+     "en": "first aid kit",
+     "ja": "救急箱",
+     "evidence": "05:00 구급상자를 주세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조립",
+     "vi": "lắp ráp",
+     "zh": "组装",
+     "en": "assemble",
+     "ja": "組み立て",
+     "evidence": "05:48 조립하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "포장",
+     "vi": "đóng gói",
+     "zh": "包装",
+     "en": "pack",
+     "ja": "包装",
+     "evidence": "05:57 포장하세요",
+     "confusable": "보장",
+     "confidence": "high"
+    },
+    {
+     "ko": "정리",
+     "vi": "sắp xếp / chỉnh lý",
+     "zh": "整理",
+     "en": "organize / sort",
+     "ja": "整理",
+     "evidence": "06:05 정리하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "청소",
+     "vi": "vệ sinh / lau dọn",
+     "zh": "清扫",
+     "en": "clean up",
+     "ja": "清掃",
+     "evidence": "06:13 청소해 주세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라벨 붙이기",
+     "vi": "dán nhãn",
+     "zh": "贴标签",
+     "en": "put a label on",
+     "ja": "ラベル貼り",
+     "evidence": "06:22 라벨을 붙이세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검사",
+     "vi": "kiểm tra",
+     "zh": "检验 / 检查",
+     "en": "inspect",
+     "ja": "検査",
+     "evidence": "06:31 검사하세요",
+     "confusable": "검수",
+     "confidence": "high"
+    },
+    {
+     "ko": "수량 확인",
+     "vi": "kiểm tra số lượng",
+     "zh": "确认数量",
+     "en": "check quantity",
+     "ja": "数量確認",
+     "evidence": "06:40 수량을 확인하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "무게 재기",
+     "vi": "cân trọng lượng",
+     "zh": "称重",
+     "en": "weigh it",
+     "ja": "重量測定",
+     "evidence": "06:49 무게를 재세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "나사 고정",
+     "vi": "vặn ốc vít cố định",
+     "zh": "螺丝固定",
+     "en": "secure with screws",
+     "ja": "ネジ留め",
+     "evidence": "06:58 나사로 고정하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기계 재설정",
+     "vi": "cài đặt lại máy",
+     "zh": "重置机器",
+     "en": "reset the machine",
+     "ja": "機械リセット",
+     "evidence": "07:08 기계를 재설정하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전원 켜기",
+     "vi": "bật nguồn",
+     "zh": "开电源",
+     "en": "turn on the power",
+     "ja": "電源を入れる",
+     "evidence": "07:18 전원을 켜세요",
+     "confusable": "전원 끄기",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량",
+     "vi": "hàng lỗi / phế phẩm",
+     "zh": "不良品",
+     "en": "defective item",
+     "ja": "不良",
+     "evidence": "07:45 이건 불량이에요",
+     "confusable": "분량",
+     "confidence": "high"
+    },
+    {
+     "ko": "바코드 스캔",
+     "vi": "quét mã vạch",
+     "zh": "扫条形码",
+     "en": "scan barcode",
+     "ja": "バーコードスキャン",
+     "evidence": "07:55 바코드를 찍으세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업 지시",
+     "vi": "chỉ thị công việc",
+     "zh": "作业指示",
+     "en": "work instructions",
+     "ja": "作業指示",
+     "evidence": "08:04 지시대로 하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "드라이버",
+     "vi": "tua vít",
+     "zh": "螺丝刀",
+     "en": "screwdriver",
+     "ja": "ドライバー",
+     "evidence": "08:13 드라이버 주세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "망치",
+     "vi": "búa",
+     "zh": "铁锤",
+     "en": "hammer",
+     "ja": "ハンマー",
+     "evidence": "08:22 망치를 가져오세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스패너",
+     "vi": "cờ lê",
+     "zh": "扳手",
+     "en": "wrench / spanner",
+     "ja": "スパナ",
+     "evidence": "08:31 스패너 좀 빌려 주세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기계 고장",
+     "vi": "máy bị hỏng",
+     "zh": "机器故障",
+     "en": "machine breakdown",
+     "ja": "機械故障",
+     "evidence": "08:51 이 기계 고장 났어요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "장비 정지",
+     "vi": "thiết bị dừng hoạt động",
+     "zh": "设备停机",
+     "en": "equipment stopped",
+     "ja": "設備停止",
+     "evidence": "09:01 장비가 멈췄어요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수리",
+     "vi": "sửa chữa",
+     "zh": "修理",
+     "en": "repair",
+     "ja": "修理",
+     "evidence": "09:40 수리해야 해요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부품",
+     "vi": "linh kiện / phụ tùng",
+     "zh": "配件 / 零件",
+     "en": "spare part",
+     "ja": "部品",
+     "evidence": "09:49 새 부품이 필요해요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기름칠",
+     "vi": "tra dầu / bôi trơn",
+     "zh": "加润滑油",
+     "en": "oiling / lubrication",
+     "ja": "注油",
+     "evidence": "09:58 기름칠 해 주세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "센서",
+     "vi": "cảm biến",
+     "zh": "传感器",
+     "en": "sensor",
+     "ja": "センサー",
+     "evidence": "10:16 센서가 안 돼요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기준 확인",
+     "vi": "xác nhận tiêu chuẩn",
+     "zh": "确认标准",
+     "en": "verify standards",
+     "ja": "基準確認",
+     "evidence": "11:01 기준을 확인하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "합격",
+     "vi": "đạt chuẩn / đạt",
+     "zh": "合格",
+     "en": "pass / accepted",
+     "ja": "合格",
+     "evidence": "11:10 이건 합격이에요",
+     "confusable": "불합격",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량 분리",
+     "vi": "phân loại hàng lỗi riêng",
+     "zh": "不良品隔离",
+     "en": "separate defective items",
+     "ja": "不良分別",
+     "evidence": "11:19 불량은 따로 분리하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라인 정지",
+     "vi": "dừng chuyền sản xuất",
+     "zh": "停产线",
+     "en": "stop the line",
+     "ja": "ライン停止",
+     "evidence": "11:30 라인을 멈추세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수율",
+     "vi": "tỷ lệ thành phẩm",
+     "zh": "良品率 / 得率",
+     "en": "yield rate",
+     "ja": "歩留まり",
+     "evidence": "11:39 수율이 떨어졌어요",
+     "confusable": "수육",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산량",
+     "vi": "sản lượng",
+     "zh": "产量",
+     "en": "production volume",
+     "ja": "生産量",
+     "evidence": "11:49 생산량을 늘려야 해요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "품질 유지",
+     "vi": "duy trì chất lượng",
+     "zh": "保持品质",
+     "en": "maintain quality",
+     "ja": "品質維持",
+     "evidence": "11:59 품질을 유지하세요",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검수 완료",
+     "vi": "hoàn thành kiểm nghiệm",
+     "zh": "检验完毕",
+     "en": "inspection complete",
+     "ja": "検品完了",
+     "evidence": "12:28 검수 완료했습니다",
+     "confusable": "검사",
+     "confidence": "high"
+    },
+    {
+     "ko": "잔업",
+     "vi": "làm tăng ca",
+     "zh": "加班",
+     "en": "overtime work",
+     "ja": "残業",
+     "evidence": "13:25 잔업 있어요",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 144.9
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YWa_clb4XPY",
+   "topic": "Korean–Vietnamese factory machines and tools vocabulary",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "TỪ VỰNG MÁY MÓC CÔNG CỤ TIẾNG HÀN QUA TRANH ẢNH",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "장갑",
+     "vi": "bao tay",
+     "zh": "手套",
+     "en": "gloves",
+     "ja": "手袋",
+     "evidence": "00:12 장갑 - Bao tay",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전선",
+     "vi": "dây điện",
+     "zh": "电线",
+     "en": "electric wire",
+     "ja": "電線",
+     "evidence": "00:20 전선 - Dây điện",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "장화",
+     "vi": "ủng",
+     "zh": "胶鞋",
+     "en": "boots",
+     "ja": "長靴",
+     "evidence": "00:26 장화 - Ủng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업복",
+     "vi": "trang phục khi làm việc",
+     "zh": "工作服",
+     "en": "work clothes",
+     "ja": "作業服",
+     "evidence": "00:30 작업복 - Trang phục khi làm việc",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기계",
+     "vi": "máy móc",
+     "zh": "机械",
+     "en": "machine",
+     "ja": "機械",
+     "evidence": "00:39 기계 - Máy móc",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "미싱기",
+     "vi": "máy may",
+     "zh": "缝纫机",
+     "en": "sewing machine",
+     "ja": "ミシン",
+     "evidence": "00:43 미싱기 - Máy may",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "섬유기계",
+     "vi": "máy dệt",
+     "zh": "纺织机",
+     "en": "textile machine",
+     "ja": "繊維機械",
+     "evidence": "00:47 섬유기계 - Máy dệt",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "프레스",
+     "vi": "máy dập",
+     "zh": "冲压机",
+     "en": "press machine",
+     "ja": "プレス機",
+     "evidence": "00:53 프레스 - Máy dập",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "다리미",
+     "vi": "bàn ủi",
+     "zh": "熨斗",
+     "en": "iron",
+     "ja": "アイロン",
+     "evidence": "00:58 다리미 - Bàn ủi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쪽가위",
+     "vi": "kéo bấm",
+     "zh": "纱剪",
+     "en": "thread snips",
+     "ja": "糸切りばさみ",
+     "evidence": "01:03 쪽가위 - Kéo bấm",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재단기",
+     "vi": "máy cắt",
+     "zh": "裁剪机",
+     "en": "cutting machine",
+     "ja": "裁断機",
+     "evidence": "01:09 재단기 - Máy cắt",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "귀마개",
+     "vi": "bịt tai",
+     "zh": "耳塞",
+     "en": "earplugs",
+     "ja": "耳栓",
+     "evidence": "01:14 귀마개 - Bịt tai",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "지게차",
+     "vi": "xe nâng",
+     "zh": "叉车",
+     "en": "forklift",
+     "ja": "フォークリフト",
+     "evidence": "01:19 지게차 - Xe nâng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "망치",
+     "vi": "búa",
+     "zh": "锤子",
+     "en": "hammer",
+     "ja": "ハンマー",
+     "evidence": "01:26 망치 - Búa",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "나사",
+     "vi": "đinh ốc",
+     "zh": "螺丝",
+     "en": "screw",
+     "ja": "ネジ",
+     "evidence": "01:32 나사 - Đinh ốc",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자",
+     "vi": "thước",
+     "zh": "尺子",
+     "en": "ruler",
+     "ja": "定規",
+     "evidence": "01:36 자 - Thước",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전모",
+     "vi": "nón bảo hộ",
+     "zh": "安全帽",
+     "en": "safety helmet",
+     "ja": "安全ヘルメット",
+     "evidence": "01:44 안전모 - Nón bảo hộ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전화",
+     "vi": "giày bảo hộ",
+     "zh": "劳保鞋",
+     "en": "safety shoes",
+     "ja": "安全靴",
+     "evidence": "01:48 안전화 - Giày bảo hộ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보호구",
+     "vi": "dụng cụ bảo hộ",
+     "zh": "防护用具",
+     "en": "protective equipment",
+     "ja": "保護具",
+     "evidence": "01:59 보호구 - Dụng cụ bảo hộ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "손수레",
+     "vi": "xe kéo tay",
+     "zh": "独轮手推车",
+     "en": "hand cart",
+     "ja": "手押し車",
+     "evidence": "02:09 손수레 - Xe kéo tay",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스위치",
+     "vi": "công tắc",
+     "zh": "开关",
+     "en": "switch",
+     "ja": "スイッチ",
+     "evidence": "02:15 스위치 - Công tắc",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "용접기",
+     "vi": "máy hàn",
+     "zh": "电焊机",
+     "en": "welding machine",
+     "ja": "溶接機",
+     "evidence": "02:19 용접기 - Máy hàn",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화기",
+     "vi": "bình chữa cháy",
+     "zh": "灭火器",
+     "en": "fire extinguisher",
+     "ja": "消火器",
+     "evidence": "03:00 소화기 - Bình chữa cháy",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 42.8
+  }
+ ]
+}
