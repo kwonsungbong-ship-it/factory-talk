@@ -1,0 +1,25 @@
+{
+ "generated_at": "2026-12-20T10:41:06.850496Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=7_JLfsXmImI",
+   "topic": "Chinese–Vietnamese vocabulary of a shoe company (giày da)",
+   "error": "gemini-2.0-flash HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n "
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bzkq9sGi_JY",
+   "topic": "Chinese–Vietnamese daily phrases in a factory (rules, discipline, instructions)",
+   "error": "gemini-2.0-flash HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n "
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OW2oK-5xseQ",
+   "topic": "Korean phrases for factory workers (instructions, safety, daily work talk)",
+   "error": "gemini-2.0-flash HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n "
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YWa_clb4XPY",
+   "topic": "Korean–Vietnamese factory machines and tools vocabulary",
+   "error": "gemini-2.0-flash HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n "
+  }
+ ]
+}
