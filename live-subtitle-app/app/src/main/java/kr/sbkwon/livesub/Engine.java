@@ -157,7 +157,10 @@ public final class Engine {
             }
             if (token.isEmpty()) {
                 if (s.dead || !running) return;
-                status("토큰 발급 실패 — 인터넷/서버 확인 (설정에서 Gemini 키를 직접 넣어도 돼요)");
+                int code = Token.lastCode;
+                status(code == 429 ? "오늘 사용 한도에 도달했어요 — 내일 다시 쓰거나 설정에서 Gemini 키를 직접 넣어 주세요"
+                        : code == 401 ? "토큰 발급 거부(401) — 앱을 최신 버전으로 업데이트해 주세요"
+                        : "토큰 발급 실패 — 인터넷/서버 확인 (설정에서 Gemini 키를 직접 넣어도 돼요)");
                 MAIN.post(this::stop);
                 return;
             }
