@@ -1,0 +1,4 @@
+app/build/
+.gradle/
+app/sub.keystore
+LiveSubtitle.apk
