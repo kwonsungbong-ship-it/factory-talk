@@ -5,7 +5,7 @@
 import json, os, sys, time, urllib.request, urllib.error, datetime, re
 
 KEY = os.environ.get("GEMINI_API_KEY", "")
-MODELS = [m for m in os.environ.get("LEARN_MODELS", "gemini-3.8-flash,gemini-2.5-flash").split(",") if m]
+MODELS = [m for m in os.environ.get("LEARN_MODELS", "gemini-3.8-flash,gemini-flash-latest").split(",") if m]
 PROMPT = """You are building a glossary for a footwear (shoe) factory in Vietnam where Korean managers work with Vietnamese and Chinese staff.
 Watch this video (audio, on-screen text and description) and extract ONLY terms or short phrases that are actually spoken or shown in the video and that are used on a shoe / garment / rubber / adhesive production floor.
 Topic hint: {topic}
