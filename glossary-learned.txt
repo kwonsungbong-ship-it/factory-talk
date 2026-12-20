@@ -40,3 +40,19 @@
 지게차 = xe nâng = 叉车 = forklift = フォークリフト
 쪽가위 = kéo bấm chỉ = 纱剪 = thread snips = 糸切りばさみ
 재단기 = máy chặt (máy cắt) = 裁断机 = cutting press = 裁断機
+# 2026-12-21 신발 부위·구조 (유튜브: 러닝화 구조 해설 / 스니커즈 부위·제법 101 / 신발 공장 중국어 회화 2편)
+오버레이(덧댐 조각) = chi tiết đắp (miếng đắp) = 贴片 = overlay = オーバーレイ
+아일렛 스테이(아이스테이) = nẹp lỗ xỏ dây = 鞋眼片 = eyestay = アイステイ
+풀탭(뒤꿈치 고리) =  = 拉带 = pull tab / pull loop = プルタブ
+고무줄(고무 밴드) = dây chun (dây thun) = 松紧带 = elastic band = ゴムバンド
+폭싱 테이프(고무 띠) = viền cao su (foxing) = 围条 = foxing tape = フォクシングテープ
+컵솔 = đế cup = 杯底 = cupsole = カップソール
+파팅 라인(금형 분할선) = đường phân khuôn = 分模线 = parting line = パーティングライン
+러그(아웃솔 돌기) = gai đế (vấu đế) =  = lugs = ラグ
+플렉스 홈(굴곡 홈) = rãnh uốn =  = flex groove = フレックスグルーブ
+카본 플레이트 = tấm carbon = 碳板 = carbon plate = カーボンプレート
+전족부(앞발 부위) = phần trước bàn chân = 前掌 = forefoot = 前足部
+힐 드롭(앞뒤 높이차) = độ chênh gót mũi (drop) = 前后掌落差 = heel drop = ドロップ
+단침 / 쌍침 = may 1 kim / may 2 kim = 单针/双针 = single / double needle stitch = 一本針／二本針
+땀뜀(스킵) = bỏ mũi (nhảy mũi) = 跳针 = skipped stitch = 目飛び
+검침기 = máy rà kim = 验针机 = needle detector = 検針機
