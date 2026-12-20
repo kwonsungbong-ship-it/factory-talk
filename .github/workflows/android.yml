@@ -2,7 +2,7 @@ name: Build APK
 on:
   push:
     branches: [main]
-    paths-ignore: ['offline-dict/**', '.github/workflows/offline-dict.yml', 'glossary-learned.txt', 'learning-log.md', 'glass-talk/**']
+    paths-ignore: ['offline-dict/**', '.github/workflows/offline-dict.yml', 'glossary-learned.txt', 'learning-log.md', 'glass-talk/**', 'learn/**', 'tools-learn/**', '.github/workflows/learn-youtube.yml']
   workflow_dispatch:
 permissions:
   contents: write

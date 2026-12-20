@@ -1,0 +1,26 @@
+name: Learn from YouTube (Gemini)
+on:
+  push:
+    branches: [main]
+    paths: ['learn/queue.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: learn-youtube, cancel-in-progress: false }
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Analyze queued videos with Gemini
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: python3 tools-learn/learn_youtube.py
+      - name: Commit candidates
+        run: |
+          git config user.name "factory-talk-bot"
+          git config user.email "factory-talk-bot@users.noreply.github.com"
+          git add learn/candidates
+          git commit -m "learn: Gemini YouTube candidates" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
