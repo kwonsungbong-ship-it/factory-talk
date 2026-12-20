@@ -98,6 +98,11 @@ footer{border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inse
   <h2>사용 언어</h2>
   <p>켜진 언어끼리 서로 번역됩니다. 한국어는 항상 켜져 있어요. 선택은 이 폰에 저장됩니다.</p>
   <div class="langs" id="langs"></div>
+  <h2 style="margin-top:8px">음성인식 AI 교정</h2>
+  <p>인식된 문장을 용어 사전 기준으로 Gemini가 한 번 더 바로잡은 뒤 번역합니다 (잘못 들린 단어·성조·용어만 고침, 약 1초 추가).</p>
+  <label class="langs" style="display:block"><label><input type="checkbox" id="fixon"> 교정 사용</label></label>
+  <p id="lrninfo">자동 학습 용어: 불러오는 중…</p>
+  <div class="row"><button id="lrnup">학습 용어 지금 업데이트</button><button id="lrnshow">학습 용어 보기</button></div>
   <h2 style="margin-top:8px">AI 자연스러운 번역 (Gemini)</h2>
   <p>무료 키: <span class="mono">aistudio.google.com/apikey</span> 에서 발급 → 아래에 붙여넣기. 키는 이 폰에만 저장됩니다.</p>
   <input id="gkey" type="password" placeholder="AQ.... 또는 AIza... API 키" autocomplete="off">
@@ -538,7 +543,7 @@ GORE / BOA / 방수 / 발수 = GORE / BOA / chống thấm / chống thấm nư�
   async function gemini(text,src,targets){
     if(!gkey) throw new Error('API 키가 없어요 (⚙ 설정)');
     const model=await pickModel(false);
-    const prompt=`You translate spoken sentences in a footwear (shoe) factory in Vietnam between Korean, Vietnamese, Chinese, English and Japanese. Translate naturally as a factory coworker would say it: short, clear, polite workplace tone. Keep numbers, sizes, model names and dates exactly. Use this glossary when relevant; lines starting with # are section headers (Korean = Vietnamese = Chinese = English = Japanese; blanks allowed):\n${gloss}\n\nSource language: ${LNAME[src]}\nSource: ${text}\n\nTarget languages: ${targets.map(t=>t+'='+LNAME[t]).join(', ')}\nReturn ONLY JSON: {${targets.map(t=>'"'+t+'":"..."').join(',')}}`;
+    const prompt=`You translate spoken sentences in a footwear (shoe) factory in Vietnam between Korean, Vietnamese, Chinese, English and Japanese. Translate naturally as a factory coworker would say it: short, clear, polite workplace tone. Keep numbers, sizes, model names and dates exactly. Use this glossary when relevant; lines starting with # are section headers (Korean = Vietnamese = Chinese = English = Japanese; blanks allowed):\n${allGloss()}\n\nSource language: ${LNAME[src]}\nSource: ${text}\n\nTarget languages: ${targets.map(t=>t+'='+LNAME[t]).join(', ')}\nReturn ONLY JSON: {${targets.map(t=>'"'+t+'":"..."').join(',')}}`;
     const t0=Date.now();
     const r=await tfetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':gkey},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:0.2}})},45000);
     D('gen '+model+' '+((Date.now()-t0)/1000).toFixed(1)+'s status '+r.status);
@@ -652,6 +657,48 @@ GORE / BOA / 방수 / 발수 = GORE / BOA / chống thấm / chống thấm nư�
     live.textContent=''; live.classList.remove('on'); status.textContent='버튼을 누르고 말하세요';
   }
 
+
+  /* ===== 음성인식 AI 교정 + 매일 자동 학습 용어 ===== */
+  const LRN_URL='https://kwonsungbong-ship-it.github.io/factory-talk/glossary-learned.txt';
+  let useFix=true, learned='', lrnAt=0;
+  try{ useFix=localStorage.getItem('ft_fix')!=='0'; learned=localStorage.getItem('ft_learned')||''; lrnAt=+(localStorage.getItem('ft_learned_at')||0); }catch(e){}
+  function allGloss(){ return learned.trim()?gloss+'\n# 자동 학습 용어 (매일 업데이트)\n'+learned:gloss; }
+  function lrnCount(){ return learned.split('\n').filter(l=>l.includes('=')&&!l.trim().startsWith('#')).length; }
+  function lrnInfo(){ $('#lrninfo').textContent='자동 학습 용어: '+lrnCount()+'개'+(lrnAt?' (확인 '+new Date(lrnAt).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+')':''); }
+  async function lrnUpdate(force){
+    if(!force && Date.now()-lrnAt<6*3600e3) return;
+    const u=LRN_URL+'?t='+Date.now();
+    try{
+      let t='';
+      if(NHTTP){ const res=await withTimeout(NHTTP.request({url:u,method:'GET',responseType:'text',connectTimeout:12000,readTimeout:12000}),14000); if(res.status!==200) throw new Error('HTTP '+res.status); t=typeof res.data==='string'?res.data:''; }
+      else { const r=await withTimeout(fetch(u),14000); if(!r.ok) throw new Error('HTTP '+r.status); t=await r.text(); }
+      lrnAt=Date.now(); try{ localStorage.setItem('ft_learned_at',String(lrnAt)); }catch(e){}
+      if(t.includes('=')){ learned=t; try{ localStorage.setItem('ft_learned',learned); }catch(e){} }
+      D('learned '+lrnCount());
+    }catch(e){ D('learned err '+(e.message||e)); }
+    lrnInfo();
+  }
+  $('#fixon').checked=useFix;
+  $('#fixon').onchange=e=>{ useFix=e.target.checked; try{localStorage.setItem('ft_fix',useFix?'1':'0');}catch(x){} };
+  $('#lrnup').onclick=async()=>{ $('#lrninfo').textContent='업데이트 중…'; await lrnUpdate(true); };
+  $('#lrnshow').onclick=()=>{ const lines=learned.split('\n').filter(l=>l.trim()); $('#gloss').value=gloss; gmsg.textContent=lines.length?('학습 용어 '+lrnCount()+'개 — 아래 기록 창 맨 위에 표시했어요'):'아직 학습 용어가 없어요'; if(lines.length){ if(log.querySelector('.empty')) log.innerHTML=''; const d=document.createElement('div'); d.className='msg'; d.innerHTML='<p class="src"><small>자동 학습 용어</small></p><div style="white-space:pre-wrap;font-size:14px;line-height:1.6">'+esc(lines.join('\n'))+'</div>'; log.prepend(d); panel.hidden=true; log.scrollTop=0; } };
+  lrnInfo(); setTimeout(()=>lrnUpdate(false),1500);
+
+  async function fixText(text,lang){
+    if(!useFix||!gkey||text.trim().length<2) return text;
+    const model=await pickModel(false);
+    const prompt=`This is raw speech-recognition output in ${LNAME[lang]} from a footwear (shoe) factory in Vietnam. Correct ONLY words that were clearly misrecognized: wrong homophones, wrong Vietnamese tones/diacritics, wrong Chinese characters, garbled factory terms, numbers or model names. Use the glossary below (Korean = Vietnamese = Chinese = English = Japanese). Do NOT rephrase, translate, summarize, add punctuation-only changes or remove content. If the text already looks right, return it unchanged.\n\nGlossary:\n${allGloss()}\n\nText: ${text}\n\nReturn ONLY the corrected ${LNAME[lang]} text.`;
+    const t0=Date.now();
+    try{
+      const r=await tfetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':gkey},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:/2\.5/.test(model)?{temperature:0,thinkingConfig:{thinkingBudget:0}}:{temperature:0}})},9000);
+      if(!r.ok){ D('fix HTTP '+r.status); return text; }
+      const j=await r.json(); let out=(j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts||[]).map(p=>p.text||'').join('').trim();
+      out=out.replace(/^["'`“]+|["'`”]+$/g,'').trim();
+      D('fix '+((Date.now()-t0)/1000).toFixed(1)+'s');
+      if(!out||out.length>text.length*2+20) return text;
+      return out;
+    }catch(e){ D('fix err '+(e.message||e)); return text; }
+  }
   async function handle(lang,text){
     if(log.querySelector('.empty')) log.innerHTML='';
     const targets=Object.keys(ALL_LANG).filter(k=>active.includes(k)&&k!==lang);
@@ -674,6 +721,12 @@ GORE / BOA / 방수 / 발수 = GORE / BOA / chống thấm / chống thấm nư�
       }catch(err){ n.textContent='실패: '+(err.message||err); b.disabled=false; }
     };
     log.appendChild(card); log.scrollTop=log.scrollHeight;
+    if(useFix&&gkey){
+      const srcEl=card.querySelector('.src'); const note=document.createElement('small'); note.textContent='AI 교정 중…'; note.style.textTransform='none'; srcEl.appendChild(note);
+      const fixed=await fixText(text,lang);
+      if(fixed!==text){ const orig=text; text=fixed; srcEl.innerHTML=`<small>${LANG[lang].name} · AI 교정됨</small>${esc(text)}<small style="text-transform:none;text-decoration:line-through;margin-top:4px">${esc(orig)}</small>`; }
+      else note.remove();
+    }
     for(const t of targets){
       const row=card.querySelector(`.tr[data-t="${t}"]`), out=row.querySelector('.txt'), btn=row.querySelector('.play');
       try{
