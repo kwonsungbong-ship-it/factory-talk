@@ -37,14 +37,15 @@ def main():
     for line in lines:
         url, _, topic = [x.strip() for x in line.partition("|")]
         res = {"url": url, "topic": topic, "errors": []}
-        for m in MODELS:
+        for m in [x for x in MODELS for _ in range(3)]:
+            if "terms" in res: break
             try:
                 t0 = time.time()
                 res.update(call(m, url, topic or "shoe factory vocabulary"))
                 res["model"] = m; res["seconds"] = round(time.time() - t0, 1)
-                break
             except urllib.error.HTTPError as e:
                 res["errors"].append(f"{m} HTTP {e.code}: {e.read().decode()[:300]}")
+                if e.code in (429, 500, 503): time.sleep(30)
             except Exception as e:
                 res["errors"].append(f"{m} {type(e).__name__}: {e}"[:300])
         print(url, "->", len(res.get("terms", [])), "terms", res["errors"])

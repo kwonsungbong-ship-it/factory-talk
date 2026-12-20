@@ -1,2 +1,26 @@
 # Factory Talk 자동 학습 용어 — 매일 예약 작업이 유튜브·웹의 공장 현장 표현에서 새 용어를 찾아 추가합니다.
 # 형식: 한국어 = Tiếng Việt = 中文 = English = 日本語   (앱이 매일 자동으로 불러와 음성인식 교정·AI 번역에 사용)
+# 2026-12-20 안전·일상 업무 대화 (유튜브: 공장 중국어 회화 150문장 1편)
+야간 근무(야간조) = ca đêm = 夜班 = night shift = 夜勤
+퇴근 = tan ca = 下班 = finish work / clock off = 退勤
+잔업(야근) = tăng ca = 加班 = overtime = 残業
+잔업 수당 = lương tăng ca = 加班费 = overtime pay = 残業手当
+개수 임금(성과급) = lương tính theo sản phẩm = 计件工资 = piece-rate pay = 出来高払い
+출퇴근 카드 찍기 = quẹt thẻ (chấm công) = 打卡 = clock in / punch the card = タイムカードを押す
+지각 = đi trễ (đến muộn) = 迟到 = late = 遅刻
+공장 규율 = kỷ luật nhà máy = 工厂纪律 = factory rules = 工場規律
+연말 보너스(설 보너스) = thưởng Tết = 年终奖 = year-end bonus = 年末賞与
+공장장 = xưởng trưởng = 厂长 = factory manager = 工場長
+작업장(생산 현장) = phân xưởng = 车间 = workshop / shop floor = 作業場
+안전 주의 = chú ý an toàn = 注意安全 = be careful / safety first = 安全注意
+감전 = điện giật = 触电 = electric shock = 感電
+차단기(두꺼비집) = cầu dao (aptomat) = 电闸 = circuit breaker = ブレーカー
+원자재 = nguyên vật liệu = 原材料 = raw materials = 原材料
+기계 오일 = dầu máy = 机油 = machine oil = 機械油
+설비 정비(보전) = bảo dưỡng = 保养 = maintenance = メンテナンス
+스패너(렌치) = cờ lê = 扳手 = wrench / spanner = スパナ
+드라이버 = tua vít = 螺丝刀 = screwdriver = ドライバー
+# 2026-12-20 신발 자재·부위 (유튜브: 신발 회사 중국어 어휘)
+밑창 패턴(아웃솔 문양) = hoa văn đế giày = 鞋底纹 = outsole tread pattern = ソールパターン
+스웨이드 = da lộn = 反绒皮 = suede = スエード
+인조가죽 = da nhân tạo = 人造革 = artificial leather = 人工皮革
