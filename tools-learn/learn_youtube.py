@@ -5,7 +5,7 @@
 import json, os, sys, time, urllib.request, urllib.error, datetime, re
 
 KEY = os.environ.get("GEMINI_API_KEY", "")
-MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"]
+MODELS = [m for m in os.environ.get("LEARN_MODELS", "gemini-3.8-flash,gemini-2.5-flash").split(",") if m]
 PROMPT = """You are building a glossary for a footwear (shoe) factory in Vietnam where Korean managers work with Vietnamese and Chinese staff.
 Watch this video (audio, on-screen text and description) and extract ONLY terms or short phrases that are actually spoken or shown in the video and that are used on a shoe / garment / rubber / adhesive production floor.
 Topic hint: {topic}
@@ -36,7 +36,7 @@ def main():
     out = {"generated_at": datetime.datetime.utcnow().isoformat() + "Z", "videos": []}
     for line in lines:
         url, _, topic = [x.strip() for x in line.partition("|")]
-        res = {"url": url, "topic": topic}
+        res = {"url": url, "topic": topic, "errors": []}
         for m in MODELS:
             try:
                 t0 = time.time()
@@ -44,10 +44,10 @@ def main():
                 res["model"] = m; res["seconds"] = round(time.time() - t0, 1)
                 break
             except urllib.error.HTTPError as e:
-                res["error"] = f"{m} HTTP {e.code}: {e.read().decode()[:300]}"
+                res["errors"].append(f"{m} HTTP {e.code}: {e.read().decode()[:300]}")
             except Exception as e:
-                res["error"] = f"{m} {type(e).__name__}: {e}"[:300]
-        print(url, "->", len(res.get("terms", [])), "terms", res.get("error", ""))
+                res["errors"].append(f"{m} {type(e).__name__}: {e}"[:300])
+        print(url, "->", len(res.get("terms", [])), "terms", res["errors"])
         out["videos"].append(res)
     os.makedirs("learn/candidates", exist_ok=True)
     name = datetime.datetime.utcnow().strftime("%Y-%m-%d_%H%M") + ".json"

@@ -3,3 +3,4 @@ https://www.youtube.com/watch?v=7_JLfsXmImI | Chinese–Vietnamese vocabulary of
 https://www.youtube.com/watch?v=bzkq9sGi_JY | Chinese–Vietnamese daily phrases in a factory (rules, discipline, instructions)
 https://www.youtube.com/watch?v=OW2oK-5xseQ | Korean phrases for factory workers (instructions, safety, daily work talk)
 https://www.youtube.com/watch?v=YWa_clb4XPY | Korean–Vietnamese factory machines and tools vocabulary
+# rerun: model 3.8-flash
