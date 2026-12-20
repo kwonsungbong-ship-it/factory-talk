@@ -38,6 +38,7 @@ public class MainActivity extends Activity {
     private LinearLayout root;
     private Button startBtn;
     private TextView statusTv;
+    private TextView updateBar;
 
     private int dp(float v) { return (int) TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, getResources().getDisplayMetrics()); }
 
@@ -52,12 +53,34 @@ public class MainActivity extends Activity {
         sv.addView(root);
         setContentView(sv);
         build();
+        Updater.schedule(this);
+        // 시작할 때 새 버전 확인 (알림을 눌러 들어오면 바로 물어봄)
+        boolean fromNotif = getIntent() != null && getIntent().getBooleanExtra("update", false);
+        Updater.check(this, fromNotif, this::showUpdate);
+    }
+
+    @Override protected void onNewIntent(Intent i) {
+        super.onNewIntent(i);
+        if (i != null && i.getBooleanExtra("update", false)) Updater.check(this, true, this::askNow);
+    }
+
+    private boolean asked;
+
+    private void askNow(Updater.Rel rel) { asked = true; showUpdate(rel); Updater.ask(this, rel); }
+
+    /** 새 버전: 맨 위 띠를 보이고, 이번 실행에서 처음이면 대화상자도. */
+    private void showUpdate(Updater.Rel rel) {
+        updateBar.setText("⬆ 새 버전 " + rel.name() + " 이 있어요 — 눌러서 업데이트");
+        updateBar.setVisibility(View.VISIBLE);
+        updateBar.setOnClickListener(v -> Updater.ask(this, rel));
+        if (!asked) { asked = true; Updater.ask(this, rel); }
     }
 
     @Override protected void onResume() {
         super.onResume();
         SubService.onState = () -> runOnUiThread(this::updateState);
         updateState();
+        Updater.resume(this);
     }
 
     @Override protected void onPause() { super.onPause(); SubService.onState = null; }
@@ -87,6 +110,15 @@ public class MainActivity extends Activity {
     private void build() {
         root.addView(text("실시간 자막", 26, Color.WHITE, true));
         root.addView(text("Gemini 4 Live Translate · 한국어 기준 5개 언어", 13, 0xFF9AA4B2, false));
+
+        updateBar = text("", 15, Color.WHITE, true);
+        updateBar.setPadding(dp(14), dp(12), dp(14), dp(12));
+        GradientDrawable ug = new GradientDrawable(); ug.setColor(0xFF2E7D32); ug.setCornerRadius(dp(12));
+        updateBar.setBackground(ug);
+        LinearLayout.LayoutParams ul = new LinearLayout.LayoutParams(-1, -2); ul.topMargin = dp(12);
+        updateBar.setLayoutParams(ul);
+        updateBar.setVisibility(View.GONE);
+        root.addView(updateBar);
 
         LinearLayout c0 = card(null);
         statusTv = text("", 14, 0xFFCFD6E0, false);
@@ -154,6 +186,13 @@ public class MainActivity extends Activity {
         });
         c4.addView(key);
         c4.addView(text("자막을 끌어서 옮기고, 두 번 탭하면 지워져요. 알림에서 정지·위치 고정·지우기.", 12, 0xFF9AA4B2, false));
+
+        // 버전 · 업데이트 확인
+        TextView ver = text("버전 1.0." + Updater.current() + "  ·  업데이트 확인", 13, 0xFF7FA8F8, false);
+        ver.setPadding(0, dp(18), 0, dp(4));
+        ver.setGravity(android.view.Gravity.CENTER_HORIZONTAL);
+        ver.setOnClickListener(v -> Updater.check(this, true, this::askNow));
+        root.addView(ver);
     }
 
     private RadioButton radio(String label) {
