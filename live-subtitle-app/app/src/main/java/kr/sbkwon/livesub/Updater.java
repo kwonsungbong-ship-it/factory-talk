@@ -100,14 +100,18 @@ final class Updater {
     }
 
     // ---------- 하루 한 번 백그라운드 확인 → 알림 ----------
+    /** 실패해도 앱은 계속 — 업데이트 알림만 빠진다. 재부팅 땐 앱을 열 때 다시 등록. */
     static void schedule(Context c) {
-        JobScheduler js = c.getSystemService(JobScheduler.class);
-        if (js == null || js.getPendingJob(JOB_ID) != null) return;
-        js.schedule(new JobInfo.Builder(JOB_ID, new ComponentName(c, UpdateJob.class))
-                .setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY)
-                .setPeriodic(TimeUnit.HOURS.toMillis(24))
-                .setPersisted(true)
-                .build());
+        try {
+            JobScheduler js = c.getSystemService(JobScheduler.class);
+            if (js == null || js.getPendingJob(JOB_ID) != null) return;
+            js.schedule(new JobInfo.Builder(JOB_ID, new ComponentName(c, UpdateJob.class))
+                    .setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY)
+                    .setPeriodic(TimeUnit.HOURS.toMillis(24))
+                    .build());
+        } catch (Throwable e) {
+            P.put(c, "update_err", "schedule: " + e);
+        }
     }
 
     /** 새 버전 알림 (같은 버전은 한 번만). */
@@ -136,11 +140,14 @@ final class Updater {
     /** 확인해서 새 버전이 있으면 found 를 메인 스레드에서 부른다. manual 이면 '최신' / '확인 실패' 도 알려 준다. */
     static void check(Activity a, boolean manual, Found found) {
         new Thread(() -> {
-            Rel rel = latest();
+            Rel rel;
+            try { rel = latest(); } catch (Throwable e) { rel = null; }
+            final Rel fr = rel;
             MAIN.post(() -> {
+                Rel rel2 = fr;
                 if (a.isFinishing()) return;
-                if (rel == null) { if (manual) Toast.makeText(a, "업데이트 확인 실패 — 인터넷 확인", Toast.LENGTH_SHORT).show(); return; }
-                if (rel.code > current()) found.on(rel);
+                if (rel2 == null) { if (manual) Toast.makeText(a, "업데이트 확인 실패 — 인터넷 확인", Toast.LENGTH_SHORT).show(); return; }
+                if (rel2.code > current()) { try { found.on(rel2); } catch (Throwable ignored) { } }
                 else if (manual) Toast.makeText(a, "최신 버전이에요 (1.0." + current() + ")", Toast.LENGTH_SHORT).show();
             });
         }, "update-check").start();

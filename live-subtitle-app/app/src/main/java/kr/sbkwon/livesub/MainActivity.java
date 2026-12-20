@@ -53,10 +53,36 @@ public class MainActivity extends Activity {
         sv.addView(root);
         setContentView(sv);
         build();
-        Updater.schedule(this);
-        // 시작할 때 새 버전 확인 (알림을 눌러 들어오면 바로 물어봄)
-        boolean fromNotif = getIntent() != null && getIntent().getBooleanExtra("update", false);
-        Updater.check(this, fromNotif, this::showUpdate);
+        showLastCrash();
+        // 업데이트 확인은 앱 시작을 절대 막지 않게 통째로 보호
+        try {
+            Updater.schedule(this);
+            boolean fromNotif = getIntent() != null && getIntent().getBooleanExtra("update", false);
+            Updater.check(this, fromNotif, this::showUpdate);
+        } catch (Throwable e) {
+            P.put(this, "update_err", "start: " + e);
+        }
+    }
+
+    /** 지난번에 앱이 죽었으면 오류 내용을 보여 주고 지운다(복사해서 보내 주면 원인 찾기 쉬움). */
+    private void showLastCrash() {
+        final String c = P.s(this, "last_crash", "");
+        if (c.isEmpty()) return;
+        P.p(this).edit().remove("last_crash").apply();
+        TextView tv = text(c, 11, 0xFFDDDDDD, false);
+        tv.setTextIsSelectable(true);
+        int p = dp(16); tv.setPadding(p, p, p, p);
+        ScrollView sc = new ScrollView(this); sc.addView(tv);
+        new android.app.AlertDialog.Builder(this)
+                .setTitle("지난번에 앱이 멈췄어요 — 오류 내용")
+                .setView(sc)
+                .setPositiveButton("복사", (d, w) -> {
+                    android.content.ClipboardManager cm = getSystemService(android.content.ClipboardManager.class);
+                    if (cm != null) cm.setPrimaryClip(android.content.ClipData.newPlainText("crash", c));
+                    Toast.makeText(this, "복사했어요", Toast.LENGTH_SHORT).show();
+                })
+                .setNegativeButton("닫기", null)
+                .show();
     }
 
     @Override protected void onNewIntent(Intent i) {
@@ -80,7 +106,7 @@ public class MainActivity extends Activity {
         super.onResume();
         SubService.onState = () -> runOnUiThread(this::updateState);
         updateState();
-        Updater.resume(this);
+        try { Updater.resume(this); } catch (Throwable ignored) { }
     }
 
     @Override protected void onPause() { super.onPause(); SubService.onState = null; }
