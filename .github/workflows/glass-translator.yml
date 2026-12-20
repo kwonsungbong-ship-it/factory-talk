@@ -1,0 +1,25 @@
+name: Publish Glass Translator APK
+# APK 는 PC 에서 서명까지 끝낸 것을 올린다(서명 키는 저장소에 두지 않음).
+# glass-translator-release/ 가 바뀌면 그 APK 를 glasstr-v1.0.<versionCode> 배포본으로 낸다.
+# 폰 앱(안경 번역기)이 이 배포본을 찾아 업데이트 알림을 띄운다.
+on:
+  push:
+    branches: [main]
+    paths: ['glass-translator-release/**', '.github/workflows/glass-translator.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        working-directory: glass-translator-release
+        run: |
+          VC=$(tr -dc '0-9' < version.txt)
+          TAG="glasstr-v1.0.$VC"
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "already published: $TAG"; exit 0; fi
+          gh release create "$TAG" GlassTranslator.apk --title "안경 번역기 $TAG" --latest=false \
+            --notes "MIJIA 오디오 안경용 실시간 통역 안드로이드 APK (안드로이드 8 이상). 앱 안 업데이트로 받습니다."
