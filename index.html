@@ -26,7 +26,10 @@ header{display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
 header h1{font-size:17px;margin:0;font-weight:700;letter-spacing:.02em}
 header .st{font-size:12px;color:var(--muted)}
-.opts{display:flex;gap:6px}
+.opts{display:flex;gap:6px;flex:none}
+.opts button{white-space:nowrap}
+header>div:first-child{min-width:0}
+header .st{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .opts button{background:var(--panel);border:1px solid var(--line);color:var(--fg);border-radius:8px;padding:6px 10px;font-size:13px}
 .opts button[aria-pressed="true"]{border-color:var(--ok);color:var(--ok)}
 #log{flex:1;overflow-y:auto;padding:12px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:12px;min-height:0}
@@ -72,6 +75,9 @@ footer{border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inse
 .ai button{background:none;border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:8px 12px;font-size:14px}
 .ai .note{font-size:12px;color:var(--muted)}
 .tr .txt.ai-on{color:#cfe3ff}
+.pad.ltgo{width:100%;background:linear-gradient(135deg,#4f8ef7,#3ccf8a);color:#04121f}
+.pad.ltgo.rec{background:linear-gradient(135deg,#ef6a5a,#e4b43b)}
+#pads[hidden],.pad[hidden],.opts button[hidden]{display:none}
 @media (prefers-reduced-motion:reduce){.pad.rec{animation:none}}
 </style>
 </head>
@@ -79,6 +85,7 @@ footer{border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inse
 <header>
   <div><h1>Factory Talk</h1><div class="st" id="status">버튼을 누르고 말하세요</div></div>
   <div class="opts">
+    <button id="lt" aria-pressed="false" title="실시간 통역: Gemini Live Translate로 말하는 언어를 자동 인식해 동시 통역">⚡ 실시간</button>
     <button id="cont" aria-pressed="false" title="연속 모드: 버튼 한 번 누르면 멈출 때까지 계속 듣고 문장마다 자동 번역">연속</button>
     <button id="popup" aria-pressed="true" title="Google 음성 팝업 사용">팝업</button>
     <button id="tts" aria-pressed="false" title="번역 음성 자동 재생 (기본 꺼짐)">🔊 소리</button>
@@ -109,6 +116,7 @@ footer{border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inse
   <div class="err" id="err"></div>
   <div id="live"></div>
   <div class="pads" id="pads"></div>
+  <button class="pad ltgo" id="ltgo" hidden></button>
 </footer>
 
 <script>
@@ -708,6 +716,165 @@ GORE / BOA / 방수 / 발수 = GORE / BOA / chống thấm / chống thấm nư�
     status.textContent=ok?'복사됨':'복사 실패';
   }
   function esc(s){ return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+  /* ===== 실시간 통역 (Gemini Live Translate) =====
+     선택 언어마다 Live 세션 1개(목표 언어 고정, echo 끔)를 열고 같은 마이크 소리를 모두에게 보냄.
+     → 누가 어떤 언어로 말하든 나머지 언어로 동시에 번역됨 (버튼 안 눌러도 됨). */
+  const LT_CODE={ko:'ko',vi:'vi',zh:'zh-Hans',en:'en',ja:'ja'};
+  const LT_MODELS=['gemini-4-live-translate','gemini-3.5-live-translate-preview'];
+  const LT_WS='wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent?key=';
+  let ltMode=false, ltOn=false, ltSess=[], ltCtx=null, ltStream=null, ltNode=null, ltOut=null, ltCard=null, ltLast=0, ltPlayer=null, ltWake=null;
+  let ltCombo=null; try{ ltCombo=JSON.parse(localStorage.getItem('ft_lt_combo')||'null'); }catch(e){}
+  try{ ltMode=localStorage.getItem('ft_lt')==='1'; }catch(e){}
+  const ltBtn=$('#lt'), ltGo=$('#ltgo'), padsBox=$('#pads');
+  function ltRender(){
+    ltBtn.setAttribute('aria-pressed',ltMode);
+    padsBox.hidden=ltMode; ltGo.hidden=!ltMode; $('#cont').hidden=ltMode; $('#popup').hidden=ltMode;
+    ltGo.classList.toggle('rec',ltOn);
+    ltGo.innerHTML=ltOn?'<span class="big">■ 통역 멈추기</span><span class="sub">듣는 중 — 아무 언어로나 말하세요</span>'
+                      :'<span class="big">▶ 실시간 통역 시작</span><span class="sub">'+active.map(k=>LANG[k].name).join(' · ')+' 자동 인식</span>';
+    if(!ltOn && ltMode) status.textContent='실시간 통역 모드 (Gemini Live)';
+  }
+  ltBtn.onclick=()=>{ if(ltOn) ltStop(); if(current) release(); ltMode=!ltMode; try{localStorage.setItem('ft_lt',ltMode?'1':'0');}catch(e){} if(!ltMode) status.textContent='버튼을 누르고 말하세요'; ltRender(); };
+  ltGo.onclick=()=>{ ltOn?ltStop():ltStart(); };
+
+  function b64FromI16(i16){ const u=new Uint8Array(i16.buffer); let s=''; for(let i=0;i<u.length;i+=0x8000) s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000)); return btoa(s); }
+  function i16FromB64(b){ const s=atob(b), u=new Uint8Array(s.length); for(let i=0;i<s.length;i++) u[i]=s.charCodeAt(i); return new Int16Array(u.buffer,0,u.length>>1); }
+  function langKey(code){ code=(code||'').toLowerCase(); if(code.startsWith('zh')||code.startsWith('cmn')) return 'zh'; const k=code.slice(0,2); return ALL_LANG[k]?k:''; }
+
+  // 24kHz PCM 재생 (한 문장에 한 언어만 재생해서 겹치지 않게)
+  function ltPlay(sess,b64){
+    if(!autoTTS) return;
+    const c=ltOutCard(sess); if(c.voice && c.voice!==sess.target) return;
+    c.voice=sess.target;
+    if(!ltOut) ltOut=new (window.AudioContext||window.webkitAudioContext)({sampleRate:24000});
+    const pcm=i16FromB64(b64); const buf=ltOut.createBuffer(1,pcm.length,24000); const ch=buf.getChannelData(0);
+    for(let i=0;i<pcm.length;i++) ch[i]=pcm[i]/32768;
+    const src=ltOut.createBufferSource(); src.buffer=buf; src.connect(ltOut.destination);
+    const t=Math.max(ltOut.currentTime+0.03,ltPlayer||0); src.start(t); ltPlayer=t+buf.duration;
+  }
+
+  function ltNewCard(){
+    if(log.querySelector('.empty')) log.innerHTML='';
+    const card=document.createElement('div'); card.className='msg';
+    card.innerHTML='<p class="src"><small>…</small><span class="s"></span></p><div class="rows"></div>'+
+      '<div class="ai"><button type="button" class="aib">✨ 사전 적용</button><span class="note">실시간 통역 (Gemini Live)</span><button type="button" class="copyall" title="원문+번역 전체 복사">📋 전체</button></div>';
+    const c={el:card,src:'',lang:'',rows:{},voice:null};
+    card.querySelector('.copyall').onclick=e=>{
+      const lines=[(c.lang?LANG[c.lang].name:'원문')+': '+c.src].concat(Object.keys(c.rows).map(t=>LANG[t].name+': '+c.rows[t].text));
+      copyText(lines.join('\n'),e.currentTarget);
+    };
+    card.querySelector('.aib').onclick=async e=>{
+      const b=e.currentTarget, n=card.querySelector('.note'); if(!c.src||!c.lang) return;
+      const targets=active.filter(k=>k!==c.lang); b.disabled=true; n.textContent='용어 사전으로 다시 번역 중…';
+      try{ const o=await gemini(c.src,c.lang,targets); targets.forEach(t=>{ if(o[t]){ const r=ltRow(c,t); r.text=o[t]; r.txt.textContent=o[t]; r.txt.classList.add('ai-on'); } }); n.textContent='✨ 사전 적용됨'; b.hidden=true; }
+      catch(err){ n.textContent='실패: '+(err.message||err); b.disabled=false; }
+    };
+    log.appendChild(card); log.scrollTop=log.scrollHeight; return c;
+  }
+  function ltRow(c,t){
+    if(c.rows[t]) return c.rows[t];
+    const row=document.createElement('div'); row.className='tr'; row.dataset.t=t;
+    row.innerHTML=`<div class="head"><span class="tag ${t}">${LANG[t].name}</span><span class="sp"></span><button class="copy" title="복사">📋</button><button class="play" title="듣기">▶</button></div><div class="txt"></div>`;
+    c.el.querySelector('.rows').appendChild(row);
+    const r={text:'',txt:row.querySelector('.txt')};
+    row.querySelector('.copy').onclick=e=>copyText(r.text,e.currentTarget);
+    row.querySelector('.play').onclick=()=>speak(r.text,LANG[t].tts);
+    c.rows[t]=r; return r;
+  }
+  // 원문: 말이 1.5초 이상 끊긴 뒤 새로 들리면 새 카드. 번역: 세션별로 출력이 시작될 때의 카드에 붙임.
+  function ltInCard(){ const now=Date.now(); if(!ltCard||now-ltLast>1500) ltCard=ltNewCard(); ltLast=now; return ltCard; }
+  function ltOutCard(s){ const now=Date.now(); if(!s.card||now-s.lastOut>2500) s.card=ltCard||(ltCard=ltNewCard()); s.lastOut=now; return s.card; }
+
+  function ltCombos(){
+    const l=[]; LT_MODELS.forEach(m=>{ l.push({m,nested:true}); l.push({m,nested:false}); });
+    if(ltCombo){ const i=l.findIndex(x=>x.m===ltCombo.m&&x.nested===ltCombo.nested); if(i>0) l.unshift(l.splice(i,1)[0]); }
+    return l;
+  }
+  function ltOpen(target,combos,attempt){
+    if(attempt>=combos.length){ showErr('실시간 통역 연결 실패 — 키 또는 모델 접근을 확인하세요 (⚙ 하단 로그 참고)'); ltStop(); return; }
+    const combo=combos[attempt];
+    const s={target,ws:null,ready:false,dead:false,combo,card:null,lastOut:0};
+    const ws=new WebSocket(LT_WS+encodeURIComponent(gkey)); s.ws=ws;
+    ws.onopen=()=>{
+      const tc={targetLanguageCode:LT_CODE[target],echoTargetLanguage:false};
+      const setup={model:'models/'+combo.m};
+      if(combo.nested) setup.generationConfig={responseModalities:['AUDIO'],inputAudioTranscription:{},outputAudioTranscription:{},translationConfig:tc};
+      else { setup.generationConfig={responseModalities:['AUDIO'],translationConfig:tc}; setup.inputAudioTranscription={}; setup.outputAudioTranscription={}; }
+      ws.send(JSON.stringify({setup}));
+    };
+    ws.onmessage=async ev=>{
+      let txt=ev.data; if(typeof txt!=='string') txt=await (txt.text?txt.text():new Response(txt).text());
+      let m; try{ m=JSON.parse(txt); }catch(e){ return; }
+      if(m.setupComplete){ s.ready=true; if(!ltCombo||ltCombo.m!==combo.m||ltCombo.nested!==combo.nested){ ltCombo=combo; try{localStorage.setItem('ft_lt_combo',JSON.stringify(combo));}catch(e){} } D('live '+target+' ok '+combo.m); status.textContent='실시간 통역 중 · '+combo.m.replace('gemini-','').replace('-preview',''); return; }
+      if(m.goAway){ D('live '+target+' goAway'); }
+      const sc=m.serverContent; if(!sc) return;
+      if(sc.inputTranscription&&sc.inputTranscription.text){
+        const c=ltInCard(); const k=langKey(sc.inputTranscription.languageCode);
+        if(!c.srcFrom) c.srcFrom=target;
+        if(c.srcFrom!==target) return;
+        c.src+=sc.inputTranscription.text;
+        if(k){ c.lang=k; c.el.className='msg '+k; c.el.querySelector('small').textContent=LANG[k].name; }
+        c.el.querySelector('.s').textContent=c.src; live.textContent=c.src.slice(-60); log.scrollTop=log.scrollHeight;
+      }
+      if(sc.outputTranscription&&sc.outputTranscription.text){
+        const c=ltOutCard(s); if(c.lang===target) return;
+        const r=ltRow(c,target); r.text+=sc.outputTranscription.text; r.txt.textContent=r.text; log.scrollTop=log.scrollHeight;
+      }
+      const parts=sc.modelTurn&&sc.modelTurn.parts||[];
+      for(const p of parts){ if(p.inlineData&&p.inlineData.data) ltPlay(s,p.inlineData.data); }
+      if(sc.turnComplete||sc.generationComplete) s.card=null;
+    };
+    ws.onerror=()=>{ D('live '+target+' ws error'); };
+    ws.onclose=ev=>{
+      D('live '+target+' close '+ev.code+' '+(ev.reason||'').slice(0,90));
+      if(s.dead||!ltOn) return;
+      const i=ltSess.indexOf(s);
+      if(!s.ready){ // 설정 거부 → 다음 모델/형식으로
+        if(ltCombo&&ltCombo.m===combo.m&&ltCombo.nested===combo.nested){ ltCombo=null; try{localStorage.removeItem('ft_lt_combo');}catch(e){} }
+        if(ev.code===1008&&/key|API|permission|denied/i.test(ev.reason||'')){ showErr('API 키가 거부됐어요: '+ev.reason); ltStop(); return; }
+        const n=ltOpen(target,combos,attempt+1); if(n&&i>=0) ltSess[i]=n; return;
+      }
+      // 세션 시간 제한 등으로 끊김 → 자동 재연결
+      setTimeout(()=>{ if(ltOn){ const n=ltOpen(target,ltCombos(),0); if(n&&i>=0) ltSess[i]=n; } },400);
+    };
+    return s;
+  }
+
+  async function ltStart(){
+    hideErr();
+    if(!gkey){ showErr('Gemini API 키가 필요해요 (⚙ 설정)'); panel.hidden=false; return; }
+    if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){ showErr('이 환경은 마이크 스트림을 지원하지 않아요'); return; }
+    try{ ltStream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true,autoGainControl:true}}); }
+    catch(e){ showErr('마이크 권한이 필요합니다 ('+e.name+')'); return; }
+    window.speechSynthesis && speechSynthesis.cancel(); NTTS && NTTS.stop().catch(()=>{});
+    ltOn=true; ltCard=null; ltPlayer=0; ltRender(); status.textContent='연결 중…'; live.classList.add('on'); live.textContent='듣는 중…';
+    try{ if(navigator.wakeLock) ltWake=await navigator.wakeLock.request('screen'); }catch(e){}
+    const combos=ltCombos(); ltSess=active.map(t=>ltOpen(t,combos,0)).filter(Boolean);
+    try{
+      ltCtx=new (window.AudioContext||window.webkitAudioContext)({sampleRate:16000});
+      const code=`class P extends AudioWorkletProcessor{constructor(){super();this.b=new Int16Array(1600);this.n=0;}process(i){const c=i[0]&&i[0][0];if(c){for(let k=0;k<c.length;k++){let v=Math.max(-1,Math.min(1,c[k]));this.b[this.n++]=v<0?v*32768:v*32767;if(this.n===1600){this.port.postMessage(this.b.slice(0));this.n=0;}}}return true;}}registerProcessor('pcm16',P);`;
+      await ltCtx.audioWorklet.addModule(URL.createObjectURL(new Blob([code],{type:'application/javascript'})));
+      const src=ltCtx.createMediaStreamSource(ltStream);
+      ltNode=new AudioWorkletNode(ltCtx,'pcm16');
+      ltNode.port.onmessage=e=>{
+        const msg=JSON.stringify({realtimeInput:{audio:{data:b64FromI16(e.data),mimeType:'audio/pcm;rate=16000'}}});
+        ltSess.forEach(s=>{ if(s.ready&&s.ws.readyState===1) s.ws.send(msg); });
+      };
+      const mute=ltCtx.createGain(); mute.gain.value=0; src.connect(ltNode); ltNode.connect(mute); mute.connect(ltCtx.destination);
+      if(ltCtx.state==='suspended') await ltCtx.resume();
+    }catch(e){ showErr('마이크 처리 시작 실패: '+(e.message||e)); ltStop(); }
+  }
+  function ltStop(){
+    ltOn=false;
+    ltSess.forEach(s=>{ s.dead=true; try{ s.ws.close(); }catch(e){} }); ltSess=[];
+    try{ ltNode&&ltNode.disconnect(); }catch(e){} ltNode=null;
+    try{ ltCtx&&ltCtx.close(); }catch(e){} ltCtx=null;
+    if(ltStream){ ltStream.getTracks().forEach(t=>t.stop()); ltStream=null; }
+    try{ ltWake&&ltWake.release(); }catch(e){} ltWake=null;
+    live.textContent=''; live.classList.remove('on'); ltRender();
+  }
+  document.addEventListener('visibilitychange',()=>{ if(ltOn&&document.visibilityState==='visible'&&navigator.wakeLock){ navigator.wakeLock.request('screen').then(w=>ltWake=w).catch(()=>{}); } });
+  ltRender();
   if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 </script>
