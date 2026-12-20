@@ -1,0 +1,42 @@
+name: Build Glass Talk APK
+on:
+  push:
+    branches: [main]
+    paths: ['glass-talk/**', '.github/workflows/glass-talk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: glass-talk
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.7' }
+      - name: Glossary (same as Factory Talk)
+        run: mkdir -p app/src/main/assets && cp ../glossary.txt app/src/main/assets/glossary.txt && wc -l app/src/main/assets/glossary.txt
+      - name: Signing key from secret (stable identity so updates install over the old version)
+        env:
+          SIGNING_KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$SIGNING_KEYSTORE_B64" ]; then echo "$SIGNING_KEYSTORE_B64" | base64 -d > app/glass.keystore; echo "signing: stable key"; else echo "signing: debug key"; fi
+      - name: Build APK
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          gradle assembleRelease --no-daemon --stacktrace
+          cp app/build/outputs/apk/release/app-release.apk GlassTalk.apk
+          ls -la GlassTalk.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: GlassTalk-apk, path: glass-talk/GlassTalk.apk }
+      - name: Publish release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          TAG="glass-v1.0.${{ github.run_number }}"
+          gh release create "$TAG" GlassTalk.apk --title "안경 비서 $TAG" --latest=false \
+            --notes "미지아 스마트 오디오 안경 2용 '안경 비서' 안드로이드 APK (안드로이드 8 이상). ⚡ 실시간 통역(Gemini Live Translate, 언어 자동 인식, 한국어 번역은 안경·상대 번역은 폰 스피커) · 🎤 버튼 통역(음성인식 + AI 교정 + 용어 사전 번역) · 안경 터치로 통역 켜기/끄기 · 🎙 회의 녹음·전사·요약 · 🔔 메신저 알림 읽어주기 · 매일 학습 용어 자동 반영."

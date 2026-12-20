@@ -1,0 +1,58 @@
+plugins {
+    id 'com.android.application'
+}
+
+def verCode = (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as Integer
+def geminiKey = (System.getenv('GEMINI_API_KEY') ?: '').replace('"', '')
+
+android {
+    namespace 'kr.sbkwon.glasstalk'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'kr.sbkwon.glasstalk'
+        minSdk 26
+        targetSdk 34
+        versionCode verCode
+        versionName "1.0.${verCode}"
+        buildConfigField 'String', 'GEMINI_KEY', "\"${geminiKey}\""
+    }
+
+    buildFeatures { buildConfig true }
+
+    signingConfigs {
+        stable {
+            def ks = file('glass.keystore')
+            if (ks.exists()) {
+                storeFile ks
+                storePassword 'lingo-player'
+                keyAlias 'lingo'
+                keyPassword 'lingo-player'
+                storeType 'PKCS12'
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig file('glass.keystore').exists() ? signingConfigs.stable : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    packaging { resources { excludes += ['META-INF/*.kotlin_module'] } }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+}
