@@ -1,0 +1,773 @@
+{
+ "generated_at": "2026-12-20T10:41:45.109307Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=7_JLfsXmImI",
+   "topic": "Chinese–Vietnamese vocabulary of a shoe company (giày da)",
+   "errors": [],
+   "video_title": "TỪ VỰNG TIẾNG TRUNG CÔNG TY GIÀY DA",
+   "language_of_video": "vi/zh",
+   "terms": [
+    {
+     "ko": "구두",
+     "vi": "Giày da",
+     "zh": "皮鞋",
+     "en": "leather shoes",
+     "ja": "革靴",
+     "evidence": "00:10 on-screen text: 皮鞋 / Giày da",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "하이힐",
+     "vi": "Giày cao gót",
+     "zh": "高跟鞋",
+     "en": "high heels",
+     "ja": "ハイヒール",
+     "evidence": "00:32 on-screen text: 高跟鞋 / Giày cao gót",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "슬리퍼",
+     "vi": "Dép",
+     "zh": "拖鞋",
+     "en": "slippers",
+     "ja": "スリッパ",
+     "evidence": "00:56 on-screen text: 拖鞋 / Dép",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "남성화",
+     "vi": "Giày nam",
+     "zh": "男鞋",
+     "en": "men's shoes",
+     "ja": "紳士靴",
+     "evidence": "01:17 on-screen text: 男鞋 / Giày nam",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "운동화",
+     "vi": "Giày thể thao",
+     "zh": "运动鞋",
+     "en": "sneakers / sports shoes",
+     "ja": "スニーカー / 運動靴",
+     "evidence": "01:39 on-screen text: 运动鞋 / Giày thể thao",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부츠",
+     "vi": "Ủng",
+     "zh": "靴子",
+     "en": "boots",
+     "ja": "ブーツ",
+     "evidence": "02:03 on-screen text: 靴子 / Ủng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "여성화",
+     "vi": "Giày nữ",
+     "zh": "女鞋",
+     "en": "women's shoes",
+     "ja": "婦人靴",
+     "evidence": "02:26 on-screen text: 女鞋 / Giày nữ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발끈",
+     "vi": "Dây giày",
+     "zh": "鞋带",
+     "en": "shoelace",
+     "ja": "靴紐",
+     "evidence": "02:51 on-screen text: 鞋带 / Dây giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "깔창",
+     "vi": "Lót giày",
+     "zh": "鞋垫",
+     "en": "insole",
+     "ja": "インソール / 中敷き",
+     "evidence": "03:16 on-screen text: 鞋垫 / Lót giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창",
+     "vi": "Đế giày",
+     "zh": "鞋底",
+     "en": "shoe sole / outsole",
+     "ja": "靴底 / アウトソール",
+     "evidence": "03:41 on-screen text: 鞋底 / Đế giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피",
+     "vi": "Mặt giày",
+     "zh": "鞋面",
+     "en": "shoe upper",
+     "ja": "アッパー / 甲被",
+     "evidence": "04:03 on-screen text: 鞋面 / Mặt giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스터드 밑창",
+     "vi": "Đế đinh",
+     "zh": "足钉大底",
+     "en": "cleated outsole / stud sole",
+     "ja": "スタッドソール",
+     "evidence": "04:26 on-screen text: 足钉大底 / Đế đinh",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "하프 솔",
+     "vi": "Đế bán phần",
+     "zh": "半大底",
+     "en": "half sole",
+     "ja": "ハーフラバーソール",
+     "evidence": "04:54 on-screen text: 半大底 / Đế bán phần",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 패드 / 쿠션 인솔",
+     "vi": "Đệm giày",
+     "zh": "鞋垫",
+     "en": "shoe cushion / cushioned insole",
+     "ja": "クッション中敷き",
+     "evidence": "05:23 on-screen text: 鞋垫 / Đệm giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "적층 힐",
+     "vi": "Gót giày nhiều lớp",
+     "zh": "叠层鞋跟",
+     "en": "stacked heel",
+     "ja": "スタックヒール",
+     "evidence": "05:50 on-screen text: 叠层鞋跟 / Gót giày nhiều lớp",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피 / 신발 몸체",
+     "vi": "Thân giày",
+     "zh": "鞋帮",
+     "en": "shoe upper / shoe quarter",
+     "ja": "甲革 / 靴のアッパー部",
+     "evidence": "06:20 on-screen text: 鞋帮 / Thân giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 굽 / 힐",
+     "vi": "Gót giày",
+     "zh": "鞋跟",
+     "en": "shoe heel",
+     "ja": "靴のかかと / ヒール",
+     "evidence": "06:44 on-screen text: 鞋跟 / Gót giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "설포 / 베라",
+     "vi": "Lưỡi gà",
+     "zh": "鞋舌",
+     "en": "shoe tongue",
+     "ja": "シュータン / べろ",
+     "evidence": "07:07 on-screen text: 鞋舌 / Lưỡi gà",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아일릿 / 신발끈 구멍",
+     "vi": "Lỗ xỏ dây",
+     "zh": "鞋眼",
+     "en": "eyelet",
+     "ja": "ハトメ / アイレット",
+     "evidence": "07:30 on-screen text: 鞋眼 / Lỗ xỏ dây",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔 원단",
+     "vi": "Vải lót giày",
+     "zh": "鞋垫布",
+     "en": "insole fabric / sockliner fabric",
+     "ja": "中敷き布",
+     "evidence": "07:57 on-screen text: 鞋垫布 / Vải lót giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 / 신발골",
+     "vi": "Khuôn giày",
+     "zh": "鞋楦",
+     "en": "shoe last",
+     "ja": "靴型 / ラスト",
+     "evidence": "08:23 on-screen text: 鞋楦 / Khuôn giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "버클 / 슈즈 버클",
+     "vi": "Khóa giày",
+     "zh": "鞋扣",
+     "en": "shoe buckle",
+     "ja": "靴のバックル",
+     "evidence": "08:48 on-screen text: 鞋扣 / Khóa giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토캡 / 신발 코",
+     "vi": "Mũi giày",
+     "zh": "鞋头",
+     "en": "toe cap / shoe toe",
+     "ja": "つま先 / トゥキャップ",
+     "evidence": "09:10 on-screen text: 鞋头 / Mũi giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 입구 / 칼라",
+     "vi": "Cổ giày",
+     "zh": "鞋口",
+     "en": "shoe opening / collar",
+     "ja": "履き口",
+     "evidence": "09:33 on-screen text: 鞋口 / Cổ giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "허리 / 웨이스트",
+     "vi": "Eo giày",
+     "zh": "鞋腰",
+     "en": "waist of shoe",
+     "ja": "靴の踏まず部分 / ウエスト",
+     "evidence": "09:56 on-screen text: 鞋腰 / Eo giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안감",
+     "vi": "Lót trong",
+     "zh": "鞋衬",
+     "en": "shoe lining",
+     "ja": "ライニング / 裏地",
+     "evidence": "10:23 on-screen text: 鞋衬 / Lót trong",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "뒤꿈치 부분",
+     "vi": "Gót sau",
+     "zh": "鞋后跟",
+     "en": "heel counter / rear heel",
+     "ja": "ヒール後部",
+     "evidence": "10:50 on-screen text: 鞋后跟 / Gót sau",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 측면",
+     "vi": "Cạnh giày",
+     "zh": "鞋侧边",
+     "en": "shoe side",
+     "ja": "靴のサイド",
+     "evidence": "11:16 on-screen text: 鞋侧边 / Cạnh giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "발가락 토 박스",
+     "vi": "Mõm giày",
+     "zh": "鞋口",
+     "en": "toe puff / shoe tip",
+     "ja": "先芯 / トゥ部分",
+     "evidence": "11:39 on-screen text: 鞋口 / Mõm giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 내부",
+     "vi": "Phần trong giày",
+     "zh": "鞋里",
+     "en": "shoe interior / lining interior",
+     "ja": "靴の内側",
+     "evidence": "12:04 on-screen text: 鞋里 / Phần trong giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 장식",
+     "vi": "Trang trí giày",
+     "zh": "鞋饰",
+     "en": "shoe ornament / shoe decoration",
+     "ja": "靴の飾り",
+     "evidence": "12:30 on-screen text: 鞋饰 / Trang trí giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 트레드 패턴",
+     "vi": "Hoa văn đế giày",
+     "zh": "鞋底纹",
+     "en": "outsole tread pattern",
+     "ja": "アウトソールパターン / 靴底模様",
+     "evidence": "12:53 on-screen text: 鞋底纹 / Hoa văn đế giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 상자",
+     "vi": "Hộp giày",
+     "zh": "鞋盒",
+     "en": "shoe box",
+     "ja": "靴箱",
+     "evidence": "13:20 on-screen text: 鞋盒 / Hộp giày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가죽",
+     "vi": "Da",
+     "zh": "皮革",
+     "en": "leather",
+     "ja": "皮革 / レザー",
+     "evidence": "13:45 on-screen text: 皮革 / Da",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인조가죽",
+     "vi": "Da nhân tạo",
+     "zh": "人造革",
+     "en": "artificial leather / synthetic leather",
+     "ja": "人工皮革 / 合成皮革",
+     "evidence": "14:09 on-screen text: 人造革 / Da nhân tạo",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스웨이드",
+     "vi": "Da lộn",
+     "zh": "反绒皮",
+     "en": "suede leather",
+     "ja": "スエード",
+     "evidence": "14:36 on-screen text: 反绒皮 / Da lộn",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "에나멜 가죽",
+     "vi": "Da sơn bóng",
+     "zh": "漆皮",
+     "en": "patent leather",
+     "ja": "エナメル革 / パテントレザー",
+     "evidence": "15:01 on-screen text: 漆皮 / Da sơn bóng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "나파 가죽",
+     "vi": "Da Nappa",
+     "zh": "纳帕皮",
+     "en": "Nappa leather",
+     "ja": "ナッパレザー",
+     "evidence": "15:26 on-screen text: 纳帕皮 / Da Nappa",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "에코 가죽",
+     "vi": "Da sinh thái",
+     "zh": "生态皮",
+     "en": "eco-leather",
+     "ja": "エコレザー",
+     "evidence": "15:51 on-screen text: 生态皮 / Da sinh thái",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "합성피혁",
+     "vi": "Da tổng hợp",
+     "zh": "合成革",
+     "en": "synthetic leather",
+     "ja": "合成皮革",
+     "evidence": "16:12 on-screen text: 合成革 / Da tổng hợp",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 84.9
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bzkq9sGi_JY",
+   "topic": "Chinese–Vietnamese daily phrases in a factory (rules, discipline, instructions)",
+   "errors": [],
+   "video_title": "150 câu giao tiếp thông dụng Trong công ty – công xưởng TẬP 1",
+   "language_of_video": "Vietnamese, Chinese",
+   "terms": [
+    {
+     "ko": "야간 근무",
+     "vi": "ca đêm",
+     "zh": "夜班",
+     "en": "night shift",
+     "ja": "夜勤",
+     "evidence": "00:20 - 今天我上夜班",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전기공",
+     "vi": "thợ điện",
+     "zh": "电工",
+     "en": "electrician",
+     "ja": "電気工",
+     "evidence": "00:35 - 他们几个是电工",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "시간제 근로자",
+     "vi": "người làm theo giờ",
+     "zh": "钟点工",
+     "en": "hourly worker",
+     "ja": "時間給労働者",
+     "evidence": "00:54 - 钟点工",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "퇴근",
+     "vi": "tan ca",
+     "zh": "下班",
+     "en": "off duty / finish work",
+     "ja": "退勤",
+     "evidence": "01:27 - 快下班了吗",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "잔업 / 야근",
+     "vi": "tăng ca",
+     "zh": "加班",
+     "en": "overtime work",
+     "ja": "残業",
+     "evidence": "01:38 - 今天我又要做加班",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "야근 수당 / 잔업 수당",
+     "vi": "lương tăng ca",
+     "zh": "加班费",
+     "en": "overtime pay",
+     "ja": "残業手当",
+     "evidence": "01:55 - 加班有加班费吗",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "성과급 / 능률급",
+     "vi": "lương tính theo sản phẩm",
+     "zh": "计件工资",
+     "en": "piece rate pay",
+     "ja": "出来高払い賃金",
+     "evidence": "02:11 - 我的工资是计件工资",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공장 규율",
+     "vi": "kỷ luật nhà máy",
+     "zh": "工厂纪律",
+     "en": "factory discipline / factory rules",
+     "ja": "工場規律",
+     "evidence": "03:35 - 要遵守工厂纪律",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "해고 / 직무 정지",
+     "vi": "đuổi việc",
+     "zh": "下岗",
+     "en": "laid off / discharged",
+     "ja": "解雇 / 離職",
+     "evidence": "03:54 - 被下岗了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "급여 공제",
+     "vi": "trừ lương",
+     "zh": "扣工资",
+     "en": "salary deduction",
+     "ja": "給与天引き",
+     "evidence": "04:33 - 扣你工资",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "급여 지급",
+     "vi": "phát lương",
+     "zh": "发工资",
+     "en": "pay wages",
+     "ja": "給与支給",
+     "evidence": "05:03 - 今天发工资了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "연말 보너스",
+     "vi": "tiền thưởng Tết / thưởng cuối năm",
+     "zh": "年终奖",
+     "en": "year-end bonus",
+     "ja": "年末賞与",
+     "evidence": "05:37 - 发年终奖",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공장장",
+     "vi": "trưởng xưởng / xưởng trưởng",
+     "zh": "厂长",
+     "en": "factory manager / plant director",
+     "ja": "工場長",
+     "evidence": "06:27 - 听厂长安排",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "태만 / 농땡이",
+     "vi": "làm biếng",
+     "zh": "偷懒",
+     "en": "slack off / loaf on the job",
+     "ja": "怠ける / 手を抜く",
+     "evidence": "06:50 - 不要偷懒",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "출퇴근 카드 체크",
+     "vi": "điểm danh / quẹt thẻ",
+     "zh": "打卡",
+     "en": "clock in / punch card",
+     "ja": "タイムカードを押す",
+     "evidence": "07:52 - 你打卡了吗",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "지각",
+     "vi": "đến muộn / đi trễ",
+     "zh": "迟到",
+     "en": "late / tardy",
+     "ja": "遅刻",
+     "evidence": "08:05 - 这个月你迟到两次了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전 주의",
+     "vi": "chú ý an toàn",
+     "zh": "注意安全",
+     "en": "caution / safety first",
+     "ja": "安全注意",
+     "evidence": "09:16 - 注意安全",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원자재",
+     "vi": "nguyên liệu / nguyên vật liệu",
+     "zh": "原材料",
+     "en": "raw materials",
+     "ja": "原材料",
+     "evidence": "09:26 - 不能浪费原材料",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기계",
+     "vi": "máy móc",
+     "zh": "机器",
+     "en": "machine / machinery",
+     "ja": "機械",
+     "evidence": "09:40 - 机器出问题了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기계 오일",
+     "vi": "dầu máy",
+     "zh": "机油",
+     "en": "machine oil / lubricating oil",
+     "ja": "マシン油 / 機械油",
+     "evidence": "10:05 - 缺机油了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "먼지",
+     "vi": "bụi",
+     "zh": "灰尘",
+     "en": "dust",
+     "ja": "埃 / 粉塵",
+     "evidence": "10:27 - 太多灰尘了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "세척 / 닦기",
+     "vi": "lau rửa",
+     "zh": "擦洗",
+     "en": "wipe and clean",
+     "ja": "拭き掃除",
+     "evidence": "10:53 - 擦洗机器",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유지 보수 / 보전",
+     "vi": "bảo dưỡng",
+     "zh": "保养",
+     "en": "maintenance",
+     "ja": "メンテナンス / 保守",
+     "evidence": "15:14 - 不懂得保养",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업장 / 제조 라인",
+     "vi": "phân xưởng / trong xưởng",
+     "zh": "车间",
+     "en": "workshop / shop floor",
+     "ja": "作業場 / ワークショップ",
+     "evidence": "14:14 - 车间里禁止拍照",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "나사 / 볼트",
+     "vi": "ốc vít",
+     "zh": "螺丝",
+     "en": "screw / bolt",
+     "ja": "ネジ / ボルト",
+     "evidence": "16:27 - 一个螺丝掉出来了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스패너 / 렌치",
+     "vi": "cờ lê",
+     "zh": "扳手",
+     "en": "wrench / spanner",
+     "ja": "スパナ / レンチ",
+     "evidence": "16:42 - 给我拿扳手过来",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조이다",
+     "vi": "vặn chặt",
+     "zh": "拧紧",
+     "en": "tighten",
+     "ja": "締め付ける",
+     "evidence": "16:55 - 还没拧紧",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "드라이버",
+     "vi": "tua vít",
+     "zh": "螺丝刀",
+     "en": "screwdriver",
+     "ja": "ドライバー",
+     "evidence": "17:36 - 把你的螺丝刀借我用一下",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가위",
+     "vi": "cái kéo",
+     "zh": "剪刀",
+     "en": "scissors",
+     "ja": "鋏",
+     "evidence": "18:04 - 这把剪刀生锈了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "녹슬다",
+     "vi": "bị han rỉ / gỉ sét",
+     "zh": "生锈",
+     "en": "rust / get rusty",
+     "ja": "錆びる",
+     "evidence": "18:04 - 剪刀生锈了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "감전",
+     "vi": "điện giật",
+     "zh": "触电",
+     "en": "electric shock",
+     "ja": "感電",
+     "evidence": "18:56 - 当心触电",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "두꺼비집 / 차단기",
+     "vi": "aptomat / cầu dao",
+     "zh": "电闸",
+     "en": "circuit breaker / main switch",
+     "ja": "ブレーカー / 開閉器",
+     "evidence": "19:06 - 把电闸关了",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스위치",
+     "vi": "công tắc",
+     "zh": "开关",
+     "en": "switch",
+     "ja": "スイッチ",
+     "evidence": "19:26 - 是不是开关有问题啊",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 205.6
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OW2oK-5xseQ",
+   "topic": "Korean phrases for factory workers (instructions, safety, daily work talk)",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-2.5-flash HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YWa_clb4XPY",
+   "topic": "Korean–Vietnamese factory machines and tools vocabulary",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-2.5-flash HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
+   ]
+  }
+ ]
+}
