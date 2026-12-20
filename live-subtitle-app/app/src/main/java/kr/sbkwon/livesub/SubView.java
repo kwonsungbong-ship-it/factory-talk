@@ -48,8 +48,8 @@ public class SubView extends View {
         outline = P.b(c, P.OUTLINE, true);
         fill.setColor(tc); fill.setTextSize(size);
         stroke.setColor(Color.BLACK); stroke.setTextSize(size); stroke.setStrokeWidth(Math.max(3f, size / 7f));
-        sFill.setColor((tc & 0x00FFFFFF) | 0xC0000000); sFill.setTextSize(size * 0.6f);
-        sStroke.setColor(Color.BLACK); sStroke.setTextSize(size * 0.6f); sStroke.setStrokeWidth(Math.max(2f, size * 0.6f / 7f));
+        sFill.setColor((tc & 0x00FFFFFF) | 0xD8000000); sFill.setTextSize(size * 0.7f);
+        sStroke.setColor(Color.BLACK); sStroke.setTextSize(size * 0.7f); sStroke.setStrokeWidth(Math.max(2f, size * 0.7f / 7f));
         int a = P.i(c, P.BG_ALPHA, 45);
         bg.setColor((P.i(c, P.BG_COLOR, P.DEF_BG) & 0x00FFFFFF) | ((int) (a * 2.55f) << 24));
         pad = (int) sp(10);
@@ -68,7 +68,7 @@ public class SubView extends View {
         int w = MeasureSpec.getSize(wSpec);
         int inner = w - pad * 2;
         rows.clear();
-        boolean orig = P.b(getContext(), P.ORIGINAL, false);
+        boolean orig = P.b(getContext(), P.ORIGINAL, true);
         List<Engine.Line> ls = engine.visibleLines(P.i(getContext(), P.LINES, 2));
         for (Engine.Line l : ls) {
             String src = l.src.toString().trim(), tr = l.tr.toString().trim();

@@ -136,7 +136,7 @@ public class MainActivity extends Activity {
         slider(c3, "자막 창 너비", P.WIDTH_PCT, 94, 40, 100, "%", null);
         slider(c3, "표시할 문장 수", P.LINES, 2, 1, 5, "", null);
         check(c3, "글자 외곽선 (어떤 화면에서도 잘 보이게)", P.OUTLINE, true);
-        check(c3, "번역문 위에 원문도 작게 표시", P.ORIGINAL, false);
+        check(c3, "말한 원문도 번역문 위에 같이 표시", P.ORIGINAL, true);
         check(c3, "위치 고정 (자막을 눌러도 뒤 앱이 눌림)", P.LOCK, false);
 
         // 키
