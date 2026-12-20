@@ -24,3 +24,19 @@
 밑창 패턴(아웃솔 문양) = hoa văn đế giày = 鞋底纹 = outsole tread pattern = ソールパターン
 스웨이드 = da lộn = 反绒皮 = suede = スエード
 인조가죽 = da nhân tạo = 人造革 = artificial leather = 人工皮革
+# 2026-12-20 안전·보호구·설비 (유튜브: 공장 근로자 한국어 표현 / 공장 기계·공구 한국어)
+안전모 = mũ bảo hộ (nón bảo hộ) = 安全帽 = safety helmet = ヘルメット
+보호안경 = kính bảo hộ = 护目镜 = safety goggles = 保護メガネ
+작업 장갑 = găng tay (bao tay) = 手套 = work gloves = 作業手袋
+귀마개 = nút bịt tai = 耳塞 = earplugs = 耳栓
+안전화 = giày bảo hộ = 劳保鞋 = safety shoes = 安全靴
+정전기 = tĩnh điện = 静电 = static electricity = 静電気
+소화기 = bình chữa cháy = 灭火器 = fire extinguisher = 消火器
+기계 고장 = máy bị hỏng (máy hư) = 机器故障 = machine breakdown = 機械故障
+부품 = linh kiện (phụ tùng) = 零件 (配件) = parts / spare parts = 部品
+기름칠(주유) = tra dầu (bôi trơn) = 加润滑油 = lubrication / oiling = 注油
+라인 정지 = dừng chuyền = 停线 = stop the line = ライン停止
+수율 = tỷ lệ đạt (tỷ lệ thành phẩm) = 良品率 = yield rate = 歩留まり
+지게차 = xe nâng = 叉车 = forklift = フォークリフト
+쪽가위 = kéo bấm chỉ = 纱剪 = thread snips = 糸切りばさみ
+재단기 = máy chặt (máy cắt) = 裁断机 = cutting press = 裁断機
