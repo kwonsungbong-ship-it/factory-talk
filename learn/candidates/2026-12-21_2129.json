@@ -1,0 +1,660 @@
+{
+ "generated_at": "2026-12-21T21:21:43.430777Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=n9rHJxsO6lg",
+   "topic": "Chinese–Vietnamese vocabulary for IQC (incoming raw material inspection) in factories",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hOZueotFzfc",
+   "topic": "How synthetic (PU/PVC) leather is made in factories: base fabric, coating, release paper, embossing",
+   "errors": [],
+   "video_title": "Synthetic Leather Manufacturing Industrial Process Overview",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "합성피혁",
+     "vi": "da tổng hợp",
+     "zh": "合成革",
+     "en": "synthetic leather",
+     "ja": "合成皮革",
+     "evidence": "00:20 'SYNTHETIC LEATHER MANUFACTURING'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인조가죽",
+     "vi": "da nhân tạo",
+     "zh": "人造革",
+     "en": "artificial leather",
+     "ja": "人工皮革",
+     "evidence": "00:44 'artificial leather or faux leather'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "PU 가죽",
+     "vi": "da PU",
+     "zh": "PU皮革",
+     "en": "PU leather",
+     "ja": "PUレザー",
+     "evidence": "00:53 'PU LEATHER / Polyurethane'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "PVC 가죽",
+     "vi": "da PVC",
+     "zh": "PVC皮革",
+     "en": "PVC leather",
+     "ja": "PVCレザー",
+     "evidence": "00:56 'PVC LEATHER / Polyvinyl Chloride'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기포 (원단)",
+     "vi": "vải nền",
+     "zh": "底布",
+     "en": "base fabric",
+     "ja": "基布",
+     "evidence": "01:12 'base fabrics are used'",
+     "confusable": "vải nền / vải dệt",
+     "confidence": "high"
+    },
+    {
+     "ko": "가소제",
+     "vi": "chất hóa dẻo",
+     "zh": "增塑剂",
+     "en": "plasticizer",
+     "ja": "可塑剤",
+     "evidence": "01:15 'add plasticizers for flexibility'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안료",
+     "vi": "chất tạo màu",
+     "zh": "色浆",
+     "en": "pigments",
+     "ja": "顔料",
+     "evidence": "01:16 'pigments for color'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "용제",
+     "vi": "dung môi",
+     "zh": "溶剂",
+     "en": "solvents",
+     "ja": "溶剤",
+     "evidence": "01:17 'solvents for processing'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "코팅 (도포)",
+     "vi": "tráng phủ",
+     "zh": "涂布",
+     "en": "coating",
+     "ja": "コーティング",
+     "evidence": "01:29 'STEP 2: COATING'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "나이프 코팅",
+     "vi": "tráng dao",
+     "zh": "刮刀涂布",
+     "en": "knife coating",
+     "ja": "ナイフコーティング",
+     "evidence": "01:33 'knife or roller coating'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "롤러 코팅",
+     "vi": "tráng trục",
+     "zh": "辊涂",
+     "en": "roller coating",
+     "ja": "ロールコーティング",
+     "evidence": "01:33 'knife or roller coating'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "건조 및 큐어링",
+     "vi": "sấy và lưu hóa",
+     "zh": "烘干与固化",
+     "en": "drying and curing",
+     "ja": "乾燥・キュアリング",
+     "evidence": "01:35 'STEP 3: DRYING & CURING'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "엠보싱 (형압)",
+     "vi": "dập nổi",
+     "zh": "压花",
+     "en": "embossing",
+     "ja": "エンボス加工",
+     "evidence": "01:42 'STEP 4: EMBOSSING'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "무늬 (가죽결)",
+     "vi": "vân da",
+     "zh": "纹理",
+     "en": "grain",
+     "ja": "シボ",
+     "evidence": "01:44 'patterns like grain'",
+     "confusable": "vân / vần",
+     "confidence": "high"
+    },
+    {
+     "ko": "스웨이드",
+     "vi": "da lộn",
+     "zh": "绒面",
+     "en": "suede",
+     "ja": "スエード",
+     "evidence": "01:45 'suede textures'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "후가공 (마감)",
+     "vi": "hoàn tất bề mặt",
+     "zh": "表面后处理",
+     "en": "finishing",
+     "ja": "仕上げ",
+     "evidence": "01:49 'STEP 5: COLORING & FINISHING'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "광택 마감",
+     "vi": "bề mặt bóng",
+     "zh": "光亮处理",
+     "en": "gloss finish",
+     "ja": "グロス仕上げ",
+     "evidence": "01:51 'a gloss or matte finish'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "무광 마감",
+     "vi": "bề mặt mờ",
+     "zh": "哑光处理",
+     "en": "matte finish",
+     "ja": "マット仕上げ",
+     "evidence": "01:52 'a gloss or matte finish'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내스크래치성",
+     "vi": "khả năng chống trầy xước",
+     "zh": "耐刮性",
+     "en": "scratch resistance",
+     "ja": "耐傷性",
+     "evidence": "01:53 'scratch resistance'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "품질 검사",
+     "vi": "kiểm tra chất lượng",
+     "zh": "品质检测",
+     "en": "quality testing",
+     "ja": "品質試験",
+     "evidence": "01:55 'STEP 6: QUALITY TESTING'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인장 강도",
+     "vi": "độ bền kéo",
+     "zh": "抗拉强度",
+     "en": "tensile strength",
+     "ja": "引張強度",
+     "evidence": "01:58 'testing for tensile strength'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유연성",
+     "vi": "độ uốn dẻo",
+     "zh": "耐折柔韧性",
+     "en": "flexibility",
+     "ja": "柔軟性",
+     "evidence": "01:58 'flexibility, and water resistance'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "방수성",
+     "vi": "khả năng chống nước",
+     "zh": "耐水性",
+     "en": "water resistance",
+     "ja": "耐水性",
+     "evidence": "02:00 'flexibility, and water resistance'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "롤 권취 및 포장",
+     "vi": "cuộn và đóng gói",
+     "zh": "收卷包装",
+     "en": "rolling and packaging",
+     "ja": "巻き取り・梱包",
+     "evidence": "02:02 'STEP 7: Rolling & Packaging'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "통기성",
+     "vi": "độ thoáng khí",
+     "zh": "透气性",
+     "en": "breathability",
+     "ja": "通気性",
+     "evidence": "02:10 'Breathability'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "바이오 기반 가죽",
+     "vi": "da sinh học",
+     "zh": "生物基皮革",
+     "en": "bio-based leather",
+     "ja": "バイオベースレザー",
+     "evidence": "02:30 'bio-based leather'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 37.5
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iUE4ZxsyT8k",
+   "topic": "Tennis shoe upper materials explained: leather, synthetic, mesh, knit, TPU overlays",
+   "errors": [],
+   "video_title": "Tennis Shoe Upper Materials Explained",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "갑피",
+     "vi": "mũi giày / thân trên giày (upper)",
+     "zh": "鞋面",
+     "en": "upper",
+     "ja": "アッパー",
+     "evidence": "00:08 - 'styles of uppers that we see in tennis shoes'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "합성 소재",
+     "vi": "vật liệu tổng hợp",
+     "zh": "合成材料",
+     "en": "synthetic materials",
+     "ja": "合成素材",
+     "evidence": "00:15 - 'synthetic materials with mesh'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "메쉬 / 망사",
+     "vi": "vải lưới / mesh",
+     "zh": "网布 / 网眼面料",
+     "en": "mesh",
+     "ja": "メッシュ",
+     "evidence": "00:16 - 'base layer of mesh'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전족부 / 앞발",
+     "vi": "phần mũi trước bàn chân",
+     "zh": "前掌",
+     "en": "forefoot",
+     "ja": "フォアフット / 前足部",
+     "evidence": "00:44 - 'over the forefoot'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "TPU (열가소성 폴리우레탄)",
+     "vi": "TPU / nhựa dẻo TPU",
+     "zh": "TPU (热塑性聚氨酯)",
+     "en": "TPU",
+     "ja": "TPU (熱可塑性ポリウレタン)",
+     "evidence": "00:34 - 'rubber TPU'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안쪽면 (내측)",
+     "vi": "má trong (giày)",
+     "zh": "内侧",
+     "en": "medial side",
+     "ja": "内側 (メディアルサイド)",
+     "evidence": "00:54 - 'in the medial side'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "천연가죽 갑피 / 가죽 갑피",
+     "vi": "thân giày da thật / da",
+     "zh": "真皮鞋面",
+     "en": "leather upper",
+     "ja": "レザーアッパー",
+     "evidence": "01:17 - 'full leather upper'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "니트 갑피 / 편직 갑피",
+     "vi": "thân giày dệt kim (knit upper)",
+     "zh": "针织鞋面",
+     "en": "knitted upper",
+     "ja": "ニットアッパー",
+     "evidence": "01:59 - 'knitted uppers'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "직조 / 위브",
+     "vi": "vết dệt / kiểu dệt",
+     "zh": "编织 / 织构",
+     "en": "weave",
+     "ja": "織り / 織成",
+     "evidence": "03:53 - 'built into that weave'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "케블라",
+     "vi": "sợi Kevlar",
+     "zh": "凯夫拉纤维",
+     "en": "Kevlar",
+     "ja": "ケブラー",
+     "evidence": "03:34 - 'Kevlar-based knit upper'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내구성",
+     "vi": "độ bền",
+     "zh": "耐用性 / 耐磨性",
+     "en": "durability",
+     "ja": "耐久性",
+     "evidence": "00:56 - 'for a little added durability'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쿠셔닝 / 완충력",
+     "vi": "độ đệm / giảm chấn",
+     "zh": "缓震 / 缓冲",
+     "en": "cushioning",
+     "ja": "クッショニング / 衝撃吸収性",
+     "evidence": "02:24 - 'great cushioning'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "통기성",
+     "vi": "độ thoáng khí",
+     "zh": "透气性",
+     "en": "breathability",
+     "ja": "通気性",
+     "evidence": "00:30 - 'comfort and breathability'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 67.1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=K7mY4APdxtI",
+   "topic": "Japanese explainer on leather types used for shoes (cowhide, calf, suede, nubuck, finishes)",
+   "errors": [],
+   "video_title": "革靴の基礎知識―革素材編―",
+   "language_of_video": "ja",
+   "terms": [
+    {
+     "ko": "가죽구두",
+     "vi": "giày da",
+     "zh": "皮鞋",
+     "en": "leather shoes",
+     "ja": "革靴",
+     "evidence": "00:12",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "무두질",
+     "vi": "thuộc da",
+     "zh": "鞣制",
+     "en": "tanning",
+     "ja": "なめし",
+     "evidence": "01:20",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "크롬 무두질",
+     "vi": "thuộc da bằng crom",
+     "zh": "铬鞣",
+     "en": "chrome tanning",
+     "ja": "クロムなめし",
+     "evidence": "02:53",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "탄닌 무두질",
+     "vi": "thuộc da thảo mộc (tannin)",
+     "zh": "植鞣 / 丹宁鞣",
+     "en": "vegetable tanning",
+     "ja": "タンニンなめし",
+     "evidence": "02:56",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피 (어퍼)",
+     "vi": "mui giày / thân trên",
+     "zh": "鞋面",
+     "en": "shoe upper",
+     "ja": "アッパー",
+     "evidence": "03:00",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "본창 (아웃솔)",
+     "vi": "đế ngoài (outsole)",
+     "zh": "外底 / 大底",
+     "en": "outsole",
+     "ja": "本底",
+     "evidence": "03:34",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "중창 (인솔)",
+     "vi": "đế trong (insole)",
+     "zh": "中底",
+     "en": "insole",
+     "ja": "中底",
+     "evidence": "03:42",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유리마감 가죽 (코렉티드 그레인)",
+     "vi": "da phủ bóng (corrected grain)",
+     "zh": "修面革 / 抛光皮",
+     "en": "corrected grain leather",
+     "ja": "ガラスレザー",
+     "evidence": "04:16",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "은면가죽 (스무스 레더)",
+     "vi": "da cật (full-grain / smooth leather)",
+     "zh": "粒面革 / 光面皮",
+     "en": "full-grain leather",
+     "ja": "銀付き革",
+     "evidence": "04:21",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "은면 (외피 표면)",
+     "vi": "mặt cật (mặt ngoài của da)",
+     "zh": "粒面 / 银面",
+     "en": "grain side",
+     "ja": "銀面",
+     "evidence": "04:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재단",
+     "vi": "chặt da / cắt da",
+     "zh": "裁断",
+     "en": "clicking / cutting",
+     "ja": "裁断",
+     "evidence": "07:57",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스팅 공정 (조립/당김)",
+     "vi": "công đoạn gò giày",
+     "zh": "结帮工序 / 攀帮工序",
+     "en": "lasting process",
+     "ja": "釣り込み工程",
+     "evidence": "08:08",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "코도반 (말 엉덩이 가죽)",
+     "vi": "da mông ngựa (cordovan)",
+     "zh": "马臀皮",
+     "en": "cordovan",
+     "ja": "コードバン",
+     "evidence": "09:54",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "돈피 (돼지가죽)",
+     "vi": "da heo",
+     "zh": "猪皮",
+     "en": "pigskin",
+     "ja": "豚革",
+     "evidence": "10:48",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내피 (안감 가죽)",
+     "vi": "da lót giày",
+     "zh": "内里皮",
+     "en": "lining leather",
+     "ja": "裏革",
+     "evidence": "11:12",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "악어가죽",
+     "vi": "da cá sấu",
+     "zh": "鳄鱼皮",
+     "en": "crocodile leather",
+     "ja": "ワニ革",
+     "evidence": "12:12",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "엠보스 가죽 (형압 가죽)",
+     "vi": "da dập vân",
+     "zh": "压花皮 / 压纹革",
+     "en": "embossed leather",
+     "ja": "型押しレザー",
+     "evidence": "12:57",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스웨이드",
+     "vi": "da lộn (suede)",
+     "zh": "翻毛皮 / 绒面革",
+     "en": "suede",
+     "ja": "スエード",
+     "evidence": "13:33",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "누벅",
+     "vi": "da nubuck",
+     "zh": "磨砂革",
+     "en": "nubuck",
+     "ja": "ヌバック",
+     "evidence": "13:33",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "버핑 (연마)",
+     "vi": "mài bóng da (buffing)",
+     "zh": "磨革 / 打磨",
+     "en": "buffing",
+     "ja": "バフ",
+     "evidence": "13:41",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "육면 (안쪽면)",
+     "vi": "mặt thịt (mặt trái da)",
+     "zh": "肉面",
+     "en": "flesh side",
+     "ja": "床面",
+     "evidence": "14:16",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스플릿 (피할/분할)",
+     "vi": "lạng da / xẻ da (splitting)",
+     "zh": "剖层 / 片皮",
+     "en": "splitting",
+     "ja": "スプリット",
+     "evidence": "14:17",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 57.9
+  }
+ ]
+}
