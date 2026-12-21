@@ -56,3 +56,18 @@
 단침 / 쌍침 = may 1 kim / may 2 kim = 单针/双针 = single / double needle stitch = 一本針／二本針
 땀뜀(스킵) = bỏ mũi (nhảy mũi) = 跳针 = skipped stitch = 目飛び
 검침기 = máy rà kim = 验针机 = needle detector = 検針機
+# 2026-12-22 자재 (유튜브: 합성피혁 제조 공정 / 테니스화 갑피 소재 / 구두 가죽 소재 기초)
+PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
+베이스 원단(기포) (×혼동: 기포=공기방울) = vải nền = 基布 = base fabric = 基布
+가소제 = chất hóa dẻo = 增塑剂 = plasticizer = 可塑剤
+용제(솔벤트) = dung môi = 溶剂 = solvent = 溶剤
+유광 / 무광 = bóng / mờ = 亮面/哑光 = glossy / matte = 艶あり／艶消し
+인장 강도 = độ bền kéo = 抗拉强度 = tensile strength = 引張強度
+통기성 = độ thoáng khí = 透气性 = breathability = 通気性
+가죽 무늬(결) = vân da = 皮纹 = grain pattern = シボ
+무두질 = thuộc da = 鞣制 = tanning = なめし
+크롬 무두질 = thuộc da crom = 铬鞣 = chrome tanning = クロムなめし
+식물성 무두질(베지터블) = thuộc da thực vật = 植鞣 = vegetable tanning = タンニンなめし
+은면 / 육면(가죽 겉면/안쪽면) = mặt cật / mặt thịt = 粒面/肉面 = grain side / flesh side = 銀面／床面
+누벅 = da nubuck = 磨砂革 = nubuck = ヌバック
+돼지가죽(돈피) = da heo (da lợn) = 猪皮 = pigskin = 豚革

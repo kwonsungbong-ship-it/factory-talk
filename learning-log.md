@@ -49,3 +49,30 @@
 - 각종 라스팅기·버핑기·스키빙기·냉각기·가류 가마 등 설비: 금요일(설비) 주제로 보류
 - 되박음(도메), 원자재 불출증, 스택 하이트, 라스트 대차: 하루 15개 상한으로 보류
 - 벨크로·미드솔·제조 지시서·위치 어긋남·수선: 기존 사전에 있음
+
+## 2026-12-22 (자재)
+방식: 유튜브 링크 4개를 Gemini가 GitHub Actions에서 직접 분석(learn/candidates/2026-12-21_2129.json) → 3개 성공, 후보 61개 → 기존 사전과 중복 제거·검토 후 14개 추가.
+
+출처
+- Synthetic Leather Manufacturing Industrial Process Overview — https://www.youtube.com/watch?v=hOZueotFzfc (후보 26개 → 7개 채택; gemini-3.8-flash)
+- Tennis Shoe Upper Materials Explained — https://www.youtube.com/watch?v=iUE4ZxsyT8k (후보 13개 → 0개 채택, 통기성은 위 영상과 중복; gemini-3.8-flash)
+- 革靴の基礎知識―革素材編― — https://www.youtube.com/watch?v=K7mY4APdxtI (후보 22개 → 7개 채택; gemini-3.8-flash)
+
+실패 영상
+- Từ vựng tiếng Trung về IQC - Nguyên vật liệu đầu vào — https://www.youtube.com/watch?v=n9rHJxsO6lg (gemini-3.8-flash·gemini-flash-latest 모두 503 과부하, 다른 영상이 성공해 재시도 안 함 → 다음에 다시 시도 가능)
+
+수정해서 넣은 것
+- 기포(원단) → "베이스 원단(기포)" + 혼동 표시: 기존 '기포 = 공기방울(气泡)'과 음성인식 혼동 우려. 중국어 底布 → 合成革 업계 표준 基布
+- PVC 가죽 중국어: PVC皮革 → PVC革
+- 광택/무광 마감 두 항목 → "유광 / 무광" 한 줄로, 중국어 光亮处理/哑光处理 → 亮面/哑光
+- 무늬(가죽결) 중국어: 纹理 → 皮纹
+- 탄닌 무두질 → 식물성 무두질(베지터블), 베트남어 thuộc da thảo mộc → thuộc da thực vật
+- 은면·육면 두 후보를 한 줄로 합침
+- 돼지가죽 베트남어에 da lợn 병기
+
+제외한 후보와 이유
+- 합성피혁·인조가죽·스웨이드·갑피·메쉬·니트 갑피·TPU·엠보싱·버핑·재단·라스팅·아웃솔·중창: 기존 사전에 있음
+- 안료(色浆은 안료 페이스트), 코팅·나이프/롤러 코팅·건조 및 큐어링·롤 권취: 합성피혁 원단 공장 공정이라 신발 공장에선 쓰임 적음, 베트남어 번역 불확실
+- 코렉티드 그레인(da phủ bóng), 스플릿(lạng/xẻ da): 베트남어 현장 용어 확신 부족
+- 코도반·악어가죽·가죽구두·바이오 기반 가죽·케블라: 스포츠화 공장과 거리가 멂
+- 내스크래치성·유연성·방수성·내구성·쿠셔닝·품질 검사·합성 소재·직조·내측·전족부: 너무 일반적이거나 기존 항목과 겹침
