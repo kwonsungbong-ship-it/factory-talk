@@ -1,0 +1,1038 @@
+{
+ "generated_at": "2026-12-22T21:21:26.557953Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=IUk3NZKlljc",
+   "topic": "Vietnamese list of shoe sole/outsole production process steps (60 công đoạn sản xuất đế giày)",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Từ vựng tiếng Trung công việc sản xuất đế giày (tiếp)",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "접착제 도포",
+     "vi": "đổ keo",
+     "zh": "发胶",
+     "en": "glue dispensing",
+     "ja": "糊付け",
+     "evidence": "00:32 \"Công nhân đổ keo hiện trường - 现场发胶员工\"",
+     "confusable": "đổ keo / dán keo",
+     "confidence": "high"
+    },
+    {
+     "ko": "현장",
+     "vi": "hiện trường",
+     "zh": "现场",
+     "en": "workshop floor",
+     "ja": "現場",
+     "evidence": "00:43 \"现场 là hiện trường\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "풀칠기",
+     "vi": "máy lăn keo",
+     "zh": "刷胶机",
+     "en": "glue spreader machine",
+     "ja": "糊付け機",
+     "evidence": "01:51 \"máy lăn keo lót Convers - CONVERS 鞋垫刷胶机员\"",
+     "confusable": "lăn keo / quét keo",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔",
+     "vi": "lót giày",
+     "zh": "鞋垫",
+     "en": "insole",
+     "ja": "中敷き",
+     "evidence": "02:11 \"鞋垫 鞋垫 là lót\"",
+     "confusable": "lót / lót giày",
+     "confidence": "high"
+    },
+    {
+     "ko": "색상 카드",
+     "vi": "bảng mẫu",
+     "zh": "色卡",
+     "en": "color swatch",
+     "ja": "色見本",
+     "evidence": "02:36 \"Công nhân ký bảng mẫu - 签署色卡员工\"",
+     "confusable": "bảng mẫu / bản mẫu",
+     "confidence": "high"
+    },
+    {
+     "ko": "성형 소재 적재",
+     "vi": "xếp liệu tấm",
+     "zh": "摆放成型料",
+     "en": "stacking molded stock",
+     "ja": "成型材料配置",
+     "evidence": "03:08 \"Công nhân xếp liệu tấm - 摆放成型料员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오븐 건조",
+     "vi": "sấy khô",
+     "zh": "烘箱",
+     "en": "oven drying",
+     "ja": "乾燥機",
+     "evidence": "03:45 \"máy sấy khô đế sau rửa - 大底水洗过后放进烘箱\"",
+     "confusable": "sấy khô / phơi khô",
+     "confidence": "high"
+    },
+    {
+     "ko": "아웃솔",
+     "vi": "đế lớn",
+     "zh": "大底",
+     "en": "outsole",
+     "ja": "本底",
+     "evidence": "04:06 \"大底 là đế\"",
+     "confusable": "đế / để",
+     "confidence": "high"
+    },
+    {
+     "ko": "수세",
+     "vi": "rửa nước",
+     "zh": "水洗",
+     "en": "water washing",
+     "ja": "水洗い",
+     "evidence": "04:11 \"水洗 - 水 là nước, 洗 là rửa\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라벨 작성",
+     "vi": "ghi tem",
+     "zh": "填写标签",
+     "en": "tag labeling",
+     "ja": "タグ記入",
+     "evidence": "04:48 \"Công nhân ghi tem - 填写标签员工\"",
+     "confusable": "ghi tem / dán tem",
+     "confidence": "high"
+    },
+    {
+     "ko": "라벨",
+     "vi": "tem",
+     "zh": "标签",
+     "en": "label",
+     "ja": "ラベル",
+     "evidence": "05:10 \"标签 nghĩa là cái tem\"",
+     "confusable": "tem / thẻ",
+     "confidence": "high"
+    },
+    {
+     "ko": "자재 운반",
+     "vi": "vận chuyển liệu",
+     "zh": "运输料",
+     "en": "material transport",
+     "ja": "材料運搬",
+     "evidence": "05:27 \"Công nhân vận chuyển liệu - 运输料员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "열 프레스 재단기",
+     "vi": "máy chặt ép nóng",
+     "zh": "热压裁断机",
+     "en": "hot press cutting machine",
+     "ja": "熱プレス裁断機",
+     "evidence": "05:51 \"máy chặt liệu ép đế ép nóng - 大底热压裁断机员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "엣지 트리밍",
+     "vi": "cắt dây viền",
+     "zh": "修边",
+     "en": "edge trimming",
+     "ja": "コバ削り",
+     "evidence": "06:40 \"Công nhân cắt dây viền - 修边员工\"",
+     "confusable": "dây viền / viền",
+     "confidence": "high"
+    },
+    {
+     "ko": "폭싱 테이프",
+     "vi": "dây viền",
+     "zh": "围条",
+     "en": "foxing tape",
+     "ja": "フォクシングテープ",
+     "evidence": "07:11 \"天梯围条辅助员\"",
+     "confusable": "viền / viên",
+     "confidence": "high"
+    },
+    {
+     "ko": "부자재 재단기",
+     "vi": "máy chặt phụ liệu",
+     "zh": "裁辅料机",
+     "en": "auxiliary material cutting machine",
+     "ja": "副資材裁断機",
+     "evidence": "07:47 \"máy chặt phụ liệu - 裁辅料机操作员\"",
+     "confusable": "phụ liệu / nguyên liệu",
+     "confidence": "high"
+    },
+    {
+     "ko": "보강재",
+     "vi": "tăng cường",
+     "zh": "补强",
+     "en": "reinforcement",
+     "ja": "補強材",
+     "evidence": "08:44 \"补强 là tăng cường\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발 끈",
+     "vi": "dây giày",
+     "zh": "鞋带",
+     "en": "shoelace",
+     "ja": "靴紐",
+     "evidence": "08:50 \"鞋带 nghĩa là dây\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "금형 세팅",
+     "vi": "lên khuôn",
+     "zh": "上模",
+     "en": "mold setting",
+     "ja": "型付け",
+     "evidence": "09:30 \"Công nhân lên khuôn - 上模员工\"",
+     "confusable": "lên khuôn / ép khuôn",
+     "confidence": "high"
+    },
+    {
+     "ko": "테스트 프레스",
+     "vi": "ép thử liệu",
+     "zh": "试压料",
+     "en": "sample pressing",
+     "ja": "試し圧着",
+     "evidence": "09:49 \"Công nhân ép thử liệu - 试压料员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "트리밍기",
+     "vi": "máy dây viền",
+     "zh": "修边机",
+     "en": "edge trimming machine",
+     "ja": "コバ削り機",
+     "evidence": "10:14 \"máy dây viền - 修边机操作员\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 열 프레스기",
+     "vi": "máy ép nhiệt",
+     "zh": "后跟热压机",
+     "en": "heel hot press machine",
+     "ja": "ヒール熱プレス機",
+     "evidence": "10:35 \"máy ép nhiệt Macgot - 后跟热压机员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스카이빙 머신",
+     "vi": "máy lạng",
+     "zh": "削皮机",
+     "en": "skiving machine",
+     "ja": "漉き機",
+     "evidence": "11:08 \"máy lạng - 削皮机操作员\"",
+     "confusable": "máy lạng / máy xén",
+     "confidence": "high"
+    },
+    {
+     "ko": "버핑기",
+     "vi": "máy mài",
+     "zh": "打粗机",
+     "en": "buffing machine",
+     "ja": "バフ掛け機",
+     "evidence": "11:34 \"Công nhân vận hành mài - 打粗机操作员工\"",
+     "confusable": "mài / dập",
+     "confidence": "high"
+    },
+    {
+     "ko": "성형 자재 배출",
+     "vi": "phát liệu hoàn chỉnh",
+     "zh": "成型发料",
+     "en": "molded stock issuing",
+     "ja": "成型材料払い出し",
+     "evidence": "11:48 \"Công nhân phát liệu hoàn chỉnh - 成型发料员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "세척기",
+     "vi": "máy rửa",
+     "zh": "水洗机",
+     "en": "washing machine",
+     "ja": "水洗い機",
+     "evidence": "12:18 \"máy rửa - 水洗机操作员\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원료 배합",
+     "vi": "phối nguyên liệu",
+     "zh": "配料",
+     "en": "compounding",
+     "ja": "配合",
+     "evidence": "12:36 \"Công nhân phối nguyên liệu - 配料员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 인쇄",
+     "vi": "in xoa đế",
+     "zh": "印刷",
+     "en": "outsole printing",
+     "ja": "靴底印刷",
+     "evidence": "12:51 \"in xoa đế - 印刷员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가황 가마",
+     "vi": "lò lưu hóa",
+     "zh": "硫化罐",
+     "en": "vulcanizing autoclave",
+     "ja": "加硫缶",
+     "evidence": "13:04 \"lò lưu hóa - 硫化罐员工\"",
+     "confusable": "lưu hóa / hóa chất",
+     "confidence": "high"
+    },
+    {
+     "ko": "로고 재단",
+     "vi": "chặt logo",
+     "zh": "LOGO裁断",
+     "en": "logo die cutting",
+     "ja": "ロゴ裁断",
+     "evidence": "13:24 \"Công nhân chặt logo - LOGO裁断员工\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "열 프레스기",
+     "vi": "máy ép nóng",
+     "zh": "热压机台",
+     "en": "hot press",
+     "ja": "熱プレス機",
+     "evidence": "13:40 \"máy ép nóng - 热压机台操作员\"",
+     "confusable": "ép nóng / ép lạnh",
+     "confidence": "high"
+    },
+    {
+     "ko": "냉각 프레스기",
+     "vi": "máy ép lạnh",
+     "zh": "冷压机台",
+     "en": "cold press",
+     "ja": "冷プレス機",
+     "evidence": "14:09 \"máy ép lạnh đế - 冷压机台操作员\"",
+     "confusable": "ép lạnh / ép nóng",
+     "confidence": "high"
+    },
+    {
+     "ko": "오픈 롤기",
+     "vi": "máy cán ra liệu",
+     "zh": "开炼机",
+     "en": "open mixing mill",
+     "ja": "オープンロール機",
+     "evidence": "14:40 \"máy cán ra liệu đế ép nóng - 大底热压开炼机操作员\"",
+     "confusable": "máy cán / máy ép",
+     "confidence": "high"
+    },
+    {
+     "ko": "분쇄기",
+     "vi": "máy nghiền",
+     "zh": "破碎机",
+     "en": "crusher",
+     "ja": "粉砕機",
+     "evidence": "15:18 \"Công nhân máy nghiền - 破碎机操作员\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "폭싱 압출기",
+     "vi": "máy ra dây viền",
+     "zh": "出围条机",
+     "en": "foxing extruder machine",
+     "ja": "フォクシング押し出し機",
+     "evidence": "15:47 \"máy ra dây viền - 出围条机操作员\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검수",
+     "vi": "kiểm tra",
+     "zh": "检验",
+     "en": "inspection",
+     "ja": "検査",
+     "evidence": "16:41 \"检验 là kiểm tra\"",
+     "confusable": "kiểm tra / kiểm nghiệm",
+     "confidence": "high"
+    },
+    {
+     "ko": "색상 조색",
+     "vi": "sửa màu",
+     "zh": "调色",
+     "en": "color matching",
+     "ja": "調色",
+     "evidence": "17:23 \"Công nhân sửa màu, lưu hóa - 调色及硫化员工\"",
+     "confusable": "sửa màu / so màu",
+     "confidence": "high"
+    },
+    {
+     "ko": "이중 컬러 열 프레스",
+     "vi": "máy ép nóng hai màu",
+     "zh": "双色热压机台",
+     "en": "dual color hot press",
+     "ja": "二色熱プレス機",
+     "evidence": "17:51 \"máy ép nóng 2 màu - 双色热压机台操作员\"",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수량 카운트",
+     "vi": "đếm hàng",
+     "zh": "点数",
+     "en": "piece counting",
+     "ja": "員数確認",
+     "evidence": "18:29 \"Công nhân đếm hàng - 点数员工\"",
+     "confusable": "đếm / điểm",
+     "confidence": "high"
+    },
+    {
+     "ko": "UV 조사기",
+     "vi": "máy UV",
+     "zh": "UV机",
+     "en": "UV irradiation machine",
+     "ja": "UV照射機",
+     "evidence": "18:48 \"máy UV - UV机操作员\"",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 92.1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1F89iwNqc44",
+   "topic": "Shoe manufacturing process inside a factory from start to finish: cutting, stitching, lasting, cementing, sole pressing, finishing",
+   "errors": [],
+   "video_title": "From Sketch to Sole: A Shoe's Journey",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "패턴 (형지)",
+     "vi": "rập mẫu giày",
+     "zh": "鞋样 / 纸样",
+     "en": "shoe pattern",
+     "ja": "型紙",
+     "evidence": "00:01",
+     "confusable": "rập / dập",
+     "confidence": "high"
+    },
+    {
+     "ko": "재단 (철형 재단)",
+     "vi": "chặt (cắt dập)",
+     "zh": "冲裁 / 裁断",
+     "en": "die cutting / clicking",
+     "ja": "裁断",
+     "evidence": "00:03",
+     "confusable": "chặt / chắt",
+     "confidence": "high"
+    },
+    {
+     "ko": "철형 (재단칼)",
+     "vi": "dao chặt",
+     "zh": "斩刀 / 冲模",
+     "en": "cutting die",
+     "ja": "抜型",
+     "evidence": "00:39",
+     "confusable": "dao chặt / dao gọt",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉제",
+     "vi": "may mũ giày",
+     "zh": "帮面缝纫 / 车缝",
+     "en": "upper stitching",
+     "ja": "製甲 / 縫製",
+     "evidence": "00:08",
+     "confusable": "may / mây",
+     "confidence": "high"
+    },
+    {
+     "ko": "재봉기",
+     "vi": "máy may",
+     "zh": "缝纫机",
+     "en": "sewing machine",
+     "ja": "ミシン",
+     "evidence": "01:05",
+     "confusable": "máy may / máy mài",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 (구두골)",
+     "vi": "phom giày",
+     "zh": "鞋楦",
+     "en": "shoe last",
+     "ja": "ラスト (靴型)",
+     "evidence": "00:11",
+     "confusable": "phom / form",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스팅 (골걸기)",
+     "vi": "gò giày",
+     "zh": "绷帮 / 结帮",
+     "en": "lasting",
+     "ja": "釣り込み",
+     "evidence": "01:45",
+     "confusable": "gò / gồ",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착제 도포 (풀칠)",
+     "vi": "quét keo",
+     "zh": "刷胶 / 涂胶",
+     "en": "cementing / glue applying",
+     "ja": "糊付け / 接着剤塗布",
+     "evidence": "01:25",
+     "confusable": "keo / kéo",
+     "confidence": "high"
+    },
+    {
+     "ko": "스트로벨 봉제",
+     "vi": "may strobel",
+     "zh": "斯脱洛贝尔缝合 / 中底车缝",
+     "en": "strobel stitching",
+     "ja": "ストロベル縫製",
+     "evidence": "01:34",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "압착기",
+     "vi": "máy ép đế",
+     "zh": "压底机",
+     "en": "sole attaching press",
+     "ja": "圧着機",
+     "evidence": "02:59",
+     "confusable": "ép / ếp",
+     "confidence": "high"
+    },
+    {
+     "ko": "로터리 사출기",
+     "vi": "máy đúc xoay vòng",
+     "zh": "圆盘连帮注塑机",
+     "en": "rotary injection machine",
+     "ja": "ロータリー射出成形機",
+     "evidence": "02:38",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "탈골 (라스트 분리)",
+     "vi": "tháo phom (rút phom)",
+     "zh": "脱楦 / 拔楦",
+     "en": "delasting",
+     "ja": "脱型 / 脱楦",
+     "evidence": "03:07",
+     "confusable": "tháo / thạo",
+     "confidence": "high"
+    },
+    {
+     "ko": "바리 제거 (트리밍)",
+     "vi": "cắt bavia / gọt ba via",
+     "zh": "修边 / 去毛边",
+     "en": "flash trimming",
+     "ja": "バリ取り",
+     "evidence": "03:15",
+     "confusable": "bavia / ba ba",
+     "confidence": "high"
+    },
+    {
+     "ko": "깔창 삽입",
+     "vi": "bỏ lót giày",
+     "zh": "放鞋垫",
+     "en": "inserting insole",
+     "ja": "中敷き入れ",
+     "evidence": "03:22",
+     "confusable": "lót / lọt",
+     "confidence": "high"
+    },
+    {
+     "ko": "끈 꿰기",
+     "vi": "xỏ dây giày",
+     "zh": "穿鞋带",
+     "en": "shoe lacing",
+     "ja": "靴紐通し",
+     "evidence": "03:41",
+     "confusable": "xỏ / xõa",
+     "confidence": "high"
+    },
+    {
+     "ko": "포장",
+     "vi": "đóng hộp / đóng gói",
+     "zh": "装盒 / 包装",
+     "en": "shoe boxing / packaging",
+     "ja": "箱詰め / 梱包",
+     "evidence": "03:50",
+     "confusable": "đóng hộp / đóng gộp",
+     "confidence": "high"
+    },
+    {
+     "ko": "완제품 창고",
+     "vi": "kho thành phẩm",
+     "zh": "成品仓库",
+     "en": "finished goods warehouse",
+     "ja": "完成品倉庫",
+     "evidence": "03:57",
+     "confusable": "thành phẩm / bán thành phẩm",
+     "confidence": "high"
+    },
+    {
+     "ko": "샘플실",
+     "vi": "phòng mẫu",
+     "zh": "样品室",
+     "en": "sample room",
+     "ja": "サンプル室",
+     "evidence": "04:00",
+     "confusable": "phòng mẫu / phòng màu",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 51.3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8xajGAOkJJA",
+   "topic": "Japanese workplace video of jobs in a shoe factory (靴工場の仕事): process names and operations",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "靴工場の仕事（就労支援者向け動画）",
+   "language_of_video": "ja",
+   "terms": [
+    {
+     "ko": "신발 공장 / 제화 공장",
+     "vi": "nhà máy giày",
+     "zh": "鞋厂",
+     "en": "shoe factory",
+     "ja": "靴工場",
+     "evidence": "00:00 on-screen text '靴工場'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무 가공 공정",
+     "vi": "công đoạn gia công cao su",
+     "zh": "橡胶加工工序",
+     "en": "rubber processing process",
+     "ja": "ゴム加工工程",
+     "evidence": "00:04 on-screen text '靴工場 ゴム加工工程'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원료 고무",
+     "vi": "cao su nguyên liệu",
+     "zh": "原料橡胶",
+     "en": "raw rubber",
+     "ja": "原料のゴム",
+     "evidence": "00:04 subtitle '原料のゴムに薬品と顔料を練り機で混ぜ合わせる作業です'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "니더 / 롤러기 (반죽기)",
+     "vi": "máy luyện cao su",
+     "zh": "炼胶机 / 混炼机",
+     "en": "rubber mixing mill / kneader",
+     "ja": "練り機",
+     "evidence": "00:04 subtitle '練り機で混ぜ合わせる'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "성형 공정",
+     "vi": "công đoạn định hình / gò ráp",
+     "zh": "成型工序",
+     "en": "molding / assembly process",
+     "ja": "成形工程",
+     "evidence": "00:31 on-screen text '靴工場 成形工程'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토캡 / 앞코 부품",
+     "vi": "chi tiết mũi giày",
+     "zh": "鞋头部件",
+     "en": "toe cap part",
+     "ja": "つま先のパーツ",
+     "evidence": "00:32 subtitle '製品につま先のパーツをのり付けする作業です'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착 / 풀칠 작업",
+     "vi": "quét keo / dán keo",
+     "zh": "涂胶 / 刷胶",
+     "en": "cementing / gluing",
+     "ja": "のり付け",
+     "evidence": "00:32 subtitle 'のり付けする作業'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "컨베이어 라인 작업",
+     "vi": "thao tác trên chuyền",
+     "zh": "流水线作业",
+     "en": "assembly line work",
+     "ja": "ライン作業",
+     "evidence": "00:58 subtitle 'ライン作業のため自由な休憩は取れません'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무창 성형 공정",
+     "vi": "công đoạn ép đế cao su",
+     "zh": "橡胶底成型工序",
+     "en": "rubber outsole molding process",
+     "ja": "ゴム底成形工程",
+     "evidence": "01:06 on-screen text '靴工場 ゴム底成形工程'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무 밑창",
+     "vi": "đế cao su",
+     "zh": "橡胶鞋底",
+     "en": "rubber outsole",
+     "ja": "ゴム底",
+     "evidence": "01:07 subtitle 'ゴム底を加熱成形する作業です'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가열 성형",
+     "vi": "ép nhiệt / đúc nhiệt",
+     "zh": "热压成型",
+     "en": "heat compression molding",
+     "ja": "加熱成形",
+     "evidence": "01:07 subtitle '加熱成形する作業'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "설비 보수 용접",
+     "vi": "hàn bảo trì thiết bị",
+     "zh": "设备维修焊接",
+     "en": "equipment maintenance welding",
+     "ja": "設備補修溶接",
+     "evidence": "01:41 on-screen text '靴工場 設備補修溶接'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "용접 작업",
+     "vi": "công việc hàn",
+     "zh": "焊接作业",
+     "en": "welding work",
+     "ja": "溶接作業",
+     "evidence": "01:42 subtitle '溶接作業です'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아크 광",
+     "vi": "ánh sáng hồ quang",
+     "zh": "电弧光",
+     "en": "welding arc light",
+     "ja": "アーク光",
+     "evidence": "01:47 subtitle '紫外線や赤外線を含むアーク光が発生するため'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "차광 보호구 (용접면)",
+     "vi": "mặt nạ hàn / kính hàn bảo hộ",
+     "zh": "遮光防护具",
+     "en": "welding face shield / shading protection",
+     "ja": "遮光保護具",
+     "evidence": "01:47 subtitle '遮光保護具の着用が必要です'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "용접 흄 (금속 분진)",
+     "vi": "khói hàn",
+     "zh": "焊接烟尘",
+     "en": "welding fume",
+     "ja": "溶接ヒューム",
+     "evidence": "01:53 subtitle '溶接ヒューム（金属粉じん）が発生するため'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "방진 마스크",
+     "vi": "khẩu trang chống bụi",
+     "zh": "防尘口罩",
+     "en": "dust respirator / particulate mask",
+     "ja": "防じんマスク",
+     "evidence": "01:53 subtitle '防じんマスクの着用が必要です'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "귀마개",
+     "vi": "nút bịt tai chống ồn",
+     "zh": "耳塞",
+     "en": "earplugs",
+     "ja": "耳栓",
+     "evidence": "00:14 subtitle '騒音環境のため耳栓の装着が必要です'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보호 장갑",
+     "vi": "găng tay bảo hộ",
+     "zh": "防护手套",
+     "en": "protective gloves",
+     "ja": "保護手袋",
+     "evidence": "01:16 subtitle '高温の製品を取り扱うため保護手袋の着用が必要です'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 87.8
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rUXFgsiWxus",
+   "topic": "Vietnamese video on die-cutting (dập, chặt) shoe components in a footwear factory",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Quy trình dập cắt vật tư giày dép trẻ em tại xưởng Khải Kento",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "재단 / 프레스",
+     "vi": "dập",
+     "zh": "冲裁 / 斩断",
+     "en": "die-cutting / clicking",
+     "ja": "裁断 / 型抜き",
+     "evidence": "00:26 'công đoạn dập và cắt vật tư'",
+     "confusable": "đập",
+     "confidence": "high"
+    },
+    {
+     "ko": "원부자재",
+     "vi": "vật tư",
+     "zh": "材料 / 物料",
+     "en": "materials / shoe materials",
+     "ja": "資材 / 材料",
+     "evidence": "00:27 'cắt vật tư'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스트랩 / 밴드 (갑피 끈)",
+     "vi": "quai",
+     "zh": "鞋带 / 帮带",
+     "en": "strap / upper strap",
+     "ja": "ストラップ / 帯",
+     "evidence": "00:44 'phần quai và phần đế'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "창 / 밑창",
+     "vi": "đế",
+     "zh": "鞋底",
+     "en": "sole / outsole",
+     "ja": "ソール / 靴底",
+     "evidence": "00:44 'phần quai và phần đế'",
+     "confusable": "để",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉제 공정",
+     "vi": "công đoạn may",
+     "zh": "针车工序 / 缝纫工序",
+     "en": "stitching stage / sewing process",
+     "ja": "縫製工程",
+     "evidence": "00:51 'cho công đoạn may'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "철형 / 재단 칼금형",
+     "vi": "khuôn dao dập",
+     "zh": "冲模 / 斩刀 / 刀模",
+     "en": "cutting die / clicker die",
+     "ja": "裁断刃型 / 抜き型",
+     "evidence": "00:58 on-screen text 'Khuôn dao dập'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "까래 / 인솔 표면 커버",
+     "vi": "mặt tẩy",
+     "zh": "中底垫面 / 鞋垫面",
+     "en": "footbed cover / insole sock",
+     "ja": "中敷き表 / フットベッド表面",
+     "evidence": "01:07 'khuôn dao để dập mặt tẩy'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "패턴 / 본",
+     "vi": "mẫu rập",
+     "zh": "纸样 / 样板",
+     "en": "pattern / shoe pattern template",
+     "ja": "型紙 / パターン",
+     "evidence": "01:21 'thiết kế ra những cái mẫu rập'",
+     "confusable": "rập, đập",
+     "confidence": "high"
+    },
+    {
+     "ko": "원자재 재단 공정",
+     "vi": "dập vật tư",
+     "zh": "材料冲裁",
+     "en": "material die-cutting",
+     "ja": "資材型抜き / 打ち抜き",
+     "evidence": "01:41 on-screen text 'Dập vật tư'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가죽",
+     "vi": "da",
+     "zh": "真皮 / 皮革",
+     "en": "leather",
+     "ja": "革 / レザー",
+     "evidence": "01:46 'những cái miếng da này'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재단기 / 프레스기",
+     "vi": "máy dập",
+     "zh": "裁断机 / 冲裁机",
+     "en": "clicking press / cutting press",
+     "ja": "裁断機 / クリッカー",
+     "evidence": "01:54 'với cái máy này nó sẽ dùng lực để ép xuống'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "EVA 에틸렌초산비닐",
+     "vi": "EVA",
+     "zh": "EVA",
+     "en": "EVA (ethylene-vinyl acetate)",
+     "ja": "EVA",
+     "evidence": "02:25 'như là EVA'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "합성피혁",
+     "vi": "da tổng hợp",
+     "zh": "合成革",
+     "en": "synthetic leather",
+     "ja": "合成皮革",
+     "evidence": "02:26 'da tổng hợp'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "시밀리 / 인조가죽 (PVC 레자)",
+     "vi": "simili",
+     "zh": "人造革 / 西米利",
+     "en": "simili / PVC artificial leather",
+     "ja": "人工皮革 / シミリ",
+     "evidence": "02:28 'simili'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "PU 가죽",
+     "vi": "PU",
+     "zh": "PU革",
+     "en": "PU (polyurethane) leather",
+     "ja": "PUレザー",
+     "evidence": "02:28 'PU'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "레이저 재단기",
+     "vi": "máy cắt lazer",
+     "zh": "激光切割机",
+     "en": "laser cutting machine",
+     "ja": "レーザー裁断機",
+     "evidence": "02:34 on-screen text 'Công nghệ máy cắt Lazer'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원자재 선별 및 불량 제거",
+     "vi": "chọn lọc vật tư",
+     "zh": "材料挑选与挑拣",
+     "en": "material sorting and inspection",
+     "ja": "資材選別 / 検品",
+     "evidence": "03:11 on-screen text 'Chọn lọc vật tư'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "발바닥 패드 / 인솔 커버 재단",
+     "vi": "dập mặt tẩy",
+     "zh": "冲切中底垫",
+     "en": "cutting insole sock/footbed",
+     "ja": "フットベッド材型抜き",
+     "evidence": "03:23 on-screen text 'Dập mặt tẩy'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공정 이동 전 검사",
+     "vi": "kiểm tra trước khi giao hàng",
+     "zh": "转序前检查 / 出料检验",
+     "en": "inspection before transfer/delivery to next stage",
+     "ja": "次工程引渡し前検査",
+     "evidence": "03:48 on-screen text 'Kiểm tra trước khi giao hàng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스트랩 봉제",
+     "vi": "may quai",
+     "zh": "车鞋带 / 帮带缝纫",
+     "en": "strap sewing / upper stitching",
+     "ja": "バンド縫製 / 甲帯縫製",
+     "evidence": "04:07 'quy trình may quai'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재단 공정",
+     "vi": "chặt và cắt",
+     "zh": "冲裁与切割",
+     "en": "cutting and clicking process",
+     "ja": "裁断工程",
+     "evidence": "04:18 'công đoạn là chặt và cắt'",
+     "confusable": "chặt, chật",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 42.0
+  }
+ ]
+}
