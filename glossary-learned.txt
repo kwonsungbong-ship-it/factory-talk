@@ -71,3 +71,14 @@ PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
 은면 / 육면(가죽 겉면/안쪽면) = mặt cật / mặt thịt = 粒面/肉面 = grain side / flesh side = 銀面／床面
 누벅 = da nubuck = 磨砂革 = nubuck = ヌバック
 돼지가죽(돈피) = da heo (da lợn) = 猪皮 = pigskin = 豚革
+# 2026-12-23 공정 (유튜브: 신발 밑창 공장 공정·직무 중국어 / 신발 제조 전 과정 / 일본 신발 공장 직무 영상 / 아동화 재단 공정)
+혼련(고무 믹싱) = luyện cao su = 炼胶 = rubber mixing = 混練(練り)
+오픈 롤(롤 밀) = máy cán = 开炼机 = open mixing mill = オープンロール
+아웃솔 수세(물 세척) = rửa đế = 大底水洗 = outsole washing = ソール水洗い
+금형 장착(금형 올리기) = lên khuôn = 上模 = mold mounting = 金型取付け
+시험 프레스(시압) = ép thử = 试压 = trial pressing = 試しプレス
+냉압(콜드 프레스) = ép lạnh = 冷压 = cold pressing = コールドプレス
+조색(색 맞추기) = pha màu = 调色 = color mixing = 調色
+자재 불출(발료) = phát liệu = 发料 = material issuing = 払い出し
+인솔 넣기 = đặt lót giày (bỏ lót) = 放鞋垫 = insole insertion = 中敷き入れ
+타발(펀칭) = dập = 冲裁 = die punching = 打ち抜き
