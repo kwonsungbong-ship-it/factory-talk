@@ -82,3 +82,19 @@ PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
 자재 불출(발료) = phát liệu = 发料 = material issuing = 払い出し
 인솔 넣기 = đặt lót giày (bỏ lót) = 放鞋垫 = insole insertion = 中敷き入れ
 타발(펀칭) = dập = 冲裁 = die punching = 打ち抜き
+# 2026-12-24 품질 불량·검사 표현 (유튜브: 신발 출하 전 검사 절차, 신발 QC 시험 항목, AQL 최종검사(kiểm xuất) 절차)
+출하 검사(최종 검사) = kiểm xuất (kiểm tra trước khi xuất hàng) = 出货检验 = pre-shipment inspection (final inspection) = 出荷前検査
+인라인 검사(공정 검사) = kiểm inline = 制程检验 (巡检) = inline inspection = 工程内検査
+검사 신청(검품 부킹) = book kiểm = 预约验货 = inspection booking = 検品予約
+치명 / 중 / 경결점 = lỗi đặc biệt nghiêm trọng / lỗi nặng / lỗi nhẹ = 致命/严重/轻微缺陷 = critical / major / minor defect = 致命欠点/重欠点/軽欠点
+외관 불량 = lỗi ngoại quan = 外观不良 = cosmetic defect = 外観不良
+본드 넘침(본드 자국) = lem keo = 溢胶 = excess glue (glue mark) = 接着剤のはみ出し
+봉인 샘플(실링 샘플) = mẫu niêm phong = 封样 = sealed sample (lock sample) = 封印見本
+색 견뢰도(염색 견뢰도) = độ bền màu = 色牢度 = color fastness = 染色堅ろう度
+인열 강도(찢김 강도) = độ bền xé = 撕裂强度 = tear strength = 引裂強度
+내마모성 = độ chịu mài mòn = 耐磨性 = abrasion resistance = 耐摩耗性
+가수분해 = thủy phân = 水解 = hydrolysis = 加水分解
+곰팡이 방지 패치(방미 패치) = miếng dán chống mốc = 防霉片 = anti-mold patch = 防カビシート
+실리카겔(방습제) = gói chống ẩm (hạt chống ẩm) = 干燥剂 = silica gel = シリカゲル
+카톤 스티커 = tem thùng = 外箱贴纸 = carton sticker = カートンラベル
+패킹 리스트(포장 명세서) = packing list (danh sách đóng hàng) = 装箱单 = packing list = パッキングリスト
