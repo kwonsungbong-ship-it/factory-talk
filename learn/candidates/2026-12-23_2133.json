@@ -1,0 +1,942 @@
+{
+ "generated_at": "2026-12-23T21:21:24.414807Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=v54T-zA_nuI",
+   "topic": "Chinese-Vietnamese vocabulary of visual/appearance defects (外观不良) used by factory QC inspectors",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2NLxDo4CPbM",
+   "topic": "Footwear quality control inspection: shoe defects checked at the factory (bonding, stitching, cosmetic, measurements)",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Footwear Quality Control Inspection / Pre-Shipment Inspection",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "출하 전 검사",
+     "vi": "Kiểm tra trước khi xuất hàng",
+     "zh": "装船前检验",
+     "en": "Pre-shipment inspection",
+     "ja": "出荷前検査",
+     "evidence": "00:04 on-screen text 'PRE-SHIPMENT INSPECTION'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수량 일치성 확인",
+     "vi": "Kiểm tra sự phù hợp số lượng",
+     "zh": "数量符合度检查",
+     "en": "Quantity Conformity",
+     "ja": "数量適合性確認",
+     "evidence": "00:06 on-screen text 'Quantity Conformity'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "무작위 샘플링 (랜덤 샘플링)",
+     "vi": "Lấy mẫu ngẫu nhiên",
+     "zh": "抽样检验",
+     "en": "Random Sampling",
+     "ja": "ランダムサンプリング",
+     "evidence": "00:11 on-screen text 'Random Sampling'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수출용 박스 / 외박스",
+     "vi": "Thùng carton xuất khẩu",
+     "zh": "外箱",
+     "en": "Export carton",
+     "ja": "輸出用カートン",
+     "evidence": "00:16 on-screen text 'Export carton view'",
+     "confusable": "thùng / thừng",
+     "confidence": "high"
+    },
+    {
+     "ko": "주마크 / 메인 마크",
+     "vi": "Ký mã hiệu chính",
+     "zh": "正唛",
+     "en": "Main mark",
+     "ja": "メインマーク",
+     "evidence": "00:18 on-screen text 'Main mark'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "방미 스티커 / 항균 패치",
+     "vi": "Miếng dán chống mốc",
+     "zh": "防霉贴片",
+     "en": "Anti-mold patch",
+     "ja": "防カビシール",
+     "evidence": "00:24 on-screen text 'Anti-mold Patch'",
+     "confusable": "chống mốc / chống sốc",
+     "confidence": "high"
+    },
+    {
+     "ko": "공기 구멍 / 에어홀",
+     "vi": "Lỗ thông hơi",
+     "zh": "透气孔",
+     "en": "Air hole",
+     "ja": "空気穴",
+     "evidence": "00:28 on-screen text 'Air hole'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "승인 샘플 대조",
+     "vi": "Đối chiếu mẫu duyệt",
+     "zh": "核对确认样",
+     "en": "Compared with approval sample",
+     "ja": "承認サンプルとの照合",
+     "evidence": "00:36 on-screen text 'Compared with approval sample'",
+     "confusable": "mẫu / màu",
+     "confidence": "high"
+    },
+    {
+     "ko": "행택 / 가격택",
+     "vi": "Thẻ treo (hangtag)",
+     "zh": "吊牌",
+     "en": "Hang tag",
+     "ja": "下げ札",
+     "evidence": "00:40 on-screen text 'Hang tag for all size'",
+     "confusable": "thẻ / thể",
+     "confidence": "high"
+    },
+    {
+     "ko": "외관 및 만듦새 (공정 마감)",
+     "vi": "Ngoại quan và tay nghề gia công",
+     "zh": "外观及做工",
+     "en": "Visual and Workmanship",
+     "ja": "外観および仕上がり品質",
+     "evidence": "00:43 on-screen text 'Visual and Workmanship'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오염 자국",
+     "vi": "Vết bẩn",
+     "zh": "污渍",
+     "en": "Dirty mark",
+     "ja": "汚れマーク",
+     "evidence": "00:44 on-screen text 'Dirty mark'",
+     "confusable": "bẩn / bắn",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착제 자국 / 본드 자국",
+     "vi": "Vết keo dán",
+     "zh": "胶印 / 溢胶",
+     "en": "Glue mark",
+     "ja": "接着剤跡",
+     "evidence": "00:44 on-screen text 'glue mark'",
+     "confusable": "keo / kéo",
+     "confidence": "high"
+    },
+    {
+     "ko": "미정리 잔사 / 풀리지 않은 실밥",
+     "vi": "Đầu chỉ thừa chưa cắt",
+     "zh": "线头未剪",
+     "en": "Uncut long thread end",
+     "ja": "未処理の糸くず・糸端",
+     "evidence": "00:44 on-screen text 'uncut long thread end'",
+     "confusable": "chỉ / chì",
+     "confidence": "high"
+    },
+    {
+     "ko": "겉창(아웃솔) 파손 / 손상",
+     "vi": "Đế ngoài bị hỏng",
+     "zh": "大底破损",
+     "en": "Damaged outsole",
+     "ja": "アウトソール破損",
+     "evidence": "01:01 on-screen text 'damaged outsole'",
+     "confusable": "đế / để",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 비대칭 / 뒷굽 불균형",
+     "vi": "Gót giày không đối xứng",
+     "zh": "后跟不对称",
+     "en": "Asymmetry heel",
+     "ja": "ヒール左右非対称",
+     "evidence": "01:03 on-screen text 'asymmetry heel'",
+     "confusable": "gót / gọt",
+     "confidence": "high"
+    },
+    {
+     "ko": "사이즈 측정 / 치수 확인",
+     "vi": "Kiểm tra kích thước / size",
+     "zh": "尺码测量",
+     "en": "Size check",
+     "ja": "サイズ測定",
+     "evidence": "01:13 on-screen text 'Size Check'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "낙하 시험 (카톤 드롭 테스트)",
+     "vi": "Thử nghiệm thả rơi thùng carton",
+     "zh": "纸箱跌落测试",
+     "en": "Carton drop test",
+     "ja": "カートン落下試験",
+     "evidence": "01:18 on-screen text 'Carton drop test'",
+     "confusable": "thả / thà",
+     "confidence": "high"
+    },
+    {
+     "ko": "염색 견뢰도 시험 (이염 테스트)",
+     "vi": "Kiểm tra độ bền màu",
+     "zh": "色牢度测试",
+     "en": "Color fastness test",
+     "ja": "色堅牢度試験",
+     "evidence": "01:21 on-screen text 'Color fastness test'",
+     "confusable": "bền màu / biến màu",
+     "confidence": "high"
+    },
+    {
+     "ko": "금속 검출 (검침)",
+     "vi": "Dò kim loại",
+     "zh": "金属检测 / 检针",
+     "en": "Metal detection",
+     "ja": "金属検出 / 検針",
+     "evidence": "01:24 on-screen text 'Metal detection'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "피팅 확인 / 착화감 검사",
+     "vi": "Kiểm tra độ vừa vặn (fitting)",
+     "zh": "试穿检验",
+     "en": "Fitting check",
+     "ja": "フィッティング確認",
+     "evidence": "01:27 on-screen text 'Fitting check'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 접착 견뢰도 시험 (접착력 테스트)",
+     "vi": "Kiểm tra độ bám dính của đế",
+     "zh": "鞋底粘着力牢度测试",
+     "en": "Sole bonding fastness test",
+     "ja": "ソール接着強度試験",
+     "evidence": "01:36 on-screen text 'Sole bonding fastness test'",
+     "confusable": "dính / định",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 굴곡 시험 (내굴곡성 테스트)",
+     "vi": "Thử nghiệm uốn gập đế ngoài",
+     "zh": "大底耐折测试",
+     "en": "Flexing test on the outsole",
+     "ja": "アウトソール屈曲試験",
+     "evidence": "01:42 on-screen text 'Flexing test on the outsole'",
+     "confusable": "uốn / uống",
+     "confidence": "high"
+    },
+    {
+     "ko": "색상 편차 확인",
+     "vi": "Kiểm tra độ lệch màu",
+     "zh": "色差检查",
+     "en": "Color shade check",
+     "ja": "色合いチェック（色差確認）",
+     "evidence": "01:47 on-screen text 'Color shade check'",
+     "confusable": "lệch màu / lên màu",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 96.2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=VZi4gY0JIeo",
+   "topic": "Footwear quality control in a shoe factory: inspection points and common defects",
+   "errors": [],
+   "video_title": "Quality Control & Inspection - Footwear Manufacturing",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "밑창 부착",
+     "vi": "gán đế",
+     "zh": "贴底",
+     "en": "sole attaching",
+     "ja": "ソール圧着",
+     "evidence": "03:58 - Sole attaching",
+     "confusable": "gán đế / dán đế",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착력 시험기",
+     "vi": "máy đo lực dính đế",
+     "zh": "剥离强度试验机",
+     "en": "sole adhesion tester",
+     "ja": "接着力試験機",
+     "evidence": "04:26 - SOLE ADHESION TESTER",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가죽 두께 게이지",
+     "vi": "thước đo độ dày da",
+     "zh": "皮革厚度计",
+     "en": "leather thickness gauge",
+     "ja": "革厚み計",
+     "evidence": "04:26 - LEATHER THICKNESS GAUGE",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "풀그레인 가죽",
+     "vi": "da full grain",
+     "zh": "全粒面革",
+     "en": "full grain",
+     "ja": "フルグレインレザー",
+     "evidence": "05:36 - Full grain (F/G)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수정 가죽 (코렉티드 그레인)",
+     "vi": "da corrected grain",
+     "zh": "修面皮",
+     "en": "corrected grain",
+     "ja": "コレクテッドグレイン",
+     "evidence": "05:36 - Corrected grain (C/G)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "누벅",
+     "vi": "da nubuck",
+     "zh": "磨砂皮",
+     "en": "nubuck",
+     "ja": "ヌバック",
+     "evidence": "05:36 - Nubuck",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스웨이드",
+     "vi": "da lộn",
+     "zh": "绒面革",
+     "en": "suede",
+     "ja": "スエード",
+     "evidence": "05:36 - Suede",
+     "confusable": "da lộn / lộn da",
+     "confidence": "high"
+    },
+    {
+     "ko": "선심 (앞보강재)",
+     "vi": "mũi giày (toe puff)",
+     "zh": "港宝",
+     "en": "toe puff",
+     "ja": "先芯",
+     "evidence": "09:34 - Toe-puff",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "월형 (뒤꿈치 보강재)",
+     "vi": "hậu giày (counter stiffener)",
+     "zh": "后套",
+     "en": "counter stiffener",
+     "ja": "カウンター（月型）",
+     "evidence": "09:34 - Counter Stiffeners",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 라스팅 (앞코 결합)",
+     "vi": "gò mũi",
+     "zh": "前帮",
+     "en": "toe lasting",
+     "ja": "トウラスティング",
+     "evidence": "06:32 - toe lasting",
+     "confusable": "gò / gồ",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔 보드 (중창지)",
+     "vi": "giấy lót đế",
+     "zh": "中底板",
+     "en": "insole board",
+     "ja": "中底ボード",
+     "evidence": "08:24 - insole board",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "허리쇠 (섕크)",
+     "vi": "thanh thép định hình (shank)",
+     "zh": "钢勾心",
+     "en": "steel shank",
+     "ja": "シャンク（鉄芯）",
+     "evidence": "08:38 - steel shank",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인열 강도",
+     "vi": "độ bền xé",
+     "zh": "撕裂强度",
+     "en": "tear strength",
+     "ja": "引裂強度",
+     "evidence": "06:04 - Tear strength",
+     "confusable": "xé / xe",
+     "confidence": "high"
+    },
+    {
+     "ko": "인장 강도",
+     "vi": "độ bền kéo",
+     "zh": "抗拉强度",
+     "en": "tensile strength",
+     "ja": "引張強度",
+     "evidence": "07:42 - Tensile strength",
+     "confusable": "kéo / keo",
+     "confidence": "high"
+    },
+    {
+     "ko": "굴곡 시험",
+     "vi": "kiểm tra độ uốn gấp",
+     "zh": "耐折试验",
+     "en": "flexometer test",
+     "ja": "屈曲試験",
+     "evidence": "07:28 - Flexo-meter test",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "은면 파열 시험 (라스트미터 시험)",
+     "vi": "kiểm tra độ nứt rạn mặt da (lastometer)",
+     "zh": "崩裂试验 (破裂试验)",
+     "en": "lastometer test",
+     "ja": "ラストメーター試験",
+     "evidence": "07:14 - Lastometer test",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "색 견뢰도",
+     "vi": "độ bền màu",
+     "zh": "色牢度",
+     "en": "color fastness",
+     "ja": "染色堅ろう度",
+     "evidence": "06:18 - colour fastness",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내광 견뢰도",
+     "vi": "độ bền ánh sáng",
+     "zh": "耐光色牢度",
+     "en": "light fastness",
+     "ja": "耐光堅ろう度",
+     "evidence": "07:56 - Light fastness test",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내마모성",
+     "vi": "độ chịu mài mòn",
+     "zh": "耐磨性",
+     "en": "abrasion resistance",
+     "ja": "耐摩耗性",
+     "evidence": "08:52 - Abrasion resistance",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "경화제",
+     "vi": "chất làm cứng",
+     "zh": "固化剂",
+     "en": "hardener",
+     "ja": "硬化剤",
+     "evidence": "10:30 - Hardener requirement",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가수분해",
+     "vi": "thủy phân",
+     "zh": "水解",
+     "en": "hydrolysis",
+     "ja": "加水分解",
+     "evidence": "09:06 - hydrolysis",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "웰트",
+     "vi": "diềm chỉ (welt)",
+     "zh": "沿条",
+     "en": "welt",
+     "ja": "ウェルト",
+     "evidence": "09:06 - Welt",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재단 공정",
+     "vi": "bộ phận chặt / cắt",
+     "zh": "裁断课",
+     "en": "cutting department",
+     "ja": "裁断工程",
+     "evidence": "11:12 - CUTTING DEPARTMENT",
+     "confusable": "chặt / cắt",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉제 공정 (갑피 제화)",
+     "vi": "bộ phận may (closing)",
+     "zh": "针车课 (缝纫)",
+     "en": "closing department",
+     "ja": "製甲工程（縫製）",
+     "evidence": "11:12 - CLOSING DEPARTMENT",
+     "confusable": "may / máy",
+     "confidence": "high"
+    },
+    {
+     "ko": "제화 공정 (조립/결합)",
+     "vi": "bộ phận gò (lasting)",
+     "zh": "成型课 (结帮)",
+     "en": "lasting department",
+     "ja": "底付け工程（ラスティング）",
+     "evidence": "11:12 - LASTING DEPARTMENT",
+     "confusable": "gò / gồ",
+     "confidence": "high"
+    },
+    {
+     "ko": "열성형",
+     "vi": "định hình nhiệt",
+     "zh": "热定型",
+     "en": "heat setting",
+     "ja": "熱セット",
+     "evidence": "11:12 - HEAT SETTING",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "신발끈",
+     "vi": "dây giày",
+     "zh": "鞋带",
+     "en": "shoe laces",
+     "ja": "靴紐",
+     "evidence": "10:58 - PACKING LACES",
+     "confusable": "dây / dầy",
+     "confidence": "high"
+    },
+    {
+     "ko": "보강 테이프",
+     "vi": "băng keo gia cường",
+     "zh": "补强胶带",
+     "en": "reinforcement tape",
+     "ja": "補強テープ",
+     "evidence": "10:16 - tapes are used to reinforce",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 45.2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IGJv_qsgplA",
+   "topic": "Vietnamese QA/QC final inspection steps under AQL (kiểm xuất), defect classification",
+   "errors": [],
+   "video_title": "QUY TRÌNH CÁC BƯỚC FINAL INSPECTION - HƯỚNG DẪN QA/QC KIỂM XUẤT THEO AQL",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "최종 검사",
+     "vi": "kiểm xuất",
+     "zh": "最终检验",
+     "en": "final inspection",
+     "ja": "最終検査",
+     "evidence": "00:00 on-screen: 'QUY TRÌNH CÁC BƯỚC FINAL INSPECTION - HƯỚNG DẪN QA/QC KIỂM XUẤT THEO AQL'",
+     "confusable": "kiểm soát",
+     "confidence": "high"
+    },
+    {
+     "ko": "검사 신청 (부킹)",
+     "vi": "book kiểm",
+     "zh": "预约检验",
+     "en": "booking inspection",
+     "ja": "検査予約",
+     "evidence": "00:12 spoken & on-screen row 6: 'Booking inspection / Book kiểm hàng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "포장 명세서",
+     "vi": "danh sách đóng hàng",
+     "zh": "装箱单",
+     "en": "packing list",
+     "ja": "パッキングリスト",
+     "evidence": "01:33 spoken & on-screen row 5: 'Packing list / List đóng hàng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인라인 검사 (공정 검사)",
+     "vi": "kiểm inline",
+     "zh": "在线检验",
+     "en": "inline inspection",
+     "ja": "インライン検査",
+     "evidence": "09:16 spoken & on-screen row 4: 'Inline inspection with PASSED result'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "합격 판정",
+     "vi": "đạt",
+     "zh": "合格",
+     "en": "passed result",
+     "ja": "合格結果",
+     "evidence": "09:24 spoken: 'kết quả kiểm inline đó là phải đã được duyệt rồi / PASSED result'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "승인 샘플",
+     "vi": "mẫu duyệt",
+     "zh": "确认样",
+     "en": "approved sample",
+     "ja": "承認サンプル",
+     "evidence": "07:09 spoken & on-screen row 2: 'Approved sample / Mẫu duyệt'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "셰이드 밴드 (색상 편차 밴드)",
+     "vi": "dải màu độ lệch màu",
+     "zh": "色差带",
+     "en": "shade band",
+     "ja": "シェードバンド",
+     "evidence": "07:18 spoken: 'mẫu duyệt shade band / shade band cho hàng giặt'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "모형 샘플 (목업)",
+     "vi": "mẫu mockup",
+     "zh": "手板模型",
+     "en": "mockup",
+     "ja": "モックアップ",
+     "evidence": "07:22 spoken: 'phải có cái mockup đã được duyệt'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉인 샘플 (록 샘플)",
+     "vi": "mẫu niêm phong",
+     "zh": "封样",
+     "en": "lock sample",
+     "ja": "封印サンプル",
+     "evidence": "07:51 spoken: 'lock sample, tức là cái mẫu mà khách hàng... niêm phong lại'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "발주서",
+     "vi": "đơn đặt hàng PO",
+     "zh": "采购订单",
+     "en": "PO sheet",
+     "ja": "発注書",
+     "evidence": "16:12 spoken: 'PO sheet là cái đơn đặt hàng chính thức của khách hàng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업지시서 (테크팩)",
+     "vi": "tài liệu kỹ thuật",
+     "zh": "工艺技术包",
+     "en": "tech pack",
+     "ja": "仕様書",
+     "evidence": "08:35 spoken: 'PO sheet này, tech pack này...'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자재 명세서 (BOM)",
+     "vi": "danh sách nguyên phụ liệu",
+     "zh": "物料清单",
+     "en": "BOM",
+     "ja": "部品表",
+     "evidence": "11:59 on-screen row 1: 'approved material card and BOM'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "카톤 상자 (외박스)",
+     "vi": "thùng carton",
+     "zh": "外箱",
+     "en": "carton",
+     "ja": "カートン",
+     "evidence": "19:28 spoken: 'check carton là kiểm thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "골판지 패드 (간지)",
+     "vi": "đệm thùng",
+     "zh": "垫板",
+     "en": "cardboard",
+     "ja": "当て板",
+     "evidence": "20:29 spoken & 24:02: 'cardboard là cái đệm thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "일반 슬롯형 카톤 (A식 박스)",
+     "vi": "thùng A1",
+     "zh": "开槽纸箱",
+     "en": "regular slotted carton",
+     "ja": "みかん箱タイプ",
+     "evidence": "20:46 spoken: 'Regular Slotted Carton... loại thùng mà gập ở phía giữa'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "상하 덮개 분리형 상자",
+     "vi": "hộp lồng",
+     "zh": "天地盖箱",
+     "en": "telescoping box",
+     "ja": "テレスコープ箱",
+     "evidence": "21:35 spoken: 'Telescoping box... là cái việc lồng vào nhau'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "속포장 박스 (인너 박스)",
+     "vi": "hộp trong",
+     "zh": "内盒",
+     "en": "inner box",
+     "ja": "インナーボックス",
+     "evidence": "21:28 spoken: 'inner box, tức là cái thùng bên trong'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "겉박스 (아우터 박스)",
+     "vi": "thùng bên ngoài",
+     "zh": "外箱",
+     "en": "outer box",
+     "ja": "アウターボックス",
+     "evidence": "22:08 spoken: 'inner box và outer box'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "완전 겹침 카톤",
+     "vi": "thùng nắp chồng hoàn toàn",
+     "zh": "全叠盖纸箱",
+     "en": "full overlap carton",
+     "ja": "全蓋式段ボール箱",
+     "evidence": "22:42 spoken: 'full overlap carton... chờm 100% lên nhau'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "카톤 칸막이",
+     "vi": "vách ngăn thùng",
+     "zh": "纸箱隔板",
+     "en": "carton dividers",
+     "ja": "仕切り板",
+     "evidence": "26:40 spoken: 'carton dividers... là những cái vách ngăn để phân chia trong thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "모서리 앵글 보호대",
+     "vi": "thanh nẹp góc",
+     "zh": "纸护角",
+     "en": "angle bar",
+     "ja": "アングルバー",
+     "evidence": "28:10 spoken: 'Angle bar... gập hình tam giác như thế này... trợ lực cho cái nắp thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "카톤 테이프 (박스 테이프)",
+     "vi": "băng dính thùng",
+     "zh": "封箱胶带",
+     "en": "carton tape",
+     "ja": "カートンテープ",
+     "evidence": "34:53 spoken: 'Carton tape là băng dính thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "카톤 스티커",
+     "vi": "tem thùng",
+     "zh": "外箱贴标",
+     "en": "carton sticker",
+     "ja": "カートンステッカー",
+     "evidence": "35:30 spoken: 'Carton sticker là tem thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "순중량",
+     "vi": "trọng lượng tịnh",
+     "zh": "净重",
+     "en": "net weight",
+     "ja": "正味重量",
+     "evidence": "31:06 spoken: 'Net weight... tổng trọng lượng của hàng ở trong thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "총중량",
+     "vi": "trọng lượng cả bì",
+     "zh": "毛重",
+     "en": "gross weight",
+     "ja": "総重量",
+     "evidence": "31:08 spoken: 'Gross weight... tổng trọng lượng của thùng bao gồm cả vỏ thùng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "카톤 마킹 (쉬핑 마크)",
+     "vi": "thông tin in trên thùng",
+     "zh": "外箱唛头",
+     "en": "carton mark",
+     "ja": "荷印",
+     "evidence": "31:01 spoken: 'Carton mark hoặc là shipping mark'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "개별 비닐백 (단품 폴리백)",
+     "vi": "túi đơn",
+     "zh": "单件胶袋",
+     "en": "individual polybag",
+     "ja": "個別ポリ袋",
+     "evidence": "39:02 spoken: 'Individual polybag là cái túi đơn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "마스터 폴리백 (대포장 비닐백)",
+     "vi": "túi đùm",
+     "zh": "大胶袋",
+     "en": "master polybag",
+     "ja": "マスターポリ袋",
+     "evidence": "39:10 spoken: 'Master polybag là cái túi đùm'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "접지 방법",
+     "vi": "phương pháp gấp",
+     "zh": "折叠方法",
+     "en": "folding method",
+     "ja": "折り畳み方法",
+     "evidence": "45:30 spoken: 'Open polybag and check folding method / kiểm tra về phương pháp gấp gói'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "습자지 (티슈 페이퍼)",
+     "vi": "giấy gói",
+     "zh": "薄页纸",
+     "en": "tissue paper",
+     "ja": "薄紙",
+     "evidence": "46:03 spoken: 'Tissue paper, rồi cái silica gel...'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "실리카겔 (방습제)",
+     "vi": "hạt chống ẩm",
+     "zh": "干燥剂",
+     "en": "silica gel",
+     "ja": "シリカゲル",
+     "evidence": "46:07 spoken: 'Silica gel là cái hạt chống ẩm hay cái túi chống ẩm'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "행택 (걸이 태그)",
+     "vi": "thẻ treo",
+     "zh": "吊牌",
+     "en": "hang tag",
+     "ja": "下げ札",
+     "evidence": "47:50 spoken: 'Hang tag là thẻ treo này, price tag là thẻ giá...'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가격표",
+     "vi": "thẻ giá",
+     "zh": "价格标签",
+     "en": "price tag",
+     "ja": "値札",
+     "evidence": "47:53 spoken: 'Price tag là thẻ giá này'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "치명 결점 (치명 불량)",
+     "vi": "lỗi đặc biệt nghiêm trọng",
+     "zh": "致命缺陷",
+     "en": "critical defect",
+     "ja": "致命欠点",
+     "evidence": "44:48 spoken & 51:52: 'Critical defect là lỗi đặc biệt nghiêm trọng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "중결점 (주요 불량)",
+     "vi": "lỗi nặng",
+     "zh": "严重缺陷",
+     "en": "major defect",
+     "ja": "重欠点",
+     "evidence": "44:52 spoken: 'Major defect là lỗi nặng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "경결점 (경미 불량)",
+     "vi": "lỗi nhẹ",
+     "zh": "轻微缺陷",
+     "en": "minor defect",
+     "ja": "軽欠点",
+     "evidence": "44:56 spoken: 'Minor defect là lỗi nhẹ'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "치수 측정 (치수 검사)",
+     "vi": "kiểm tra thông số",
+     "zh": "尺寸测量",
+     "en": "check measurement",
+     "ja": "寸法測定",
+     "evidence": "55:04 spoken: 'Check measurement... kiểm tra về thông số'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검사 보고서 발행",
+     "vi": "xuất báo cáo",
+     "zh": "出具报告",
+     "en": "issue report",
+     "ja": "レポート発行",
+     "evidence": "56:06 spoken: 'Issue report là xuất báo cáo'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 73.6
+  }
+ ]
+}
