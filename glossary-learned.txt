@@ -98,3 +98,18 @@ PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
 실리카겔(방습제) = gói chống ẩm (hạt chống ẩm) = 干燥剂 = silica gel = シリカゲル
 카톤 스티커 = tem thùng = 外箱贴纸 = carton sticker = カートンラベル
 패킹 리스트(포장 명세서) = packing list (danh sách đóng hàng) = 装箱单 = packing list = パッキングリスト
+# 2026-12-25 설비·공구·금형 (유튜브: TPR 원형 사출기 제어반 설명, 대만 뒤축 성형기 소개, 공장 공구 한국어-베트남어 어휘 + 12-23 보류분 신발 밑창 공장 설비명)
+스카이빙기 = máy lạng (máy lạng da) = 削皮机 = skiving machine = 漉き機
+버핑기 = máy mài = 打粗机 = buffing machine = バフ機
+분쇄기(크러셔) = máy nghiền = 破碎机 = crusher = 粉砕機
+가류기(가류 가마) = lò lưu hóa = 硫化罐 = vulcanizing autoclave = 加硫缶
+로터리 사출기(원형 사출기) = máy ép mâm tròn (máy mâm) = 圆盘射出机 (圆盘机) = rotary injection machine = ロータリー射出成形機
+뒤축 성형기(백파트 성형기) = máy định hình gót = 后踵定型机 = back part moulding machine = 
+형개 / 형체(금형 열기/닫기) (×혼동: 형체=모양) = mở khuôn / đóng khuôn = 开模/合模 = mold open / mold close = 型開き/型締め
+알루미늄 금형 = khuôn nhôm = 铝模 = aluminum mold = アルミ金型
+제어반(전기 판넬) = tủ điện = 电控柜 = control cabinet = 制御盤
+온도 조절기 = đồng hồ nhiệt = 温控表 = temperature controller = 温度調節器
+비상 정지 = dừng khẩn cấp = 紧急停止 (急停) = emergency stop = 非常停止
+에어 컴프레서 = máy nén khí = 空压机 = air compressor = エアコンプレッサー
+노기스(캘리퍼스) = thước kẹp = 游标卡尺 = vernier caliper = ノギス
+구리스 (×혼동: 그리스) = mỡ bôi trơn = 黄油 (润滑脂) = grease = グリース
