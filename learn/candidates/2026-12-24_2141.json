@@ -1,0 +1,880 @@
+{
+ "generated_at": "2026-12-24T21:21:23.236834Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=So-5WsM97uA",
+   "topic": "Shoe production assembly line machines: toe lasting machine and other footwear making equipment names",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=OIeyceJXMok",
+   "topic": "Taiwanese shoe machinery: toe/backpart (heel counter) molding machine, Chinese machine names",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "YM-7060-3PC 四冷空壓氣袋後踵定型機 Back part moulding machine with air bag - 4 coolers",
+   "language_of_video": "zh-TW",
+   "terms": [
+    {
+     "ko": "백파트 성형기",
+     "vi": "máy định hình gót",
+     "zh": "后踵定型机",
+     "en": "back part moulding machine",
+     "ja": "ヒールカウンターフォーミングマシン",
+     "evidence": "00:16 四冷空壓氣袋後踵定型機 Back part moulding machine",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "에어백",
+     "vi": "túi khí",
+     "zh": "气袋",
+     "en": "air bag",
+     "ja": "エアバッグ",
+     "evidence": "00:17 空壓氣袋 / air bag",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "알루미늄 금형",
+     "vi": "khuôn nhôm",
+     "zh": "铝模",
+     "en": "aluminum mold",
+     "ja": "アルミ金型",
+     "evidence": "00:39 本機台採用特製鋁模 / special aluminum molds",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "냉각 성형",
+     "vi": "định hình lạnh",
+     "zh": "冷定型",
+     "en": "cold molding",
+     "ja": "コールドフォーミング",
+     "evidence": "01:00 鞋面冷定型鋁模 / Cold molding for uppers",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피",
+     "vi": "mũ giày",
+     "zh": "鞋面",
+     "en": "shoe upper",
+     "ja": "甲革",
+     "evidence": "01:00 鞋面冷定型鋁模 / Cold molding for uppers",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외형 금형",
+     "vi": "khuôn ngoài",
+     "zh": "外模",
+     "en": "outer mold",
+     "ja": "外型",
+     "evidence": "01:04 外模泛空氣袋，不需額外訂製外模",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "압착",
+     "vi": "ép",
+     "zh": "压著",
+     "en": "pressing",
+     "ja": "圧着",
+     "evidence": "01:21 獲得漂亮的壓著效果 / press",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "십자 레이저 투영 위치결정",
+     "vi": "định vị chiếu chữ thập",
+     "zh": "投影定位",
+     "en": "cross positioning light",
+     "ja": "十字ポインター位置決め",
+     "evidence": "01:24 投影定位 / Cross positioning light",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원터치 분리 장치",
+     "vi": "cơ cấu tháo nhanh",
+     "zh": "快拆装置",
+     "en": "quick-release device",
+     "ja": "クイックリリース装置",
+     "evidence": "01:31 快拆下模裝置 / quick-release device",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "냉각 장치",
+     "vi": "hệ thống làm lạnh",
+     "zh": "冷却系统",
+     "en": "cooling system",
+     "ja": "冷却システム",
+     "evidence": "00:55 本機台可提供高效之冷卻系統 / cooling system",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 111.6
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=MLgZocyMyQA",
+   "topic": "Vietnamese TPR shoe sole injection machine with rotary table of 30 molds, PLC control cabinet",
+   "errors": [],
+   "video_title": "Lên Tủ Điện Mới Cho Máy Dĩa Mâm Tròn",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "로터리 테이블 신발 밑창 사출기",
+     "vi": "máy dĩa mâm tròn",
+     "zh": "圆盘机",
+     "en": "rotary table sole injection machine",
+     "ja": "ロータリー式ソール射出成形機",
+     "evidence": "00:01",
+     "confusable": "máy đĩa mâm tròn",
+     "confidence": "high"
+    },
+    {
+     "ko": "전장 박스 / 제어반",
+     "vi": "tủ điện",
+     "zh": "电控柜",
+     "en": "electrical control cabinet",
+     "ja": "配電盤 / 制御盤",
+     "evidence": "00:02",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "PLC (프로그래머블 로직 컨트롤러)",
+     "vi": "PLC",
+     "zh": "PLC",
+     "en": "PLC",
+     "ja": "PLC",
+     "evidence": "00:11",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "형체 (금형 닫힘)",
+     "vi": "đóng khuôn",
+     "zh": "关模",
+     "en": "close mold",
+     "ja": "型締め",
+     "evidence": "00:27",
+     "confusable": "mở khuôn",
+     "confidence": "high"
+    },
+    {
+     "ko": "형개 (금형 열림)",
+     "vi": "mở khuôn",
+     "zh": "开模",
+     "en": "open mold",
+     "ja": "型開き",
+     "evidence": "00:27",
+     "confusable": "đóng khuôn",
+     "confidence": "high"
+    },
+    {
+     "ko": "턴테이블 / 회전반",
+     "vi": "mâm xoay",
+     "zh": "转盘",
+     "en": "rotary disk",
+     "ja": "ターンテーブル",
+     "evidence": "00:27",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "계량 / 가소화 (스크루 회전)",
+     "vi": "lấy keo",
+     "zh": "绞料",
+     "en": "reamer material",
+     "ja": "可塑化 / 計量",
+     "evidence": "00:28",
+     "confusable": "nạp liệu",
+     "confidence": "high"
+    },
+    {
+     "ko": "사출 (원료 주입)",
+     "vi": "bắn keo",
+     "zh": "射料",
+     "en": "injection material",
+     "ja": "射出",
+     "evidence": "00:28",
+     "confusable": "tiêm liệu",
+     "confidence": "high"
+    },
+    {
+     "ko": "석백 / 사퇴 (스크루 후퇴)",
+     "vi": "lùi trục vít",
+     "zh": "射退",
+     "en": "suck back",
+     "ja": "サックバック / 射退",
+     "evidence": "00:28",
+     "confusable": "bắn lùi",
+     "confidence": "high"
+    },
+    {
+     "ko": "유압 펌프",
+     "vi": "bơm dầu",
+     "zh": "泵浦",
+     "en": "pump",
+     "ja": "油圧ポンプ",
+     "evidence": "00:28",
+     "confusable": "bơm thủy lực",
+     "confidence": "high"
+    },
+    {
+     "ko": "턴테이블 정지",
+     "vi": "dừng mâm xoay",
+     "zh": "转盘暂停",
+     "en": "turn table stop",
+     "ja": "ターンテーブル停止",
+     "evidence": "00:28",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전원 스위치",
+     "vi": "công tắc nguồn",
+     "zh": "电源开关",
+     "en": "power switch",
+     "ja": "電源スイッチ",
+     "evidence": "00:28",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수동",
+     "vi": "thủ công",
+     "zh": "手动",
+     "en": "manual",
+     "ja": "手動",
+     "evidence": "00:28",
+     "confusable": "tay",
+     "confidence": "high"
+    },
+    {
+     "ko": "자동",
+     "vi": "tự động",
+     "zh": "自动",
+     "en": "auto",
+     "ja": "自動",
+     "evidence": "00:28",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자동 시작",
+     "vi": "khởi động tự động",
+     "zh": "自动启动",
+     "en": "auto start",
+     "ja": "自動起動",
+     "evidence": "00:28",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비상 정지",
+     "vi": "dừng khẩn cấp",
+     "zh": "紧急停止",
+     "en": "emergency stop",
+     "ja": "非常停止",
+     "evidence": "00:28",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "터치스크린",
+     "vi": "màn hình cảm ứng",
+     "zh": "触摸屏",
+     "en": "touch screen",
+     "ja": "タッチパネル",
+     "evidence": "00:37",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "메인 사출기 (주기)",
+     "vi": "máy chủ",
+     "zh": "主机",
+     "en": "main host",
+     "ja": "メイン機",
+     "evidence": "00:36",
+     "confusable": "đầu chính",
+     "confidence": "high"
+    },
+    {
+     "ko": "보조 사출기 (부기)",
+     "vi": "máy phụ",
+     "zh": "副机",
+     "en": "auxiliary host",
+     "ja": "サブ機",
+     "evidence": "00:36",
+     "confusable": "đầu phụ",
+     "confidence": "high"
+    },
+    {
+     "ko": "금형 위치별 사출량 설정",
+     "vi": "bổ tĩnh",
+     "zh": "模位射量",
+     "en": "mold position shot size",
+     "ja": "型位置別射出量設定",
+     "evidence": "00:36",
+     "confusable": "bố tỉnh",
+     "confidence": "high"
+    },
+    {
+     "ko": "압력 및 유량 설정",
+     "vi": "áp dòng",
+     "zh": "压力流量",
+     "en": "pressure and flow",
+     "ja": "圧力・流量",
+     "evidence": "00:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "시간 설정 (타이머)",
+     "vi": "lập giờ",
+     "zh": "时间设定",
+     "en": "timer setting",
+     "ja": "時間設定",
+     "evidence": "00:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "입출력 신호",
+     "vi": "In/Out",
+     "zh": "输入输出",
+     "en": "I/O",
+     "ja": "入出力",
+     "evidence": "00:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가동 모니터링",
+     "vi": "giám sát hoạt động",
+     "zh": "监控画面",
+     "en": "operation monitor",
+     "ja": "稼働監視",
+     "evidence": "00:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "시스템 설정",
+     "vi": "thiết lập hệ thống",
+     "zh": "系统参数",
+     "en": "system settings",
+     "ja": "システム設定",
+     "evidence": "00:36",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "온도 컨트롤러",
+     "vi": "đồng hồ nhiệt",
+     "zh": "温控表",
+     "en": "temperature controller",
+     "ja": "温調計",
+     "evidence": "00:48",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전자접촉기 (마그네트 스위치)",
+     "vi": "khởi động từ",
+     "zh": "交流接触器",
+     "en": "magnetic contactor",
+     "ja": "電磁接触器",
+     "evidence": "01:19",
+     "confusable": "công tắc tơ",
+     "confidence": "high"
+    },
+    {
+     "ko": "무접점 릴레이 (SSR)",
+     "vi": "rơ le bán dẫn",
+     "zh": "固态继电器",
+     "en": "solid state relay",
+     "ja": "ソリッドステートリレー",
+     "evidence": "03:13",
+     "confusable": "SSR",
+     "confidence": "high"
+    },
+    {
+     "ko": "히터 전선 / 열선",
+     "vi": "dây nhiệt",
+     "zh": "发热线",
+     "en": "heating wire",
+     "ja": "ヒーター線",
+     "evidence": "03:40",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수평형 사출성형기",
+     "vi": "máy nằm",
+     "zh": "卧式注塑机",
+     "en": "horizontal injection molding machine",
+     "ja": "横型射出成形機",
+     "evidence": "04:48",
+     "confusable": "máy ép nằm",
+     "confidence": "high"
+    },
+    {
+     "ko": "사출기 제어기 모델 PS360",
+     "vi": "bộ điều khiển PS 360",
+     "zh": "PS360控制器",
+     "en": "PS360 injection controller",
+     "ja": "PS360コントローラー",
+     "evidence": "05:11",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "TPR/TPU 시스템",
+     "vi": "hệ điều hành TPR/TPU",
+     "zh": "TPR/TPU系统",
+     "en": "TPR/TPU system",
+     "ja": "TPR/TPUシステム",
+     "evidence": "05:58",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 310.3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4csD8_wljZs",
+   "topic": "Korean-Vietnamese vocabulary of mechanical hand tools used in factories",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "TỪ VỰNG TIẾNG HÀN DỤNG CỤ CƠ KHÍ",
+   "language_of_video": "Vietnamese, Korean",
+   "terms": [
+    {
+     "ko": "도구",
+     "vi": "Dụng cụ",
+     "zh": "工具",
+     "en": "tool",
+     "ja": "道具",
+     "evidence": "00:13",
+     "confusable": "dụng cụ",
+     "confidence": "high"
+    },
+    {
+     "ko": "공구함",
+     "vi": "Hộp đựng dụng cụ",
+     "zh": "工具箱",
+     "en": "toolbox",
+     "ja": "工具箱",
+     "evidence": "00:23",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "드라이버",
+     "vi": "Tô vít",
+     "zh": "螺丝刀",
+     "en": "screwdriver",
+     "ja": "ドライバー",
+     "evidence": "00:33",
+     "confusable": "tô vít / tuốc nơ vít",
+     "confidence": "high"
+    },
+    {
+     "ko": "십자 드라이버",
+     "vi": "Tô vít 4 cạnh",
+     "zh": "十字螺丝刀",
+     "en": "Phillips screwdriver",
+     "ja": "プラスドライバー",
+     "evidence": "00:43",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "일자 드라이버",
+     "vi": "Tô vít 2 cạnh",
+     "zh": "一字螺丝刀",
+     "en": "flathead screwdriver",
+     "ja": "マイナスドライバー",
+     "evidence": "00:53",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "구리스",
+     "vi": "Mỡ bôi trơn",
+     "zh": "润滑脂",
+     "en": "grease",
+     "ja": "グリース",
+     "evidence": "01:03",
+     "confusable": "mỡ / mở",
+     "confidence": "high"
+    },
+    {
+     "ko": "칼",
+     "vi": "Dao",
+     "zh": "刀",
+     "en": "knife",
+     "ja": "ナイフ",
+     "evidence": "01:13",
+     "confusable": "dao / dạo",
+     "confidence": "high"
+    },
+    {
+     "ko": "가위",
+     "vi": "Kéo",
+     "zh": "剪刀",
+     "en": "scissors",
+     "ja": "ハサミ",
+     "evidence": "01:23",
+     "confusable": "kéo / kẹo",
+     "confidence": "high"
+    },
+    {
+     "ko": "망치",
+     "vi": "Búa",
+     "zh": "锤子",
+     "en": "hammer",
+     "ja": "ハンマー",
+     "evidence": "01:33",
+     "confusable": "búa / bùa",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무 망치",
+     "vi": "Búa cao su",
+     "zh": "橡胶锤",
+     "en": "rubber mallet",
+     "ja": "ゴムハンマー",
+     "evidence": "01:43",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "드릴",
+     "vi": "Máy khoan",
+     "zh": "电钻",
+     "en": "drill",
+     "ja": "ドリル",
+     "evidence": "02:43",
+     "confusable": "khoan / khoang",
+     "confidence": "high"
+    },
+    {
+     "ko": "기리",
+     "vi": "Mũi khoan",
+     "zh": "钻头",
+     "en": "drill bit",
+     "ja": "キリ",
+     "evidence": "03:13",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "절삭유",
+     "vi": "Dầu làm mát",
+     "zh": "切削油",
+     "en": "cutting fluid",
+     "ja": "切削油",
+     "evidence": "03:23",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비트",
+     "vi": "Đầu mũi khoan",
+     "zh": "批头",
+     "en": "driver bit",
+     "ja": "ビット",
+     "evidence": "04:03",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "바이스",
+     "vi": "Êtô",
+     "zh": "虎钳",
+     "en": "bench vise",
+     "ja": "万力",
+     "evidence": "04:13",
+     "confusable": "ê-tô",
+     "confidence": "high"
+    },
+    {
+     "ko": "마이크로미터",
+     "vi": "Thước panme",
+     "zh": "千分尺",
+     "en": "micrometer",
+     "ja": "マイクロメーター",
+     "evidence": "04:43",
+     "confusable": "panme",
+     "confidence": "high"
+    },
+    {
+     "ko": "자",
+     "vi": "Thước",
+     "zh": "直尺",
+     "en": "ruler",
+     "ja": "定規",
+     "evidence": "04:53",
+     "confusable": "thước",
+     "confidence": "high"
+    },
+    {
+     "ko": "줄자",
+     "vi": "Thước dây",
+     "zh": "卷尺",
+     "en": "tape measure",
+     "ja": "メジャー",
+     "evidence": "05:03",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "노기스",
+     "vi": "Thước kẹp",
+     "zh": "游标卡尺",
+     "en": "vernier caliper",
+     "ja": "ノギス",
+     "evidence": "05:13",
+     "confusable": "thước kẹp",
+     "confidence": "high"
+    },
+    {
+     "ko": "연마기",
+     "vi": "Máy mài",
+     "zh": "研磨机",
+     "en": "grinder",
+     "ja": "研磨機",
+     "evidence": "05:23",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "연마석",
+     "vi": "Đá mài",
+     "zh": "砂轮",
+     "en": "grinding wheel",
+     "ja": "砥石",
+     "evidence": "05:33",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "너트",
+     "vi": "Êcu",
+     "zh": "螺母",
+     "en": "nut",
+     "ja": "ナット",
+     "evidence": "05:43",
+     "confusable": "êcu / đai ốc",
+     "confidence": "high"
+    },
+    {
+     "ko": "볼트",
+     "vi": "Bulông",
+     "zh": "螺栓",
+     "en": "bolt",
+     "ja": "ボルト",
+     "evidence": "05:53",
+     "confusable": "bulông",
+     "confidence": "high"
+    },
+    {
+     "ko": "나사",
+     "vi": "Vít",
+     "zh": "螺丝",
+     "en": "screw",
+     "ja": "ネジ",
+     "evidence": "06:03",
+     "confusable": "vít / vịt",
+     "confidence": "high"
+    },
+    {
+     "ko": "와셔",
+     "vi": "Long đen",
+     "zh": "垫圈",
+     "en": "washer",
+     "ja": "ワッシャー",
+     "evidence": "06:23",
+     "confusable": "long đen / vòng đệm",
+     "confidence": "high"
+    },
+    {
+     "ko": "사포",
+     "vi": "Giấy ráp",
+     "zh": "砂纸",
+     "en": "sandpaper",
+     "ja": "紙やすり",
+     "evidence": "06:53",
+     "confusable": "giấy ráp / giấy nhám",
+     "confidence": "high"
+    },
+    {
+     "ko": "그라인더",
+     "vi": "Máy mài cầm tay",
+     "zh": "角磨机",
+     "en": "angle grinder",
+     "ja": "ディスクグラインダー",
+     "evidence": "07:43",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "니퍼",
+     "vi": "Kìm cắt",
+     "zh": "斜口钳",
+     "en": "diagonal pliers",
+     "ja": "ニッパー",
+     "evidence": "08:03",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "펜치",
+     "vi": "Kìm",
+     "zh": "钳子",
+     "en": "pliers",
+     "ja": "ペンチ",
+     "evidence": "08:13",
+     "confusable": "kìm / kềm",
+     "confidence": "high"
+    },
+    {
+     "ko": "라디오 펜치",
+     "vi": "Kìm mỏ dài",
+     "zh": "尖嘴钳",
+     "en": "needle-nose pliers",
+     "ja": "ラジオペンチ",
+     "evidence": "08:23",
+     "confusable": "kìm mỏ nhọn / kìm mỏ dài",
+     "confidence": "high"
+    },
+    {
+     "ko": "스패너",
+     "vi": "Cờ lê",
+     "zh": "扳手",
+     "en": "wrench",
+     "ja": "スパナ",
+     "evidence": "09:33",
+     "confusable": "cờ lê",
+     "confidence": "high"
+    },
+    {
+     "ko": "에어 컴프레셔",
+     "vi": "Máy nén khí",
+     "zh": "空气压缩机",
+     "en": "air compressor",
+     "ja": "エアコンプレッサー",
+     "evidence": "10:53",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "페인트",
+     "vi": "Sơn",
+     "zh": "油漆",
+     "en": "paint",
+     "ja": "ペンキ",
+     "evidence": "11:33",
+     "confusable": "sơn / sờn",
+     "confidence": "high"
+    },
+    {
+     "ko": "붓",
+     "vi": "Chổi quét sơn",
+     "zh": "油漆刷",
+     "en": "paint brush",
+     "ja": "刷毛",
+     "evidence": "12:03",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업대",
+     "vi": "Bàn thao tác",
+     "zh": "工作台",
+     "en": "workbench",
+     "ja": "作業台",
+     "evidence": "12:33",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "마스크",
+     "vi": "Khẩu trang",
+     "zh": "口罩",
+     "en": "mask",
+     "ja": "マスク",
+     "evidence": "12:53",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전모",
+     "vi": "Mũ bảo hộ",
+     "zh": "安全帽",
+     "en": "hard hat",
+     "ja": "安全ヘルメット",
+     "evidence": "13:03",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "귀마개",
+     "vi": "Nút bịt tai",
+     "zh": "耳塞",
+     "en": "earplugs",
+     "ja": "耳栓",
+     "evidence": "13:13",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전화",
+     "vi": "Giày bảo hộ",
+     "zh": "劳保鞋",
+     "en": "safety shoes",
+     "ja": "安全靴",
+     "evidence": "13:23",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업복",
+     "vi": "Quần áo lao động",
+     "zh": "工作服",
+     "en": "workwear",
+     "ja": "作業服",
+     "evidence": "13:33",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 90.8
+  }
+ ]
+}
