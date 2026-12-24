@@ -1,5 +1,5 @@
-# 2026-12-24 품질 불량·검사 표현
-https://www.youtube.com/watch?v=v54T-zA_nuI | Chinese-Vietnamese vocabulary of visual/appearance defects (外观不良) used by factory QC inspectors
-https://www.youtube.com/watch?v=2NLxDo4CPbM | Footwear quality control inspection: shoe defects checked at the factory (bonding, stitching, cosmetic, measurements)
-https://www.youtube.com/watch?v=VZi4gY0JIeo | Footwear quality control in a shoe factory: inspection points and common defects
-https://www.youtube.com/watch?v=IGJv_qsgplA | Vietnamese QA/QC final inspection steps under AQL (kiểm xuất), defect classification
+# 2026-12-25 설비·공구·금형
+https://www.youtube.com/watch?v=So-5WsM97uA | Shoe production assembly line machines: toe lasting machine and other footwear making equipment names
+https://www.youtube.com/watch?v=OIeyceJXMok | Taiwanese shoe machinery: toe/backpart (heel counter) molding machine, Chinese machine names
+https://www.youtube.com/watch?v=MLgZocyMyQA | Vietnamese TPR shoe sole injection machine with rotary table of 30 molds, PLC control cabinet
+https://www.youtube.com/watch?v=4csD8_wljZs | Korean-Vietnamese vocabulary of mechanical hand tools used in factories
