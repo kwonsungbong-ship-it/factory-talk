@@ -113,3 +113,19 @@ PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
 에어 컴프레서 = máy nén khí = 空压机 = air compressor = エアコンプレッサー
 노기스(캘리퍼스) = thước kẹp = 游标卡尺 = vernier caliper = ノギス
 구리스 (×혼동: 그리스) = mỡ bôi trơn = 黄油 (润滑脂) = grease = グリース
+# 2026-12-26 생산관리·납기·회의·지시 표현 (유튜브: 생산관리(生管) 중국어-베트남어 어휘, 대만 공장 생관 업무·진도 추적 해설)
+생산관리(생관) = sinh quản (quản lý sản xuất) = 生管 = production control = 生産管理
+진도(생산 진척) = tiến độ = 进度 = progress = 進捗
+공정(작업 단계) (×혼동: 공장) = công đoạn = 工序 = operation / process step = 工程
+재공(재공품) = hàng dở dang (bán thành phẩm) = 在制品 (在制) = work in process (WIP) = 仕掛品
+외주(임가공) = gia công ngoài = 外包 (外发) = outsourcing / subcontracting = 外注
+생산 일보 = báo cáo sản xuất ngày = 生产日报表 (日报) = daily production report = 生産日報
+작업 배정(배공) = phân công (giao việc) = 派工 = work dispatching = 差立て
+생산능력(케파) = năng lực sản xuất (công suất) = 产能 = capacity = 生産能力
+납기 지연(납기 이상) = chậm giao hàng (trễ hàng) = 交期延误 (交期异常) = delivery delay = 納期遅れ
+이상 발생 = phát sinh bất thường = 异常 = abnormality = 異常発生
+독촉(진도 독촉) = đôn đốc = 督促 (跟催) = follow up / expedite = 督促
+자주검사(자체 검사) = tự kiểm tra = 自检 = self-inspection = 自主検査
+시생산(시험 생산) = sản xuất thử = 试产 (试做) = trial production = 試作
+협력사(공급업체) = nhà cung ứng (nhà cung cấp) = 供应商 = supplier = サプライヤー
+생산 효율 = hiệu suất = 效率 = efficiency = 生産効率
