@@ -1,0 +1,631 @@
+{
+ "generated_at": "2026-12-25T21:21:20.401112Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=-M4pFxxfBiM",
+   "topic": "Vietnamese-Chinese vocabulary for production control (生管, sinh quản): scheduling, delivery dates, material shortage, progress follow-up",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Tiếng Trung Sinh quản - Quản lý sản xuất trong nhà xưởng",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "생산관리 (생관)",
+     "vi": "sinh quản (quản lý sản xuất)",
+     "zh": "生管",
+     "en": "production control",
+     "ja": "生産管理",
+     "evidence": "00:46 生管 Shēngguǎn: Sinh quản (Quản lý sản xuất)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "담당",
+     "vi": "phụ trách",
+     "zh": "负责",
+     "en": "in charge of",
+     "ja": "担当",
+     "evidence": "01:08 负责 Fùzé: phụ trách",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업장 (작업 분공장)",
+     "vi": "phân xưởng (nhà xưởng)",
+     "zh": "车间",
+     "en": "workshop",
+     "ja": "作業場",
+     "evidence": "01:14 车间 chējiān: phân xưởng, nhà xưởng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "독촉 (재촉)",
+     "vi": "đôn đốc (đốc thúc)",
+     "zh": "督促",
+     "en": "urge (follow up)",
+     "ja": "督促",
+     "evidence": "01:18 督促 dūcù: đôn đốc, đốc thúc",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "점검 (검사)",
+     "vi": "kiểm tra",
+     "zh": "检查",
+     "en": "inspect (check)",
+     "ja": "検査",
+     "evidence": "01:21 检查 jiǎnchá: kiểm tra",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "실행 (집행)",
+     "vi": "chấp hành (thực hiện)",
+     "zh": "执行",
+     "en": "execute (implement)",
+     "ja": "執行",
+     "evidence": "01:26 执行 zhíxíng: chấp hành, thực hiện",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "일일 생산 계획",
+     "vi": "kế hoạch sản xuất theo ngày",
+     "zh": "日生产计划",
+     "en": "daily production plan",
+     "ja": "日別生産計画",
+     "evidence": "01:38 日生产计划 rì shēngchǎn jìhuà",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "통제 (관리)",
+     "vi": "khống chế (kiểm soát)",
+     "zh": "控制",
+     "en": "control",
+     "ja": "制御 (コントロール)",
+     "evidence": "03:02 控制 kòngzhì: khống chế, kiểm soát",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "진도 (진척)",
+     "vi": "tiến độ",
+     "zh": "进度",
+     "en": "progress (schedule)",
+     "ja": "進度",
+     "evidence": "03:12 进度 jìndù",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "진도 관리 (진도 제어)",
+     "vi": "kiểm soát tiến độ",
+     "zh": "进度控制",
+     "en": "progress control",
+     "ja": "進度管理",
+     "evidence": "03:13 进度控制 jìndù kòngzhì",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "최적화",
+     "vi": "tối ưu hóa",
+     "zh": "优化",
+     "en": "optimize",
+     "ja": "最適化",
+     "evidence": "04:38 优化 yōuhuà: tối ưu hóa",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공정 흐름 (절차)",
+     "vi": "lưu trình (quy trình)",
+     "zh": "流程",
+     "en": "process flow",
+     "ja": "工程フロー",
+     "evidence": "04:47 流程 liúchéng: lưu trình",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산 일정 계획 (배정)",
+     "vi": "lịch trình (lên lịch)",
+     "zh": "排程",
+     "en": "scheduling",
+     "ja": "日程計画 (スケジューリング)",
+     "evidence": "04:50 排程 páichéng: lịch trình",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자재 (원부자재)",
+     "vi": "vật liệu",
+     "zh": "物料",
+     "en": "material",
+     "ja": "資材 (部材)",
+     "evidence": "04:59 物料 wùliào: vật liệu",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "확인",
+     "vi": "xác nhận",
+     "zh": "确认",
+     "en": "confirm (confirmation)",
+     "ja": "確認",
+     "evidence": "05:01 确认 quèrèn: xác nhận",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "효율 (효율성)",
+     "vi": "hiệu suất",
+     "zh": "效率",
+     "en": "efficiency",
+     "ja": "効率",
+     "evidence": "05:02 效率 xiàolǜ: hiệu suất",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공정 (작업 단계)",
+     "vi": "quá trình (khâu, trình tự làm việc)",
+     "zh": "工序",
+     "en": "work process (operation step)",
+     "ja": "工程 (作業工程)",
+     "evidence": "06:25 工序 gōngxù: quá trình, khâu, trình tự làm việc",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "품질",
+     "vi": "chất lượng",
+     "zh": "质量",
+     "en": "quality",
+     "ja": "品質",
+     "evidence": "06:33 质量 zhìliàng: chất lượng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자체 검사",
+     "vi": "tự kiểm tra",
+     "zh": "自检",
+     "en": "self-inspection",
+     "ja": "自己検査",
+     "evidence": "06:39 自检 zìjiǎn: tự kiểm tra",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정리 (5S)",
+     "vi": "chỉnh lý (chỉnh đốn)",
+     "zh": "整理",
+     "en": "sort (tidying up)",
+     "ja": "整理",
+     "evidence": "07:07 整理 Zhěnglǐ: Chỉnh lý, chỉnh đốn",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기록",
+     "vi": "ghi chép lại",
+     "zh": "记录",
+     "en": "record (log)",
+     "ja": "記録",
+     "evidence": "07:11 记录 jìlù: ghi chép lại",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보전 (유지 보수)",
+     "vi": "duy tu (bảo dưỡng)",
+     "zh": "维修",
+     "en": "maintenance (repair)",
+     "ja": "保全 (メンテナンス)",
+     "evidence": "07:13 维修 wéixiū: duy tu, bảo dưỡng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "적시 (신속히)",
+     "vi": "kịp thời",
+     "zh": "及时",
+     "en": "timely (promptly)",
+     "ja": "適時 (タイムリー)",
+     "evidence": "07:18 及时 jíshí: kịp thời",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "피드백 (보고)",
+     "vi": "phản ánh",
+     "zh": "反映",
+     "en": "report back (feedback)",
+     "ja": "報告 (反映)",
+     "evidence": "07:20 反映 fǎnyìng: phản ánh",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "개선",
+     "vi": "cải tiến",
+     "zh": "改进",
+     "en": "improvement",
+     "ja": "改善",
+     "evidence": "08:36 改进 gǎijìn: cải tiến",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "대책 (조치)",
+     "vi": "biện pháp (cách xử trí)",
+     "zh": "措施",
+     "en": "measure (countermeasure)",
+     "ja": "措置 (対策)",
+     "evidence": "08:38 措施 cuòshī: biện pháp, cách xử trí",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "5S 관리",
+     "vi": "quản lý 5S",
+     "zh": "5S管理",
+     "en": "5S management",
+     "ja": "5S管理",
+     "evidence": "09:44 5S管理 5S guǎnlǐ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "책정 (수립)",
+     "vi": "vạch ra (định ra)",
+     "zh": "拟定",
+     "en": "formulate (draft)",
+     "ja": "策定",
+     "evidence": "10:48 拟定 Nǐdìng: Vạch ra, định ra",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "목표 달성",
+     "vi": "đạt được mục tiêu",
+     "zh": "达成目标",
+     "en": "achieve target",
+     "ja": "目標達成",
+     "evidence": "11:12 达成...目标 dáchéng ... mùbiāo",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "시작품 제작 (시운전 생산)",
+     "vi": "sản xuất thử",
+     "zh": "试做",
+     "en": "trial production (trial run)",
+     "ja": "試作",
+     "evidence": "11:54 试做 shìzuò: sản xuất thử",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원자재 (원료 및 자재)",
+     "vi": "nguyên vật liệu",
+     "zh": "原物料",
+     "en": "raw materials",
+     "ja": "原材料",
+     "evidence": "12:39 原物料 Yuán wùliào: Nguyên vật liệu",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "협력사 (공급업체)",
+     "vi": "nhà cung ứng",
+     "zh": "供应商",
+     "en": "supplier (vendor)",
+     "ja": "供給業者 (サプライヤー)",
+     "evidence": "13:12 供应商 Gōngyìng shāng: nhà cung ứng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "협의 (협상)",
+     "vi": "hiệp thương (đàm phán)",
+     "zh": "协商",
+     "en": "negotiate (consult)",
+     "ja": "協議 (交渉)",
+     "evidence": "13:16 协商 Xiéshāng: hiệp thương, đàm phán",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "처리 (해결)",
+     "vi": "giải quyết (xử lý)",
+     "zh": "处理",
+     "en": "handle (resolve)",
+     "ja": "処理 (対応)",
+     "evidence": "13:21 处理 Chǔlǐ: Giải quyết",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "납기 (납품 기한)",
+     "vi": "ngày giao",
+     "zh": "交期",
+     "en": "delivery date (lead time)",
+     "ja": "納期",
+     "evidence": "13:27 交期 Jiāo qī: ngày giao",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "이상 (이상 발생)",
+     "vi": "bất thường",
+     "zh": "异常",
+     "en": "abnormal (anomaly)",
+     "ja": "異常",
+     "evidence": "13:29 异常 Yìcháng: bất thường",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "납기 이상 (납기 지연/변동)",
+     "vi": "ngày giao bất thường (lệch tiến độ giao)",
+     "zh": "交期异常",
+     "en": "delivery delay / anomaly",
+     "ja": "納期異常",
+     "evidence": "13:38 交期异常 jiāoqī yìcháng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "협조 (공조)",
+     "vi": "phối hợp",
+     "zh": "配合",
+     "en": "coordinate (collaborate)",
+     "ja": "連携 (協力)",
+     "evidence": "14:56 配合 Pèihé: Phối hợp",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조율 (조정)",
+     "vi": "nhịp nhàng (hài hòa, cân đối)",
+     "zh": "协调",
+     "en": "coordinate (harmonize)",
+     "ja": "調整 (協調)",
+     "evidence": "14:59 协调 Xiétiáo: nhịp nhàng, hài hòa, cân đối",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인수인계 (업무 전달)",
+     "vi": "giao việc (phân công)",
+     "zh": "交办",
+     "en": "assign (hand over tasks)",
+     "ja": "指示 (引渡し)",
+     "evidence": "16:33 交办 jiāobàn: giao việc, phân công",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 53.6
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_PWriD7JX8U",
+   "topic": "Taiwanese production control (生管) beginner: tools to track production progress, delivery dates, scheduling terms in Chinese",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "【工廠幼幼班 Ep.04】生管與產線人員的關係？生管助理很常被忽略？生產流程該如何更順暢？",
+   "language_of_video": "zh-TW",
+   "terms": [
+    {
+     "ko": "생관 (생산관리)",
+     "vi": "Quản lý sản xuất",
+     "zh": "生管",
+     "en": "Production Control (PPC)",
+     "ja": "生産管理",
+     "evidence": "00:06 畫面與口播「生管」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산 라인",
+     "vi": "Chuyền sản xuất",
+     "zh": "产线",
+     "en": "Production line",
+     "ja": "生産ライン",
+     "evidence": "00:19 口播「叫產線人員」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업 지시서 (공단)",
+     "vi": "Lệnh sản xuất / Đơn công đoạn",
+     "zh": "工单",
+     "en": "Work order",
+     "ja": "作業指示書 / 工単",
+     "evidence": "00:08 口播「我們的工單從被開立之後」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "배공 (작업 배정/디스패치)",
+     "vi": "Phân công / Giao việc",
+     "zh": "派工",
+     "en": "Work dispatching",
+     "ja": "指図 / 差立て (ディスパッチ)",
+     "evidence": "00:11 口播「然後到派工」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산 일보",
+     "vi": "Báo cáo sản xuất hàng ngày",
+     "zh": "生产日报表",
+     "en": "Daily production report",
+     "ja": "生産日報",
+     "evidence": "00:31 字幕「在處理生產日報表的時間」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "구매",
+     "vi": "Thu mua",
+     "zh": "采购",
+     "en": "Purchasing / Procurement",
+     "ja": "購買 / 調達",
+     "evidence": "00:47 口播「講到了採購跟外包」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외주 / 임가공",
+     "vi": "Gia công ngoài",
+     "zh": "外包",
+     "en": "Outsourcing / Subcontracting",
+     "ja": "外注",
+     "evidence": "00:47 口播「採購跟外包」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "제조 지시서",
+     "vi": "Lệnh chế tạo / Lệnh sản xuất",
+     "zh": "制造命令单",
+     "en": "Manufacturing order (MO)",
+     "ja": "製造指図書",
+     "evidence": "01:53 口播「去開立製造命令單」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "제령 (제조지시)",
+     "vi": "Lệnh sản xuất (chế lệnh)",
+     "zh": "制令",
+     "en": "Production order",
+     "ja": "製令",
+     "evidence": "01:57 字幕「在我們的簡稱裡面也很常叫做製令」",
+     "confusable": "指令",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산 일정 계획 (스케줄링)",
+     "vi": "Lập tiến độ sản xuất",
+     "zh": "排程",
+     "en": "Production scheduling",
+     "ja": "日程計画 / スケジューリング",
+     "evidence": "02:22 口播「已經由生管這邊排程好之後」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "설비 케파 (기계 생산능력)",
+     "vi": "Năng suất máy móc",
+     "zh": "机台产能",
+     "en": "Machine capacity",
+     "ja": "設備能力 / 機台キャパシティ",
+     "evidence": "02:32 字幕「生產線的機台產能狀況」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인력 배정",
+     "vi": "Điều động nhân lực",
+     "zh": "人力调派",
+     "en": "Manpower allocation",
+     "ja": "人員配置",
+     "evidence": "02:34 口播「或者是人力調派的狀況」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공정 완료 실적 보고서 (보공표)",
+     "vi": "Phiếu báo công",
+     "zh": "报工单",
+     "en": "Job confirmation ticket / Work reporting sheet",
+     "ja": "作業実績報告票 / 報工票",
+     "evidence": "04:30 字幕「就會叫做報工單的單據」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "이동표 (공정 간 이동전표)",
+     "vi": "Phiếu chuyển giao công đoạn",
+     "zh": "移转单",
+     "en": "Routing slip / Transfer ticket",
+     "ja": "工程移動票 / 移動伝票",
+     "evidence": "04:42 口播「他其實呢是一張叫做移轉單」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재공 (재공품 / 재공현황)",
+     "vi": "Hàng dở dang (WIP)",
+     "zh": "在制",
+     "en": "Work in process (WIP)",
+     "ja": "仕掛品 (WIP)",
+     "evidence": "07:25 口播「在製的生產情形呢」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자재창고 관리",
+     "vi": "Quản lý kho",
+     "zh": "仓管",
+     "en": "Warehouse management",
+     "ja": "倉庫管理",
+     "evidence": "05:28 口播「會再講到有關於倉管」",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "바코드 스캔",
+     "vi": "Quét mã vạch",
+     "zh": "扫码",
+     "en": "Barcode scanning",
+     "ja": "バーコードスキャン",
+     "evidence": "06:05 字幕「透過簡單的觸控和掃碼的方式」",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 97.6
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4isnNPqUYrQ",
+   "topic": "Vietnamese-Chinese factory communication sentences: instructions from supervisors, meetings, output targets, deadlines",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ixEAwegnVv0",
+   "topic": "Korean-Vietnamese 200 essential factory sentences part 3: work instructions, reporting to supervisor, production line talk",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ]
+  }
+ ]
+}
