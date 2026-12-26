@@ -129,3 +129,19 @@ PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
 시생산(시험 생산) = sản xuất thử = 试产 (试做) = trial production = 試作
 협력사(공급업체) = nhà cung ứng (nhà cung cấp) = 供应商 = supplier = サプライヤー
 생산 효율 = hiệu suất = 效率 = efficiency = 生産効率
+# 2026-12-27 안전·5S·일상 업무 대화 (유튜브: 공장 중국어 노동안전·보호구 2편 / 안전 표어 / 린 5S 관리 소개)
+5S 정리 (×혼동: 정돈) = sàng lọc = 整理 = sort (5S) = 整理
+5S 정돈 (×혼동: 정리) = sắp xếp = 整顿 = set in order (5S) = 整頓
+5S 청소 = sạch sẽ (vệ sinh) = 清扫 = shine (5S) = 清掃
+5S 습관화(생활화) = sẵn sàng = 素养 = sustain (5S) = 躾
+3정(정품·정량·정위치) =  = 三定 = three fixes (right item, quantity, location) = 三定
+지정 위치 = vị trí quy định = 指定位置 = designated location = 所定の位置
+안전제일 = an toàn là trên hết (an toàn là số 1) = 安全第一 = safety first = 安全第一
+비상구(대피로) = lối thoát hiểm = 安全出口 (逃生通道) = emergency exit = 非常口
+지게차 통로 = lối đi xe nâng = 叉车通道 = forklift aisle = フォークリフト通路
+유해 물질 = chất độc hại (hóa chất độc hại) = 有害物质 = hazardous substance = 有害物質
+마스크 = khẩu trang = 口罩 = face mask = マスク
+금연 = cấm hút thuốc = 禁止吸烟 (禁烟) = no smoking = 禁煙
+조장(반장) = tổ trưởng = 组长 = team leader = 班長
+양품 = hàng đạt (hàng tốt) = 良品 = good product = 良品
+폐기(스크랩) = báo phế (phế phẩm) = 报废 = scrap = 廃棄
