@@ -1,0 +1,1091 @@
+{
+ "generated_at": "2026-12-26T21:21:33.309527Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=Vqpmz8_aSic",
+   "topic": "Vietnamese-Chinese factory lesson 16: occupational safety vocabulary (an toàn lao động), PPE, hazards, safety rules in the workshop",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "BÀI 16: AN TOÀN LAO ĐỘNG (Tiếng Trung công xưởng)",
+   "language_of_video": "vi, zh",
+   "terms": [
+    {
+     "ko": "산업안전",
+     "vi": "an toàn lao động",
+     "zh": "劳动安全",
+     "en": "occupational safety",
+     "ja": "労働安全",
+     "evidence": "00:24 'An toàn lao động - 劳动安全'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보호복",
+     "vi": "quần áo bảo hộ",
+     "zh": "保护衣服",
+     "en": "protective clothing",
+     "ja": "防護服",
+     "evidence": "01:10 'Quần áo bảo hộ - 保护衣服'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업복",
+     "vi": "quần áo lao động",
+     "zh": "劳动服装",
+     "en": "workwear",
+     "ja": "作業服",
+     "evidence": "01:20 'Quần áo lao động - 劳动服装'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유니폼",
+     "vi": "đồng phục",
+     "zh": "制服",
+     "en": "uniform",
+     "ja": "制服",
+     "evidence": "01:56 'Đồng phục - 制服'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전모",
+     "vi": "mũ bảo hộ",
+     "zh": "安全帽",
+     "en": "hard hat",
+     "ja": "安全ヘルメット",
+     "evidence": "02:14 'Mũ bảo hộ - 安全帽'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "마스크",
+     "vi": "khẩu trang",
+     "zh": "口罩",
+     "en": "face mask",
+     "ja": "マスク",
+     "evidence": "02:20 'Khẩu trang - 口罩'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "장갑",
+     "vi": "găng tay",
+     "zh": "手套",
+     "en": "gloves",
+     "ja": "手袋",
+     "evidence": "02:26 'Găng tay - 手套'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "귀마개",
+     "vi": "nút bịt tai",
+     "zh": "耳塞",
+     "en": "earplugs",
+     "ja": "耳栓",
+     "evidence": "02:31 'Nút bịt tai - 耳塞'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보안경",
+     "vi": "kính bảo hộ",
+     "zh": "护目镜",
+     "en": "safety glasses",
+     "ja": "保護メガネ",
+     "evidence": "02:38 'Kính bảo hộ - 护目镜'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전벨트",
+     "vi": "dây an toàn",
+     "zh": "安全带",
+     "en": "safety belt",
+     "ja": "安全帯",
+     "evidence": "02:46 'Dây an toàn - 安全带'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전벨트를 매다",
+     "vi": "thắt dây an toàn",
+     "zh": "系安全带",
+     "en": "fasten safety belt",
+     "ja": "安全帯を締める",
+     "evidence": "02:52 'Thắt dây an toàn - 系安全带'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업화",
+     "vi": "giày lao động",
+     "zh": "工作鞋",
+     "en": "safety shoes",
+     "ja": "安全靴",
+     "evidence": "03:01 'Giày lao động - 工作鞋'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "슬리퍼",
+     "vi": "dép lê",
+     "zh": "拖鞋",
+     "en": "slippers",
+     "ja": "スリッパ",
+     "evidence": "03:15 'Dép lê - 拖鞋'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "방진복",
+     "vi": "áo chống bụi",
+     "zh": "防尘衣",
+     "en": "dust coat",
+     "ja": "防塵服",
+     "evidence": "03:22 'Áo chống bụi - 防尘衣'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "착용하다",
+     "vi": "mặc",
+     "zh": "穿",
+     "en": "wear",
+     "ja": "着る",
+     "evidence": "03:40 'Mặc, đi (giày) - 穿'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "벗다",
+     "vi": "cởi",
+     "zh": "脱",
+     "en": "take off",
+     "ja": "脱ぐ",
+     "evidence": "03:49 'Cởi - 脱'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "예방하다",
+     "vi": "ngăn chặn",
+     "zh": "防止",
+     "en": "prevent",
+     "ja": "防止する",
+     "evidence": "04:26 'Ngăn chặn, đề phòng - 防止'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "화재",
+     "vi": "hỏa hoạn",
+     "zh": "火灾",
+     "en": "fire accident",
+     "ja": "火災",
+     "evidence": "04:39 'Hỏa hoạn - 火灾'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화하다",
+     "vi": "dập lửa",
+     "zh": "灭火",
+     "en": "extinguish fire",
+     "ja": "消火する",
+     "evidence": "04:45 'Dập lửa, cứu hỏa - 灭火'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화기",
+     "vi": "bình cứu hỏa",
+     "zh": "灭火器",
+     "en": "fire extinguisher",
+     "ja": "消火器",
+     "evidence": "05:04 'Bình cứu hỏa - 灭火器'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비상구",
+     "vi": "lối thoát hiểm",
+     "zh": "避难通道",
+     "en": "escape route",
+     "ja": "避難通路",
+     "evidence": "05:27 'Lối thoát hiểm - 避难通道'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "이상",
+     "vi": "bất thường",
+     "zh": "异常",
+     "en": "abnormal",
+     "ja": "異常",
+     "evidence": "06:30 'Bất thường - 异常'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정상",
+     "vi": "bình thường",
+     "zh": "正常",
+     "en": "normal",
+     "ja": "正常",
+     "evidence": "06:36 'Bình thường - 正常'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "금연",
+     "vi": "cấm hút thuốc",
+     "zh": "禁止抽烟",
+     "en": "no smoking",
+     "ja": "禁煙",
+     "evidence": "10:52 'Cung xưởng cấm hút thuốc - 工厂禁止抽烟'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기술부",
+     "vi": "bộ phận kỹ thuật",
+     "zh": "技术部",
+     "en": "technical department",
+     "ja": "技術部",
+     "evidence": "15:02 'Kỹ thuật bộ - 技术部'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쓰레기통",
+     "vi": "thùng rác",
+     "zh": "垃圾桶",
+     "en": "trash bin",
+     "ja": "ゴミ箱",
+     "evidence": "17:28 'Thùng rác - 垃圾桶'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 146.2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YLDNItru8yY",
+   "topic": "Vietnamese-Chinese lesson 16: occupational safety and protective equipment (bảo hộ lao động) in factories",
+   "errors": [],
+   "video_title": "Bài 16: An toàn và trang phục bảo hộ lao động - Tiếng Trung cấp tốc",
+   "language_of_video": "vi, zh",
+   "terms": [
+    {
+     "ko": "산업 안전",
+     "vi": "an toàn lao động",
+     "zh": "劳动安全",
+     "en": "occupational safety",
+     "ja": "労働安全",
+     "evidence": "00:45 on-screen text: 劳动安全 Láodòng ānquán: An toàn lao động",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전제일",
+     "vi": "an toàn là số 1",
+     "zh": "安全第一",
+     "en": "safety first",
+     "ja": "安全第一",
+     "evidence": "00:58 on-screen text: 安全第一 Ānquán dì yī: An toàn là số 1",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업복 / 보호복",
+     "vi": "trang phục bảo hộ",
+     "zh": "劳动服装",
+     "en": "workwear / protective clothing",
+     "ja": "作業服 / 防護服",
+     "evidence": "01:03 on-screen text: 劳动服装 Láodòng fúzhuāng: Trang phục bảo hộ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유니폼 / 근무복",
+     "vi": "đồng phục",
+     "zh": "制服",
+     "en": "uniform",
+     "ja": "制服",
+     "evidence": "01:08 on-screen text: 制服 Zhìfú: Đồng phục",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전모",
+     "vi": "mũ bảo hộ",
+     "zh": "安全帽",
+     "en": "hard hat / safety helmet",
+     "ja": "ヘルメット / 安全帽",
+     "evidence": "01:12 on-screen text: 安全帽 Ānquán mào: Mũ bảo hộ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "마스크",
+     "vi": "khẩu trang",
+     "zh": "口罩",
+     "en": "face mask",
+     "ja": "マスク",
+     "evidence": "01:17 on-screen text: 口罩 Kǒuzhào: Khẩu trang",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "장갑 / 안전장갑",
+     "vi": "găng tay",
+     "zh": "手套",
+     "en": "gloves / protective gloves",
+     "ja": "手袋 / 軍手",
+     "evidence": "01:21 on-screen text: 手套 Shǒutào: Găng tay",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "귀마개 / 소음 방지마개",
+     "vi": "nút bịt tai",
+     "zh": "耳塞",
+     "en": "earplugs",
+     "ja": "耳栓",
+     "evidence": "01:25 on-screen text: 耳塞 Ěrsāi: Nút bịt tai",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보안경",
+     "vi": "kính bảo hộ",
+     "zh": "护目镜",
+     "en": "safety glasses / goggles",
+     "ja": "保護メガネ / 防護メガネ",
+     "evidence": "01:39 on-screen text: 护目镜 Hùmùjìng: Kính bảo hộ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전벨트 / 안전그네",
+     "vi": "dây an toàn",
+     "zh": "安全带",
+     "en": "safety harness / safety belt",
+     "ja": "安全帯",
+     "evidence": "01:43 on-screen text: 安全带 Ānquándài: Dây an toàn",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전벨트를 매다",
+     "vi": "thắt dây an toàn",
+     "zh": "系安全带",
+     "en": "fasten safety belt",
+     "ja": "安全帯を締める",
+     "evidence": "01:48 on-screen text: 系安全带 Jì ānquándài: Thắt dây an toàn",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전화 / 작업화",
+     "vi": "giày lao động",
+     "zh": "工作鞋",
+     "en": "safety shoes / work shoes",
+     "ja": "安全靴 / 作業靴",
+     "evidence": "01:53 on-screen text: 工作鞋 Gōngzuòxié: Giày lao động",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "샌들",
+     "vi": "dép quai hậu",
+     "zh": "凉鞋",
+     "en": "sandals",
+     "ja": "サンダル",
+     "evidence": "02:00 on-screen text: 凉鞋 Liángxié: Dép quai hậu",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "슬리퍼",
+     "vi": "dép lê",
+     "zh": "拖鞋",
+     "en": "slippers",
+     "ja": "スリッパ",
+     "evidence": "02:04 on-screen text: 拖鞋 Tuōxié: Dép lê",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "방진복",
+     "vi": "áo chống bụi",
+     "zh": "防尘衣",
+     "en": "dust coat / anti-dust suit",
+     "ja": "防塵服",
+     "evidence": "02:07 on-screen text: 防尘衣 Fángchényī: Áo chống bụi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "착용하다 / 신다 / 입다",
+     "vi": "mặc / đi / mang",
+     "zh": "穿",
+     "en": "wear / put on (clothes, shoes)",
+     "ja": "着る / 履く",
+     "evidence": "02:12 on-screen text: 穿 Chuān: mặc, đi, mang",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "벗다",
+     "vi": "cởi",
+     "zh": "脱",
+     "en": "take off / remove (clothing)",
+     "ja": "脱ぐ",
+     "evidence": "02:44 on-screen text: 脱 Tuō: cởi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "착용하다 / 쓰다 / 끼다",
+     "vi": "đeo / đội / mang",
+     "zh": "戴",
+     "en": "wear / put on (accessories, hats, gloves)",
+     "ja": "着用する / はめる / 被る",
+     "evidence": "02:55 on-screen text: 戴 Dài: đeo, đội, mang",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "예방하다 / 방지하다",
+     "vi": "phòng ngừa / đề phòng",
+     "zh": "防止",
+     "en": "prevent / avoid",
+     "ja": "防止する / 予防する",
+     "evidence": "03:34 on-screen text: 防止 Fángzhǐ: phòng ngừa, đề phòng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "화재",
+     "vi": "hỏa hoạn",
+     "zh": "火灾",
+     "en": "fire / fire disaster",
+     "ja": "火災",
+     "evidence": "03:43 on-screen text: 火灾 Huǒzāi: Hỏa hoạn",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화 / 불을 끄다",
+     "vi": "cứu hỏa / dập lửa",
+     "zh": "灭火",
+     "en": "extinguish fire",
+     "ja": "消火",
+     "evidence": "03:47 on-screen text: 灭火 Mièhuǒ: Cứu hỏa",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화기",
+     "vi": "bình cứu hỏa",
+     "zh": "灭火器",
+     "en": "fire extinguisher",
+     "ja": "消火器",
+     "evidence": "03:58 on-screen text: 灭火器 Mièhuǒqì: Bình cứu hỏa",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비상탈출 방향 / 피난 방향",
+     "vi": "lối thoát hiểm",
+     "zh": "避难方向",
+     "en": "evacuation direction / emergency escape route",
+     "ja": "避難方向 / 避難経路",
+     "evidence": "04:05 on-screen text: 避难方向 Bìnàn fāngxiàng: Lối thoát hiểm",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "사람을 파견하다",
+     "vi": "cử người / phái người",
+     "zh": "派人",
+     "en": "dispatch / send personnel",
+     "ja": "人を派遣する",
+     "evidence": "04:12 on-screen text: 派人 Pàirén: phái người, cử người",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "처리하다",
+     "vi": "xử lý",
+     "zh": "处理",
+     "en": "handle / deal with",
+     "ja": "処理する",
+     "evidence": "04:26 on-screen text: 处理 Chǔlǐ: xử lý",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "해결하다",
+     "vi": "giải quyết",
+     "zh": "解决",
+     "en": "solve / resolve",
+     "ja": "解決する",
+     "evidence": "04:31 on-screen text: 解决 Jiějué: giải quyết",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "이상 / 비정상",
+     "vi": "bất thường",
+     "zh": "异常",
+     "en": "abnormal / abnormality",
+     "ja": "異常",
+     "evidence": "05:01 on-screen text: 异常 Yìcháng: bất thường",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정상",
+     "vi": "bình thường",
+     "zh": "正常",
+     "en": "normal",
+     "ja": "正常",
+     "evidence": "05:21 on-screen text: 正常 Zhèngcháng: bình thường",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "복종하다 / 따르다",
+     "vi": "phục tùng",
+     "zh": "服从",
+     "en": "obey / comply with",
+     "ja": "服従する / 従う",
+     "evidence": "05:40 on-screen text: 服从 Fúcóng: Phục tùng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "명령 / 지시",
+     "vi": "mệnh lệnh",
+     "zh": "命令",
+     "en": "order / command",
+     "ja": "命令 / 指示",
+     "evidence": "05:43 on-screen text: 命令 Mìnglìng: Mệnh lệnh",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조장 / 반장",
+     "vi": "tổ trưởng",
+     "zh": "组长",
+     "en": "team leader / line leader",
+     "ja": "班長 / 組長",
+     "evidence": "09:23 on-screen text: 组长 Zǔzhǎng: Tổ trưởng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쓰레기통",
+     "vi": "thùng rác",
+     "zh": "垃圾桶",
+     "en": "trash can / waste bin",
+     "ja": "ゴミ箱",
+     "evidence": "11:00 on-screen text: 垃圾桶 Lèsètǒng: thùng rác",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "지정 위치",
+     "vi": "vị trí quy định",
+     "zh": "指定位置",
+     "en": "designated location",
+     "ja": "指定位置",
+     "evidence": "14:15 on-screen text: 指定位置 zhǐdìng wèizhì: vị trí quy định",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 36.0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=eoq6Mefu-d8",
+   "topic": "10 workplace safety slogans in Chinese with Vietnamese meaning (khẩu hiệu an toàn lao động)",
+   "errors": [],
+   "video_title": "Học tiếng Trung theo chủ đề: Khẩu hiệu an toàn lao động trong tiếng Trung",
+   "language_of_video": "Vietnamese/Chinese",
+   "terms": [
+    {
+     "ko": "안전생산",
+     "vi": "an toàn lao động / an toàn sản xuất",
+     "zh": "安全生产",
+     "en": "workplace safety / production safety",
+     "ja": "安全生産",
+     "evidence": "00:00 (title text: Khẩu hiệu an toàn lao động)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전",
+     "vi": "an toàn",
+     "zh": "安全",
+     "en": "safety",
+     "ja": "安全",
+     "evidence": "00:39 (安全在于心细)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "사고",
+     "vi": "sự cố",
+     "zh": "事故",
+     "en": "incident / accident",
+     "ja": "事故",
+     "evidence": "00:39 (事故出自大意)",
+     "confusable": "是故",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산",
+     "vi": "sản xuất",
+     "zh": "生产",
+     "en": "production / manufacturing",
+     "ja": "生産",
+     "evidence": "00:58 (生产必须安全)",
+     "confusable": "审查",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전제일",
+     "vi": "an toàn là số một / an toàn trên hết",
+     "zh": "安全第一",
+     "en": "safety first",
+     "ja": "安全第一",
+     "evidence": "02:26 (安全第一 / Safety First)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "품질",
+     "vi": "chất lượng",
+     "zh": "品质",
+     "en": "quality",
+     "ja": "品質",
+     "evidence": "02:42 (品质至上)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "품질제일",
+     "vi": "chất lượng trên hết",
+     "zh": "品质至上",
+     "en": "quality first / quality foremost",
+     "ja": "品質至上",
+     "evidence": "02:42 (品质至上 / pǐnzhí zhìshàng)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량품 / 부적격품",
+     "vi": "sản phẩm không đạt / hàng lỗi",
+     "zh": "不合格产品",
+     "en": "defective product / non-conforming product",
+     "ja": "不合格品 / 不良品",
+     "evidence": "03:33 (不合格产品 / bù hégé chǎnpǐn)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량품을 받지 않는다",
+     "vi": "không tiếp nhận sản phẩm không đạt",
+     "zh": "不接收不合格产品",
+     "en": "do not accept defective products",
+     "ja": "不良品を受け入れない",
+     "evidence": "03:33 (不接收不合格产品)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량품을 만들지 않는다",
+     "vi": "không tạo ra sản phẩm không đạt",
+     "zh": "不制造不合格产品",
+     "en": "do not manufacture defective products",
+     "ja": "不良品を作らない",
+     "evidence": "03:36 (不制造不合格产品)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량품을 유출시키지 않는다",
+     "vi": "không để lọt sản phẩm không đạt ra ngoài",
+     "zh": "不流出不合格产品",
+     "en": "do not release defective products",
+     "ja": "不良品を流出させない",
+     "evidence": "03:38 (不流出不合格产品)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "폐기물 / 스크랩",
+     "vi": "chất thải / phế phẩm / phế liệu",
+     "zh": "废物",
+     "en": "waste / scrap",
+     "ja": "廃棄物 / スクラップ",
+     "evidence": "04:10 (废物减损提制)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "에너지 절약",
+     "vi": "tiết kiệm năng lượng",
+     "zh": "节能",
+     "en": "energy saving",
+     "ja": "省エネ",
+     "evidence": "04:10 (节能降耗增效)",
+     "confusable": "技能",
+     "confidence": "high"
+    },
+    {
+     "ko": "소모 감소",
+     "vi": "giảm tiêu hao",
+     "zh": "降耗",
+     "en": "consumption reduction",
+     "ja": "消耗削減",
+     "evidence": "04:10 (降耗)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "효율 증대",
+     "vi": "tăng hiệu suất / tăng hiệu quả",
+     "zh": "增效",
+     "en": "efficiency enhancement / boost productivity",
+     "ja": "効率向上",
+     "evidence": "04:10 (增效)",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 28.1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bWiT_flSRnw",
+   "topic": "Chinese lean 5S explanation: 整理 整顿 清扫 清洁 素养, workplace organization terms on the factory floor",
+   "errors": [],
+   "video_title": "精益生产 5S 管理介绍 (Lean Manufacturing 5S Overview)",
+   "language_of_video": "zh",
+   "terms": [
+    {
+     "ko": "5S",
+     "vi": "5S",
+     "zh": "5S",
+     "en": "5S",
+     "ja": "5S",
+     "evidence": "01:12 on-screen text '5S'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정리",
+     "vi": "sàng lọc",
+     "zh": "整理",
+     "en": "Sort",
+     "ja": "整理",
+     "evidence": "01:12 on-screen text '整理 Sort'",
+     "confusable": "整顿",
+     "confidence": "high"
+    },
+    {
+     "ko": "정돈",
+     "vi": "sắp xếp",
+     "zh": "整顿",
+     "en": "Set in order",
+     "ja": "整頓",
+     "evidence": "01:12 on-screen text '整顿 Set in order'",
+     "confusable": "整理",
+     "confidence": "high"
+    },
+    {
+     "ko": "청소",
+     "vi": "sạch sẽ",
+     "zh": "清扫",
+     "en": "Shine and clean",
+     "ja": "清掃",
+     "evidence": "01:12 on-screen text '清扫 Shine and clean'",
+     "confusable": "清洁",
+     "confidence": "high"
+    },
+    {
+     "ko": "청결",
+     "vi": "săn sóc",
+     "zh": "清洁",
+     "en": "Standardize",
+     "ja": "清潔",
+     "evidence": "01:12 on-screen text '清洁 Standardize'",
+     "confusable": "清扫",
+     "confidence": "high"
+    },
+    {
+     "ko": "습관화",
+     "vi": "sẵn sàng",
+     "zh": "素养",
+     "en": "Sustain",
+     "ja": "躾",
+     "evidence": "01:12 on-screen text '素养 Sustain'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원부자재",
+     "vi": "nguyên phụ liệu",
+     "zh": "原辅料",
+     "en": "raw materials",
+     "ja": "原材料",
+     "evidence": "02:36 on-screen text '原辅料、部件、完成品等 Raw materials...'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부품",
+     "vi": "linh kiện",
+     "zh": "部件",
+     "en": "components",
+     "ja": "部品",
+     "evidence": "02:36 on-screen text '部件 components'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "완제품",
+     "vi": "thành phẩm",
+     "zh": "完成品",
+     "en": "finished products",
+     "ja": "完成品",
+     "evidence": "02:36 on-screen text '完成品 finished products'",
+     "confusable": "半成品",
+     "confidence": "high"
+    },
+    {
+     "ko": "반제품",
+     "vi": "bán thành phẩm",
+     "zh": "半成品",
+     "en": "semi-finished product",
+     "ja": "半製品",
+     "evidence": "08:42 on-screen text '半成品 Semi-finished product'",
+     "confusable": "完成品",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량품",
+     "vi": "hàng phế phẩm",
+     "zh": "不良品",
+     "en": "defective products",
+     "ja": "不良品",
+     "evidence": "03:40 spoken '不良品'",
+     "confusable": "良品",
+     "confidence": "high"
+    },
+    {
+     "ko": "양품",
+     "vi": "hàng đạt tiêu chuẩn",
+     "zh": "良品",
+     "en": "good parts",
+     "ja": "良品",
+     "evidence": "05:57 on-screen text '现场多余的良品'",
+     "confusable": "不良品",
+     "confidence": "high"
+    },
+    {
+     "ko": "폐기",
+     "vi": "báo phế",
+     "zh": "报废",
+     "en": "scrap",
+     "ja": "廃棄",
+     "evidence": "05:57 on-screen text '直接报废或丢弃'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재작업",
+     "vi": "sửa lại",
+     "zh": "返工",
+     "en": "rework",
+     "ja": "手直し",
+     "evidence": "08:42 on-screen text '返工、废料/坏件 Rework/Scrap/Bad pcs'",
+     "confusable": "返修",
+     "confidence": "high"
+    },
+    {
+     "ko": "재수리",
+     "vi": "sửa chữa lại",
+     "zh": "返修",
+     "en": "repair",
+     "ja": "補修",
+     "evidence": "04:57 spoken '哪些是可以返修的'",
+     "confusable": "返工",
+     "confidence": "high"
+    },
+    {
+     "ko": "등급 하향 사용",
+     "vi": "hạ cấp sử dụng",
+     "zh": "降级使用",
+     "en": "downgrade use",
+     "ja": "格下げ使用",
+     "evidence": "05:03 spoken '哪些是可以降级使用'",
+     "confusable": "",
+     "confidence": "medium"
+    },
+    {
+     "ko": "삼정 원칙 (정위치, 정품, 정량)",
+     "vi": "nguyên tắc 3 định (định vị, định lượng, định danh)",
+     "zh": "三定原则",
+     "en": "3 fixed principles (fixed location, item, quantity)",
+     "ja": "三定の原則",
+     "evidence": "08:14 spoken '三定原则呀，定容、定量、定位'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "위치 지정",
+     "vi": "định vị",
+     "zh": "定位",
+     "en": "fixed location",
+     "ja": "定位",
+     "evidence": "08:18 spoken '定位'",
+     "confusable": "定量",
+     "confidence": "high"
+    },
+    {
+     "ko": "수량 지정",
+     "vi": "định lượng",
+     "zh": "定量",
+     "en": "fixed quantity",
+     "ja": "定量",
+     "evidence": "08:16 spoken '定量'",
+     "confusable": "定位",
+     "confidence": "high"
+    },
+    {
+     "ko": "용기 지정",
+     "vi": "định dung tích / định dụng cụ chứa",
+     "zh": "定容",
+     "en": "fixed container",
+     "ja": "定容",
+     "evidence": "08:15 spoken '定容'",
+     "confusable": "",
+     "confidence": "medium"
+    },
+    {
+     "ko": "보행로 구획선",
+     "vi": "vạch kẻ lối đi bộ",
+     "zh": "行人通道标线",
+     "en": "pedestrian path marking",
+     "ja": "歩行者通路標示",
+     "evidence": "08:42 on-screen text '行人通道标线 Pedestrian path filling color'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "지게차 통로",
+     "vi": "lối đi xe nâng",
+     "zh": "叉车通道",
+     "en": "forklift channel",
+     "ja": "フォークリフト通路",
+     "evidence": "08:42 on-screen text '叉车通道 Forklift channel'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "제한 구역",
+     "vi": "khu vực hạn chế",
+     "zh": "受限区域",
+     "en": "restricted area",
+     "ja": "制限区域",
+     "evidence": "08:42 on-screen text '受限区域 Restricted area'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화기",
+     "vi": "bình chữa cháy",
+     "zh": "灭火器",
+     "en": "fire extinguisher",
+     "ja": "消火器",
+     "evidence": "08:42 on-screen text '灭火器 Extinguisher'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유해 물질",
+     "vi": "vật liệu nguy hại",
+     "zh": "有毒材料",
+     "en": "hazardous material",
+     "ja": "有害物質",
+     "evidence": "08:42 on-screen text '有毒材料 Hazardous material'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "청소 도구",
+     "vi": "dụng cụ vệ sinh",
+     "zh": "清洁工具",
+     "en": "cleaning tools",
+     "ja": "清掃用具",
+     "evidence": "08:42 on-screen text '清洁工具 Cleaning tools'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "현장·현물 원칙 (삼현 원칙)",
+     "vi": "nguyên tắc hiện trường - hiện vật",
+     "zh": "限地限物原则",
+     "en": "Genba-Genbutsu principle",
+     "ja": "現場現物の原則",
+     "evidence": "09:48 spoken '现地、现物的原则 / 三现原则'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오염원",
+     "vi": "nguồn phát sinh bụi bẩn",
+     "zh": "污垢源",
+     "en": "dirt sources",
+     "ja": "発生源",
+     "evidence": "11:15 on-screen text '排除污垢源 Eliminate dirt sources'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "5S 심사",
+     "vi": "đánh giá 5S",
+     "zh": "5S审核",
+     "en": "5S audit",
+     "ja": "5S監査",
+     "evidence": "16:14 on-screen text '5S audits 5S审查 / 5S审核'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "표준화",
+     "vi": "tiêu chuẩn hóa",
+     "zh": "标准化",
+     "en": "standardization",
+     "ja": "標準化",
+     "evidence": "02:12 on-screen text '提升标准化水平 Promotes standardization'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 41.1
+  }
+ ]
+}
