@@ -145,3 +145,16 @@ PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
 조장(반장) = tổ trưởng = 组长 = team leader = 班長
 양품 = hàng đạt (hàng tốt) = 良品 = good product = 良品
 폐기(스크랩) = báo phế (phế phẩm) = 报废 = scrap = 廃棄
+# 2026-12-28 신발 부위·구조 (유튜브: 영국 라스트 부위 용어 / 베트남어 신발 패턴 설계 입문 / 대만 중창판 패턴 / 축구화 구조)
+인솔 보드(인솔판) (×혼동: 깔창·중창) =  = 中底板 = insole board = 中底
+라스트 끼우기(슬립 라스팅) =  = 套楦 = slip lasting / last insertion = 
+힐 높이 = chiều cao gót (độ cao gót) = 跟高 = heel height = ヒール高
+발등 = mu bàn chân = 脚背 = instep = 足の甲
+하이탑(하이컷) = giày cao cổ = 高帮鞋 = high-top = ハイカット
+갑피 부품(겉 부품) = chi tiết mặt = 鞋面部件 = upper components = アッパーパーツ
+안감 부품 = chi tiết lót = 里布部件 = lining components = ライニングパーツ
+라스트 테이핑(골에 테이프 감기) = bọc áo phom =  = last taping (for pattern making) = 
+분리형 설포 = lưỡi gà rời =  = detached tongue = 
+일체형 설포 = lưỡi gà liền =  = integrated tongue = 
+FG/SG 롱 스터드 = đinh dài (FG/SG) = 长钉 = FG / SG long studs = 
+TF 스터드 = đinh dăm (TF) = 碎钉 = TF turf studs = 
