@@ -1,0 +1,946 @@
+{
+ "generated_at": "2026-12-27T21:21:30.153537Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=hzTykY5L4Fg",
+   "topic": "Anatomy of a shoe last: UK footwear industry terminology for last parts (toe, feather line, cone, seat, instep, waist)",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Anatomy of a Shoe Last - UK Footwear Terminology",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "구두골",
+     "vi": "phom giày",
+     "zh": "鞋楦",
+     "en": "shoe last",
+     "ja": "靴型",
+     "evidence": "00:20 'terminology for lasts, for the parts of the last'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전족부",
+     "vi": "phần trước phom",
+     "zh": "前掌部",
+     "en": "forepart",
+     "ja": "前足部",
+     "evidence": "02:05 diagram: 'Forepart'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "후족부",
+     "vi": "phần sau phom",
+     "zh": "后跟部",
+     "en": "back part",
+     "ja": "後足部",
+     "evidence": "02:05 diagram: 'Back Part'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "페더라인",
+     "vi": "đường gờ đáy phom",
+     "zh": "楦底羽线",
+     "en": "featherline",
+     "ja": "フェザーライン",
+     "evidence": "02:05 diagram: 'Last Bottom Featherline'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐시트",
+     "vi": "mặt đáy gót",
+     "zh": "跟座",
+     "en": "heel seat",
+     "ja": "ヒールシート",
+     "evidence": "02:05 diagram: 'Heel Seat'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "브레스트라인",
+     "vi": "đường ngực gót",
+     "zh": "跟口线",
+     "en": "breast line",
+     "ja": "ブレストライン",
+     "evidence": "02:05 diagram: 'Breast Line'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "프론트 콘",
+     "vi": "phần mu trước phom",
+     "zh": "前楦体",
+     "en": "front cone",
+     "ja": "フロントコーン",
+     "evidence": "02:05 diagram: 'Front Cone'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "백 콘",
+     "vi": "phần mu sau phom",
+     "zh": "后楦体",
+     "en": "back cone",
+     "ja": "バックコーン",
+     "evidence": "02:05 diagram: 'Back Cone'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "탑 플레인",
+     "vi": "mặt phẳng đỉnh phom",
+     "zh": "楦顶面",
+     "en": "top plane",
+     "ja": "トッププレーン",
+     "evidence": "02:05 diagram: 'Top Plane'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 커브",
+     "vi": "đường cong gót",
+     "zh": "后跟弧线",
+     "en": "heel curve",
+     "ja": "ヒールカーブ",
+     "evidence": "02:05 diagram: 'Heel Curve'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "웨지 각도",
+     "vi": "góc chêm gót",
+     "zh": "跟楔角",
+     "en": "wedge angle",
+     "ja": "ウェッジアングル",
+     "evidence": "02:05 diagram: 'Wedge Angle'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기준 평면",
+     "vi": "mặt phẳng chuẩn",
+     "zh": "基准平面",
+     "en": "base plane",
+     "ja": "基準面",
+     "evidence": "02:05 diagram: 'Base Plane'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 프로파일",
+     "vi": "đường viền mũi giày",
+     "zh": "楦尖侧面轮廓",
+     "en": "toe profile",
+     "ja": "トゥプロファイル",
+     "evidence": "02:05 diagram: 'Toe Profile'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 리시드",
+     "vi": "độ vuốt mũi 3D",
+     "zh": "楦尖回缩度",
+     "en": "toe recede",
+     "ja": "トゥリシード",
+     "evidence": "02:53 diagram: 'Toe Recede'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 스프링",
+     "vi": "độ vểnh mũi",
+     "zh": "楦尖翘度",
+     "en": "toe spring",
+     "ja": "先上げ",
+     "evidence": "02:53 diagram: 'Toe Spring'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 높이",
+     "vi": "độ cao gót",
+     "zh": "跟高",
+     "en": "heel height",
+     "ja": "ヒール高",
+     "evidence": "02:53 diagram: 'Heel Height'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 피치",
+     "vi": "độ dốc gót",
+     "zh": "跟落差",
+     "en": "heel pitch",
+     "ja": "ヒールピッチ",
+     "evidence": "02:53 diagram: 'Heel/Pitch Height'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 거상고",
+     "vi": "độ nâng gót",
+     "zh": "跟部抬升高度",
+     "en": "heel elevation",
+     "ja": "ヒールエレベーション",
+     "evidence": "02:53 diagram: 'Heel/Pitch Elevation'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "심블",
+     "vi": "ống tra cọc phom",
+     "zh": "楦插管",
+     "en": "thimble",
+     "ja": "筒金",
+     "evidence": "02:53 diagram: 'Thimble'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "V컷",
+     "vi": "rãnh cắt chữ V",
+     "zh": "V形开槽",
+     "en": "V cut",
+     "ja": "Vカット",
+     "evidence": "02:53 diagram: 'V Cut'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "발등",
+     "vi": "mu bàn chân",
+     "zh": "脚背",
+     "en": "instep",
+     "ja": "足甲",
+     "evidence": "02:53 diagram: 'Top of Instep'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "뱀프 택",
+     "vi": "điểm định vị mui giày",
+     "zh": "鞋面定位点",
+     "en": "vamp tack",
+     "ja": "ヴァンプタック",
+     "evidence": "02:53 diagram: 'Vamp Tack'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스프링 포인트",
+     "vi": "điểm bắt đầu vểnh mũi",
+     "zh": "起翘点",
+     "en": "spring point",
+     "ja": "スプリングポイント",
+     "evidence": "02:53 diagram: 'Spring Point'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 조인트 브레이크",
+     "vi": "điểm gập khớp phom",
+     "zh": "掌围转折点",
+     "en": "last joint break",
+     "ja": "ジョイントブレーク",
+     "evidence": "02:53 diagram: 'Last Joint Break'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "트레드 포인트",
+     "vi": "điểm tiếp đất",
+     "zh": "着地点",
+     "en": "tread point",
+     "ja": "接地点",
+     "evidence": "02:53 diagram: 'Tread Point'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "크랭크",
+     "vi": "đoạn eo phom",
+     "zh": "楦腰曲面",
+     "en": "crank",
+     "ja": "クランク",
+     "evidence": "02:53 diagram: 'Crank'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "백심 높이",
+     "vi": "chiều cao đường may sau gót",
+     "zh": "后缝高度",
+     "en": "backseam height",
+     "ja": "バックシーム高",
+     "evidence": "02:53 diagram: 'Backseam Height'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "크라운",
+     "vi": "độ vồng đáy phom",
+     "zh": "楦底凸面",
+     "en": "crown",
+     "ja": "クラウン",
+     "evidence": "04:01 diagram: 'crown'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "월",
+     "vi": "thành cạnh phom",
+     "zh": "楦体侧壁",
+     "en": "wall",
+     "ja": "側壁",
+     "evidence": "04:01 diagram: 'wall'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "리지",
+     "vi": "gờ cạnh mũi",
+     "zh": "楦棱",
+     "en": "ridge",
+     "ja": "リッジ",
+     "evidence": "04:01 diagram: 'ridge'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "제화 잭",
+     "vi": "cọc gá phom",
+     "zh": "楦架",
+     "en": "lasting jack",
+     "ja": "ラストジャック",
+     "evidence": "15:18 'lasting jack / jack'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔",
+     "vi": "đế trong",
+     "zh": "中底",
+     "en": "insole",
+     "ja": "中底",
+     "evidence": "05:35 'on the insole and hence the shoe'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 222.0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5hILJFMUFRk",
+   "topic": "Vietnamese shoe pattern design intro (thiết kế rập giày): names of shoe upper parts and structure in Vietnamese",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Chia sẻ về tư tưởng học thiết kế giày và bộ dụng cụ thiết kế giày thủ công",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "신발 패턴 설계",
+     "vi": "thiết kế rập giày",
+     "zh": "鞋样设计",
+     "en": "shoe pattern design",
+     "ja": "シューズパターン設計",
+     "evidence": "00:13 'học được cái môn thiết kế'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수작업 신발 설계 (핸드 패턴)",
+     "vi": "thiết kế giày thủ công",
+     "zh": "手工鞋样设计",
+     "en": "manual shoe pattern design",
+     "ja": "手作業靴パターン設計",
+     "evidence": "00:29 'thiết kế giày thủ công'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "그레이딩 (사이즈 확대/축소)",
+     "vi": "phóng size",
+     "zh": "级放",
+     "en": "pattern grading",
+     "ja": "グレーディング",
+     "evidence": "01:55 'phóng size'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "패턴 수정",
+     "vi": "chỉnh sửa rập",
+     "zh": "修改样板",
+     "en": "pattern modification",
+     "ja": "パターン修正",
+     "evidence": "01:57 'chỉnh sửa rập'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "패턴 (골판지 본/형판)",
+     "vi": "rập",
+     "zh": "样板",
+     "en": "pattern",
+     "ja": "型紙",
+     "evidence": "01:58 'chỉnh sửa rập'",
+     "confusable": "rập / dập",
+     "confidence": "high"
+    },
+    {
+     "ko": "펌프스 (여성 정장 구두)",
+     "vi": "giày bít nữ",
+     "zh": "女式浅口皮鞋",
+     "en": "women's pumps",
+     "ja": "パンプス",
+     "evidence": "02:19 'giày bít nữ nè, hay còn gọi là giày thuyền'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "샌들",
+     "vi": "giày sandal",
+     "zh": "凉鞋",
+     "en": "sandal",
+     "ja": "サンダル",
+     "evidence": "02:23 'giày sandal'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "더비 슈즈",
+     "vi": "giày derby",
+     "zh": "德比鞋",
+     "en": "derby shoes",
+     "ja": "ダービーシューズ",
+     "evidence": "02:25 'giày derby'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "옥스퍼드화",
+     "vi": "giày oxford",
+     "zh": "牛津鞋",
+     "en": "oxford shoes",
+     "ja": "オックスフォードシューズ",
+     "evidence": "02:27 'giày oxford'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "운동화 / 스포츠화",
+     "vi": "giày thể thao",
+     "zh": "运动鞋",
+     "en": "sports shoes / sneakers",
+     "ja": "スニーカー / スポーツシューズ",
+     "evidence": "02:30 'giày thể thao'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "하이탑 슈즈 / 부츠",
+     "vi": "giày cao cổ",
+     "zh": "高帮鞋",
+     "en": "high-top shoes / boots",
+     "ja": "ハイカットシューズ",
+     "evidence": "02:31 'giày cao cổ'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "모카신",
+     "vi": "giày moccasin",
+     "zh": "莫卡辛鞋",
+     "en": "moccasin shoes",
+     "ja": "モカシンシューズ",
+     "evidence": "02:33 'giày moccasin'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피 부품 (표면 피혁 부품)",
+     "vi": "chi tiết mặt",
+     "zh": "鞋面部件",
+     "en": "shoe upper parts",
+     "ja": "甲革パーツ",
+     "evidence": "04:20 'chi tiết mặt nó gồm có bao nhiêu chi tiết'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안감 부품 (라이닝 파트)",
+     "vi": "chi tiết lót",
+     "zh": "里料部件",
+     "en": "lining parts",
+     "ja": "裏革・ライニングパーツ",
+     "evidence": "04:25 'chi tiết lót có bao nhiêu chi tiết'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보강재 부품",
+     "vi": "chi tiết tăng cường",
+     "zh": "补强部件",
+     "en": "reinforcement parts",
+     "ja": "補強パーツ",
+     "evidence": "04:28 'chi tiết tăng cường'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 (솔 부위)",
+     "vi": "phần đế",
+     "zh": "鞋底部分",
+     "en": "sole part",
+     "ja": "ソール部 / 靴底",
+     "evidence": "04:29 'phần đế nữa'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재봉 및 조립",
+     "vi": "may ráp",
+     "zh": "缝合组装",
+     "en": "stitching and assembly",
+     "ja": "縫製・組み立て",
+     "evidence": "04:32 'may ráp với nhau'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "패턴 세트",
+     "vi": "bộ rập",
+     "zh": "全套样板",
+     "en": "pattern set",
+     "ja": "型紙セット",
+     "evidence": "04:38 'làm ra được bộ rập'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "커팅 매트 (패턴 재단판)",
+     "vi": "thớt cắt rập",
+     "zh": "切割垫板",
+     "en": "cutting mat",
+     "ja": "カッティングマット",
+     "evidence": "04:53 'thớt cắt rập'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "패턴 나이프 (재단칼)",
+     "vi": "dao cắt rập",
+     "zh": "样板割刀",
+     "en": "pattern cutting knife",
+     "ja": "パターンカッター / 革包丁",
+     "evidence": "04:58 'dao cắt rập'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "양침 컴퍼스 (디바이더)",
+     "vi": "compa hai đầu nhọn",
+     "zh": "两脚规 / 分规",
+     "en": "dividers / two-point compass",
+     "ja": "両針コンパス / ディバイダー",
+     "evidence": "05:08 'compa hai đầu nhọn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "각도기",
+     "vi": "thước đo độ",
+     "zh": "量角器",
+     "en": "protractor",
+     "ja": "分度器",
+     "evidence": "05:15 'thước đo độ'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "줄자",
+     "vi": "thước dây",
+     "zh": "皮尺 / 卷尺",
+     "en": "measuring tape",
+     "ja": "メジャー / 巻尺",
+     "evidence": "05:17 'thước dây'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "송곳 (마킹용 송곳)",
+     "vi": "dùi sang dấu",
+     "zh": "打记号锥 / 划线锥",
+     "en": "tracing awl / scratch awl",
+     "ja": "千枚通し / 目打ち",
+     "evidence": "05:20 'dùi để sang dấu'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "펀치 (타공 펀치)",
+     "vi": "đục",
+     "zh": "冲子 / 打孔冲",
+     "en": "hole punch",
+     "ja": "穴あけポンチ",
+     "evidence": "05:33 'cái đục'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "종이 마스킹 테이프",
+     "vi": "băng keo giấy",
+     "zh": "美纹纸胶带",
+     "en": "paper masking tape",
+     "ja": "マスキングテープ",
+     "evidence": "05:38 'băng keo giấy'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "투명 테이프",
+     "vi": "băng keo trong",
+     "zh": "透明胶带",
+     "en": "clear tape / transparent tape",
+     "ja": "透明テープ",
+     "evidence": "05:41 'băng keo trong'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 (신발 골/라스트)",
+     "vi": "phom",
+     "zh": "鞋楦",
+     "en": "shoe last",
+     "ja": "靴型 / ラスト",
+     "evidence": "05:49 'với cái phom'",
+     "confusable": "phom / form",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피 설계",
+     "vi": "thiết kế mui giày",
+     "zh": "鞋帮/鞋面设计",
+     "en": "shoe upper design",
+     "ja": "アッパー設計",
+     "evidence": "06:08 'thiết kế mũi giày / mui giày'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 테이핑 (골 테이프 감기)",
+     "vi": "bọc áo phom",
+     "zh": "楦面贴胶带",
+     "en": "taping the last",
+     "ja": "ラストテーピング",
+     "evidence": "06:37 'mình bọc áo phom'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 56.2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Zj6YrrELBH8",
+   "topic": "Chinese (Taiwan) shoe pattern making: insole board (中底版/中襯) pattern from last bottom, parts of shoe bottom structure",
+   "errors": [],
+   "video_title": "003: 中衬(中底版)分解制作",
+   "language_of_video": "zh",
+   "terms": [
+    {
+     "ko": "신골 (구두골, 라스트)",
+     "vi": "phom giày (khuôn giày)",
+     "zh": "鞋楦",
+     "en": "shoe last",
+     "ja": "靴型 (ラスト)",
+     "evidence": "00:12",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "중창 본 (중창 패턴)",
+     "vi": "rập đế giữa (rập sườn đế)",
+     "zh": "中底板",
+     "en": "insole board pattern",
+     "ja": "中底型",
+     "evidence": "00:12",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔 보드 (중창 심)",
+     "vi": "lót trung (sườn đế / mút đệm)",
+     "zh": "中衬",
+     "en": "insole board / tuck board",
+     "ja": "中底",
+     "evidence": "00:45",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "패턴지 (하드보드지)",
+     "vi": "giấy bìa cứng (bìa rập)",
+     "zh": "硬纸板",
+     "en": "pattern board / cardboard",
+     "ja": "型紙用厚紙",
+     "evidence": "00:59",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "토 라스팅기 (앞코 결레기)",
+     "vi": "máy gò mũi",
+     "zh": "前帮机",
+     "en": "toe lasting machine",
+     "ja": "トーラスター (前足部つり込み機)",
+     "evidence": "09:20",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스팅 (갑피 당김 작업)",
+     "vi": "gò giày (kéo gò)",
+     "zh": "攀帮",
+     "en": "lasting / pulling over",
+     "ja": "つり込み",
+     "evidence": "09:21",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 삽입 (슬립 라스팅)",
+     "vi": "lồng phom (vào phom)",
+     "zh": "套楦",
+     "en": "slip lasting / relasting",
+     "ja": "ラスト挿入 / スリップラスティング",
+     "evidence": "09:27",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔 커버 (중창 표면지)",
+     "vi": "bìa lót mặt (da bọc lót đế)",
+     "zh": "面衬",
+     "en": "sockliner / insole cover",
+     "ja": "中敷き表皮",
+     "evidence": "09:38",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "양산 (대량 생산)",
+     "vi": "hàng đại trà (sản xuất hàng loạt)",
+     "zh": "大货",
+     "en": "bulk production / mass production",
+     "ja": "量産 (本生産)",
+     "evidence": "00:40",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "샘플",
+     "vi": "hàng mẫu",
+     "zh": "样品",
+     "en": "sample",
+     "ja": "サンプル",
+     "evidence": "00:37",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 150.6
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YwBKr9_VAL4",
+   "topic": "Vietnamese video on the structure/parts of a football boot (cấu tạo giày bóng đá): upper, insole, outsole, studs",
+   "errors": [],
+   "video_title": "Cấu tạo giày bóng đá có gì đặc biệt ???",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "갑피 (어퍼)",
+     "vi": "thân giày",
+     "zh": "鞋面",
+     "en": "upper",
+     "ja": "甲被（アッパー）",
+     "evidence": "00:25 on-screen 'THÂN GIÀY / UPPER'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "PU 가죽 (인조가죽)",
+     "vi": "da PU",
+     "zh": "PU革",
+     "en": "PU leather",
+     "ja": "PUレザー",
+     "evidence": "00:36 spoken 'da PU'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "천연가죽",
+     "vi": "da thật",
+     "zh": "真皮",
+     "en": "genuine leather",
+     "ja": "本革",
+     "evidence": "00:43 spoken 'da thật'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "앞코 / 토캡",
+     "vi": "mũi giày",
+     "zh": "鞋头",
+     "en": "toe cap",
+     "ja": "つま先 / トゥキャップ",
+     "evidence": "00:49, 01:28 spoken 'mũi giày'",
+     "confusable": "mũi dây",
+     "confidence": "high"
+    },
+    {
+     "ko": "설포 (베로)",
+     "vi": "lưỡi gà",
+     "zh": "鞋舌",
+     "en": "tongue",
+     "ja": "シュータン",
+     "evidence": "00:51, 01:09 spoken 'lưỡi gà'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "분리형 설포",
+     "vi": "lưỡi gà rời",
+     "zh": "独立鞋舌",
+     "en": "detached tongue",
+     "ja": "独立型シュータン",
+     "evidence": "01:11 spoken 'lưỡi gà rời'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "일체형 설포",
+     "vi": "lưỡi gà liền",
+     "zh": "一体式鞋舌",
+     "en": "integrated tongue",
+     "ja": "一体型シュータン",
+     "evidence": "01:13 spoken 'lưỡi gà liền'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐카운터 / 뒤축",
+     "vi": "gót giày",
+     "zh": "后跟",
+     "en": "heel counter",
+     "ja": "ヒールカウンター",
+     "evidence": "00:52, 01:43 spoken 'gót giày'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉제 (스티칭)",
+     "vi": "khâu",
+     "zh": "缝线",
+     "en": "stitching",
+     "ja": "縫製 / ステッチ",
+     "evidence": "01:36 spoken 'khâu lại chắc chắn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 (솔)",
+     "vi": "đế giày",
+     "zh": "鞋底",
+     "en": "sole",
+     "ja": "靴底 / ソール",
+     "evidence": "01:59 on-screen 'ĐẾ GIÀY'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안창 (인솔)",
+     "vi": "đế trong",
+     "zh": "内底",
+     "en": "insole",
+     "ja": "インソール",
+     "evidence": "02:02 on-screen 'ĐẾ TRONG'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "깔창 (인솔 인서트)",
+     "vi": "miếng lót",
+     "zh": "鞋垫",
+     "en": "sockliner",
+     "ja": "中敷き",
+     "evidence": "02:09 spoken 'miếng lót'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "중창 (미드솔)",
+     "vi": "đế giữa",
+     "zh": "中底",
+     "en": "midsole",
+     "ja": "ミッドソール",
+     "evidence": "02:03 on-screen 'ĐẾ GIỮA'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "겉창 (아웃솔)",
+     "vi": "đế ngoài",
+     "zh": "大底 / 外底",
+     "en": "outsole",
+     "ja": "アウトソール",
+     "evidence": "02:03 on-screen 'ĐẾ NGOÀI'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "IC 밑창 무늬 (인도어솔 패턴)",
+     "vi": "vân đế IC",
+     "zh": "IC平底纹",
+     "en": "IC outsole tread",
+     "ja": "ICソールパターン",
+     "evidence": "03:28 spoken 'vân đế IC'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "TF 스터드 (터프화 스터드)",
+     "vi": "đinh dăm TF",
+     "zh": "TF碎钉",
+     "en": "TF turf studs",
+     "ja": "TFターフスタッド",
+     "evidence": "03:32 spoken 'đinh dăm TF'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "FG / SG 롱 스터드",
+     "vi": "đinh dài",
+     "zh": "长钉 (FG/SG)",
+     "en": "FG / SG cleats",
+     "ja": "FG / SGロングスタッド",
+     "evidence": "03:36 spoken 'đinh dài là FG hoặc là SG'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 134.3
+  }
+ ]
+}
