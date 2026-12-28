@@ -1,0 +1,530 @@
+{
+ "generated_at": "2026-12-28T21:21:25.513105Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=P-8FJmfWKy0",
+   "topic": "Taiwanese shoemaker on bonding different shoe materials: primers/treatment chemicals (藥水) and adhesives (膠水) for leather, rubber, EVA, PU",
+   "errors": [
+    "gemini-3.8-flash HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AQ7lrErIG6M",
+   "topic": "Taiwanese comparison test of genuine leather, ordinary PU leather and microfiber synthetic leather (超纖皮)",
+   "errors": [],
+   "video_title": "真皮、一般 PU 皮、超纖皮測試",
+   "language_of_video": "zh-TW",
+   "terms": [
+    {
+     "ko": "천연가죽",
+     "vi": "da thật",
+     "zh": "真皮",
+     "en": "genuine leather",
+     "ja": "本革",
+     "evidence": "00:01 '真皮、一般 PU 皮、超纖皮測試'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "일반 PU 가죽",
+     "vi": "da PU thông thường",
+     "zh": "一般PU皮",
+     "en": "standard PU leather",
+     "ja": "一般PUレザー",
+     "evidence": "00:01 '一般 PU 皮'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "극세사 가죽",
+     "vi": "da sợi nhỏ",
+     "zh": "超纤皮",
+     "en": "microfiber leather",
+     "ja": "マイクロファイバーレザー",
+     "evidence": "00:01 '超纖皮'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "테스트",
+     "vi": "thử nghiệm",
+     "zh": "测试",
+     "en": "test / testing",
+     "ja": "試験",
+     "evidence": "00:01 '測試'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "긁힘",
+     "vi": "cào rách / trầy xước",
+     "zh": "刮破",
+     "en": "scratch cut / scratch broken",
+     "ja": "引っかき破れ",
+     "evidence": "00:21 '一般 PU 皮已被刮破'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "천 원단",
+     "vi": "vải",
+     "zh": "布料",
+     "en": "backing fabric / fabric base",
+     "ja": "布地 / 基布",
+     "evidence": "00:21 '露出白色布料'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "섬유",
+     "vi": "sợi",
+     "zh": "纤维",
+     "en": "fiber",
+     "ja": "繊維",
+     "evidence": "00:27 '露出啡色纖維'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "긁힘 자국",
+     "vi": "vết trầy xước",
+     "zh": "刮破痕迹",
+     "en": "scratch marks",
+     "ja": "引っかき傷痕",
+     "evidence": "00:32 '超纖皮沒有被刮破痕跡'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "매끄럽다 / 평활",
+     "vi": "bằng phẳng láng mịn",
+     "zh": "平滑",
+     "en": "smooth",
+     "ja": "平滑 / なめらか",
+     "evidence": "00:32 '依然平滑完整'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내마모도 / 내스크래치성",
+     "vi": "độ chịu cào / độ chống trầy xước",
+     "zh": "耐刮程度",
+     "en": "scratch resistance",
+     "ja": "耐傷性 / 耐スクラッチ性",
+     "evidence": "00:35 '超纖皮的耐刮程度'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "변색",
+     "vi": "đổi màu / biến sắc",
+     "zh": "变色",
+     "en": "discoloration",
+     "ja": "変色",
+     "evidence": "00:35 '使皮革變色'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "곰팡이 발생",
+     "vi": "mốc / phát nấm mốc",
+     "zh": "发霉",
+     "en": "mildew / mold",
+     "ja": "カビ発生",
+     "evidence": "00:35 '容易發霉'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인조가죽",
+     "vi": "da nhân tạo microfiber",
+     "zh": "超纤皮革",
+     "en": "microfiber synthetic leather",
+     "ja": "マイクロファイバー人工皮革",
+     "evidence": "00:35 '超纖皮革的性能'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 9.0
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=u0-xgEP7mkM",
+   "topic": "How EVA midsoles are made for shoes: EVA foam material, compounding, foaming, compression molding",
+   "errors": [],
+   "video_title": "How EVA Mid Soles Are Made",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "EVA 미드솔",
+     "vi": "đế giữa EVA",
+     "zh": "EVA中底",
+     "en": "EVA midsole",
+     "ja": "EVAミッドソール",
+     "evidence": "00:04 on-screen text: 'How EVA mid soles are made'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "에틸렌 비닐 아세테이트",
+     "vi": "Ethylene-vinyl acetate (EVA)",
+     "zh": "乙烯-醋酸乙烯酯共聚物",
+     "en": "Ethylene-vinyl acetate",
+     "ja": "エチレン・酢酸ビニル共重合体",
+     "evidence": "00:16 on-screen text: 'Ethylene-vinyl acetate is heated in a press'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "프레스",
+     "vi": "máy ép",
+     "zh": "压机",
+     "en": "press",
+     "ja": "プレス機",
+     "evidence": "00:16 on-screen text: 'heated in a press'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "몰드 / 금형",
+     "vi": "khuôn",
+     "zh": "模具",
+     "en": "mold",
+     "ja": "金型",
+     "evidence": "00:19 on-screen text: 'These molds are 1/2 size'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "EVA 블랭크 / 예비 성형체",
+     "vi": "phôi EVA",
+     "zh": "EVA胚料",
+     "en": "EVA blank",
+     "ja": "EVAブランク",
+     "evidence": "00:25 on-screen text: 'These blanks are ready for final pressing'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "최종 압축 / 완제 프레스",
+     "vi": "ép định hình cuối",
+     "zh": "最终热压",
+     "en": "final pressing",
+     "ja": "本プレス",
+     "evidence": "00:25 on-screen text: 'ready for final pressing'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "핫 프레스 EVA",
+     "vi": "EVA ép nóng",
+     "zh": "热压EVA",
+     "en": "Hot Press EVA",
+     "ja": "ホットプレスEVA",
+     "evidence": "00:38 on-screen text: 'This is called \"Hot Press\" EVA'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "압축 성형 EVA (CMEVA)",
+     "vi": "EVA ép khuôn định hình (CMEVA)",
+     "zh": "模压EVA (CMEVA)",
+     "en": "CMEVA (Compression Molded EVA)",
+     "ja": "圧縮成型EVA (CMEVA)",
+     "evidence": "00:53 on-screen text: 'Or CMEVA Compression Molded EVA'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "냉각 사이클",
+     "vi": "chu trình làm nguội",
+     "zh": "冷却周期",
+     "en": "cooling cycle",
+     "ja": "冷却サイクル",
+     "evidence": "01:19 on-screen text: 'The water is the cooling cycle'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 14.0
+  },
+  {
+   "url": "https://m.youtube.com/watch?v=nDUgBB27LqA",
+   "topic": "What is EVA foam (EVA泡棉): properties, foaming, uses in shoe materials",
+   "errors": [],
+   "video_title": "What is EVA Foam? | 什么是EVA泡棉？",
+   "language_of_video": "zh",
+   "terms": [
+    {
+     "ko": "EVA 폼",
+     "vi": "xốp EVA",
+     "zh": "EVA泡棉",
+     "en": "EVA foam",
+     "ja": "EVAフォーム",
+     "evidence": "00:23 '什么是EVA泡棉'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "슬리퍼",
+     "vi": "dép lê",
+     "zh": "拖鞋",
+     "en": "slippers",
+     "ja": "スリッパ",
+     "evidence": "00:34 '拖鞋'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "매트",
+     "vi": "tấm lót",
+     "zh": "垫子",
+     "en": "mat",
+     "ja": "マット",
+     "evidence": "00:35 '垫子'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "경도",
+     "vi": "độ cứng",
+     "zh": "硬度",
+     "en": "hardness",
+     "ja": "硬度",
+     "evidence": "00:53 'EVA的硬度'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밀도",
+     "vi": "mật độ",
+     "zh": "密度",
+     "en": "density",
+     "ja": "密度",
+     "evidence": "00:53 '密度'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "두께",
+     "vi": "độ dày",
+     "zh": "厚度",
+     "en": "thickness",
+     "ja": "厚み",
+     "evidence": "00:54 '厚度'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기공",
+     "vi": "lỗ bọt khí",
+     "zh": "小孔",
+     "en": "pore",
+     "ja": "気孔",
+     "evidence": "02:04 '表面上的这些小孔'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "매끄러운 표면",
+     "vi": "bề mặt nhẵn",
+     "zh": "表面光滑",
+     "en": "smooth surface",
+     "ja": "滑らかな表面",
+     "evidence": "02:10 '表面越光滑'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "절단",
+     "vi": "cắt",
+     "zh": "割开",
+     "en": "cut",
+     "ja": "カット",
+     "evidence": "03:33 '把eva割开'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "버",
+     "vi": "mép xơ",
+     "zh": "毛边",
+     "en": "burr",
+     "ja": "バリ",
+     "evidence": "03:39 '会有这个毛边的问题'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "날의 예리도",
+     "vi": "độ sắc của lưỡi dao",
+     "zh": "刀片的利度",
+     "en": "blade sharpness",
+     "ja": "刃の鋭さ",
+     "evidence": "03:42 '刀片的利度还有切割的方式'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착",
+     "vi": "dán dính",
+     "zh": "粘合",
+     "en": "bonding",
+     "ja": "接着",
+     "evidence": "03:46 '粘合eva要用什么方式'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "순간접착제",
+     "vi": "keo 502",
+     "zh": "502胶水",
+     "en": "502 super glue",
+     "ja": "瞬間接着剤",
+     "evidence": "03:50 '502'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무계 접착제",
+     "vi": "keo vàng",
+     "zh": "黄胶",
+     "en": "contact adhesive",
+     "ja": "ゴムのり",
+     "evidence": "03:51 '黄胶'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "히트건",
+     "vi": "súng thổi hơi nóng",
+     "zh": "热风枪",
+     "en": "heat gun",
+     "ja": "ヒートガン",
+     "evidence": "04:22 '用热风枪去塑型'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "연화",
+     "vi": "làm mềm",
+     "zh": "软化",
+     "en": "soften",
+     "ja": "軟化",
+     "evidence": "04:38 '它会软化'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "성형",
+     "vi": "tạo hình",
+     "zh": "塑型",
+     "en": "shaping",
+     "ja": "成形",
+     "evidence": "04:44 '然后塑型'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "냉각",
+     "vi": "làm nguội",
+     "zh": "冷却",
+     "en": "cooling",
+     "ja": "冷却",
+     "evidence": "04:47 '冷却之后'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정형",
+     "vi": "định hình",
+     "zh": "定型",
+     "en": "setting shape",
+     "ja": "定型",
+     "evidence": "04:48 'eva就可以定型了'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "도색",
+     "vi": "lên màu",
+     "zh": "上色",
+     "en": "painting",
+     "ja": "着色",
+     "evidence": "04:50 '上色'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스프레이 도장",
+     "vi": "phun sơn",
+     "zh": "喷漆",
+     "en": "spray painting",
+     "ja": "スプレー塗装",
+     "evidence": "04:56 '喷漆的方式去上色'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "열밀착",
+     "vi": "hàn nhiệt",
+     "zh": "加热密合",
+     "en": "heat sealing",
+     "ja": "ヒートシール",
+     "evidence": "05:05 '加热密合'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "하도 작업",
+     "vi": "sơn lót",
+     "zh": "打底",
+     "en": "priming",
+     "ja": "下地処理",
+     "evidence": "05:09 '上色前要做好的打底'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "광택",
+     "vi": "độ bóng",
+     "zh": "光泽",
+     "en": "gloss",
+     "ja": "光沢",
+     "evidence": "05:47 '光泽'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "색조",
+     "vi": "sắc thái màu",
+     "zh": "色泽",
+     "en": "color tone",
+     "ja": "色沢",
+     "evidence": "05:48 '色泽'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "목공풀",
+     "vi": "keo sữa",
+     "zh": "白胶",
+     "en": "white glue",
+     "ja": "木工用ボンド",
+     "evidence": "06:01 '使用白胶'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 31.9
+  }
+ ]
+}
