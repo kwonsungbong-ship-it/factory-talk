@@ -265,7 +265,7 @@
 방식: 유튜브 링크 4개를 Gemini가 GitHub Actions에서 직접 분석(learn/candidates/2026-12-28_2122.json, 약 1분 소요) → 3개 성공·1개 실패, 후보 48개 → 기존 사전과 중복 제거·검토 후 12개 추가.
 
 출처
-- 真皮、一般 PU 皮、超纖皮測試 — https://www.youtube.com/watch?v=AQ7lrErIG6M (후보 13개 → 3개 채택: 천연가죽·마이크로파이버·변색, 곰팡이; gemini-3.8-flash)
+- 真皮、一般 PU 皮、超纖皮測試 — https://www.youtube.com/watch?v=AQ7lrErIG6M (후보 13개 → 4개 채택: 천연가죽·마이크로파이버·변색·곰팡이; gemini-3.8-flash)
 - How EVA Mid Soles Are Made — https://www.youtube.com/watch?v=u0-xgEP7mkM (후보 9개 → 0개 채택; gemini-3.8-flash)
 - What is EVA Foam? | 什么是EVA泡棉？ — https://m.youtube.com/watch?v=nDUgBB27LqA (후보 26개 → 8개 채택: 밀도·두께·바리·황본드·502·히트건·스프레이 도장·광택; gemini-3.8-flash)
 
