@@ -158,3 +158,16 @@ PVC 가죽 = da PVC = PVC革 = PVC leather = PVCレザー
 일체형 설포 = lưỡi gà liền =  = integrated tongue = 
 FG/SG 롱 스터드 = đinh dài (FG/SG) = 长钉 = FG / SG long studs = 
 TF 스터드 = đinh dăm (TF) = 碎钉 = TF turf studs = 
+# 2026-12-29 자재 (유튜브: 천연가죽·PU·극세사 피혁 비교 테스트 / EVA 미드솔 제조 / EVA 폼 특성·가공·접착)
+천연가죽 = da thật = 真皮 = genuine leather = 本革
+마이크로파이버(극세사 인조피혁) = da microfiber = 超纤皮 = microfiber leather = マイクロファイバーレザー
+변색 (×혼동: 색상 차이) = đổi màu = 变色 = discoloration = 変色
+곰팡이(곰팡이 핌) = nấm mốc (bị mốc) = 发霉 = mold / mildew = カビ
+밀도 = mật độ = 密度 = density = 密度
+두께 = độ dày = 厚度 = thickness = 厚み
+바리(버) (×혼동: 버핑) = bavia = 毛边 = burr / flash = バリ
+고무 본드(황본드) = keo vàng = 黄胶 = contact cement (neoprene) = ゴム系接着剤
+순간접착제(502) = keo 502 = 502胶水 = instant glue (super glue) = 瞬間接着剤
+히트건(열풍기) = súng thổi hơi nóng = 热风枪 = heat gun = ヒートガン
+스프레이 도장 = phun sơn = 喷漆 = spray painting = スプレー塗装
+광택 = độ bóng = 光泽 = gloss = 光沢
