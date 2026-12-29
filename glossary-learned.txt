@@ -171,3 +171,14 @@ TF 스터드 = đinh dăm (TF) = 碎钉 = TF turf studs =
 히트건(열풍기) = súng thổi hơi nóng = 热风枪 = heat gun = ヒートガン
 스프레이 도장 = phun sơn = 喷漆 = spray painting = スプレー塗装
 광택 = độ bóng = 光泽 = gloss = 光沢
+# 2026-12-30 공정 (유튜브: 베트남 운동화 공장 공정·UV 본드 검사 브이로그 / THG 제화 공정 소개 / 대만 수제화 라스팅(攀幫) / 대만 고무 아웃솔 제조 / 베트남 고무창 가류 프레스)
+역박음(되박기) = lại mũi = 倒针 = backtack = 返し縫い
+자동 사절(자동 실절단) (×혼동: 실 끊기) = cắt chỉ tự động = 自动剪线 = automatic thread trimming = 自動糸切り
+그을림(레이저 탄 자국) = vết cháy (cháy mép) = 焦边 = scorch mark (laser burn) = 焦げ跡
+UV 검사등(블랙라이트) (×혼동: UV 조사) = đèn UV = 紫光灯 = UV blacklight = ブラックライト
+박리강도 (×혼동: 접착 테스트) = độ bền bóc tách = 剥离强度 = peel strength = 剥離強度
+라스팅 집게 = kìm gò = 攀帮钳 = lasting pincers = つり込みワニ
+라스팅 망치(구두망치) = búa gò = 鞋锤 = lasting hammer = 
+에어 타카 = súng bắn đinh hơi = 气钉枪 = pneumatic tacker (staple gun) = エアタッカー
+뒤축 성형(후부 성형) (×혼동: 뒤축 성형기) = định hình hậu = 后帮定型 = back part molding (counter forming) = 
+탈기(가스빼기) = xả khí = 脱气 = degassing (bumping) = ガス抜き
