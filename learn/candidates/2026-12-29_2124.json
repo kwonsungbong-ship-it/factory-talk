@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-29T21:21:32.435915Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=k0oByYaDbuc",
+   "topic": "Korean vlog from a Vietnam sneaker factory: cutting, stitching, lasting, cementing, UV glue line inspection, sole attaching process",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "베트남 신발 공장 출장 브이로그 - 신발 제조 공정 및 품질 관리",
+   "language_of_video": "ko",
+   "terms": [
+    {
+     "ko": "재단",
+     "vi": "cắt",
+     "zh": "裁剪",
+     "en": "cutting",
+     "ja": "裁断",
+     "evidence": "00:37 재단·봉제·라스팅",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉제",
+     "vi": "may",
+     "zh": "缝制",
+     "en": "stitching / sewing",
+     "ja": "縫製",
+     "evidence": "00:37 재단·봉제·라스팅",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스팅 (신발 모양 잡기)",
+     "vi": "gò giày",
+     "zh": "结帮 / 绷帮",
+     "en": "lasting",
+     "ja": "つり込み (ラスティング)",
+     "evidence": "00:37 라스팅(신발 모양 잡기)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착",
+     "vi": "dán keo",
+     "zh": "粘合 / 胶粘",
+     "en": "cementing / bonding",
+     "ja": "接着",
+     "evidence": "00:40 접착·검사·포장",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검사",
+     "vi": "kiểm tra",
+     "zh": "检验 / 检查",
+     "en": "inspection / QC",
+     "ja": "検査",
+     "evidence": "00:40 접착·검사·포장",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "포장",
+     "vi": "đóng gói",
+     "zh": "包装",
+     "en": "packaging / packing",
+     "ja": "包装 / 梱包",
+     "evidence": "00:40 접착·검사·포장",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스티치 간격 (SPI)",
+     "vi": "mật độ mũi may (SPI)",
+     "zh": "针距 (SPI)",
+     "en": "stitches per inch (SPI)",
+     "ja": "ステッチ間隔 (SPI)",
+     "evidence": "01:54 스티치 간격(SPI)이 일정하면",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인솔 (깔창)",
+     "vi": "lót giày / đế trong",
+     "zh": "鞋垫 / 中底垫",
+     "en": "insole",
+     "ja": "インソール (中敷き)",
+     "evidence": "02:03 인솔(깔창)과 미드솔을 눌러본다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "미드솔",
+     "vi": "đế giữa",
+     "zh": "中底",
+     "en": "midsole",
+     "ja": "ミッドソール",
+     "evidence": "02:03 인솔(깔창)과 미드솔을 눌러본다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아웃솔 (밑창)",
+     "vi": "đế ngoài",
+     "zh": "大底 / 外底",
+     "en": "outsole",
+     "ja": "アウトソール (本底)",
+     "evidence": "02:11 아웃솔은 미끄럼과 내마모가 포인트다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "버 (burr)",
+     "vi": "ba-via / bavia",
+     "zh": "毛边 / 飞边",
+     "en": "burr",
+     "ja": "バリ",
+     "evidence": "02:17 가장자리 버(burr, 깎인 가장자리의 잔털)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "글루 넘침 (스퀴즈-아웃)",
+     "vi": "tràn keo",
+     "zh": "溢胶",
+     "en": "glue squeeze-out / glue overflow",
+     "ja": "接着剤のはみ出し",
+     "evidence": "02:25 글루 넘침 흔적이나 박리가 생긴다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "박리",
+     "vi": "bong keo / tróc keo",
+     "zh": "脱胶 / 剥离",
+     "en": "delamination / separation",
+     "ja": "剥離",
+     "evidence": "02:25 글루 넘침 흔적이나 박리가 생긴다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "양산",
+     "vi": "sản xuất hàng loạt",
+     "zh": "量产",
+     "en": "mass production",
+     "ja": "量産",
+     "evidence": "02:35 샘플과 양산의 일치를 확인하는 것",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "설포",
+     "vi": "lưỡi gà giày",
+     "zh": "鞋舌",
+     "en": "shoe tongue",
+     "ja": "シュータン / ベロ",
+     "evidence": "03:03 신발의 설포를 만져본다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "바인딩 (감싸기)",
+     "vi": "viền mép / bọc viền",
+     "zh": "包边",
+     "en": "binding / edge binding",
+     "ja": "バインディング (縁巻き)",
+     "evidence": "03:11 가장자리의 바인딩(감싸기)이 잘 되어있으면",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자동 실절단",
+     "vi": "cắt chỉ tự động",
+     "zh": "自动剪线",
+     "en": "automatic thread trimming",
+     "ja": "自動糸切り",
+     "evidence": "03:16 최신 미싱은 자동 실절단",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자동 역박음",
+     "vi": "lại mũi tự động",
+     "zh": "自动倒针 / 自动加固缝",
+     "en": "automatic backtacking",
+     "ja": "自動返し縫い",
+     "evidence": "03:17 자동 역박음(보강) 기능이 있어",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "레이스 홀",
+     "vi": "lỗ xỏ dây giày",
+     "zh": "鞋带孔",
+     "en": "lace hole / eyelet",
+     "ja": "ハトメ穴 / レースホール",
+     "evidence": "03:21 레이스 홀이 지나가는 부분은",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보강테이프",
+     "vi": "băng keo gia cố / băng keo trợ lực",
+     "zh": "补强胶带",
+     "en": "reinforcement tape",
+     "ja": "補強テープ",
+     "evidence": "03:22 안쪽에 보강테이프가 숨어있다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "어퍼",
+     "vi": "mũ giày",
+     "zh": "鞋面",
+     "en": "upper",
+     "ja": "アッパー (甲被)",
+     "evidence": "03:38 어퍼 조각을 겹치지 않게 올려 둔다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비드",
+     "vi": "đường keo phun",
+     "zh": "胶条 / 胶道",
+     "en": "glue bead",
+     "ja": "ビード (塗布ビード)",
+     "evidence": "04:02 비드(한 줄로 놓는 접착제)의 두께와 폭",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오프셋",
+     "vi": "độ lệch biên (offset)",
+     "zh": "偏移量 (offset)",
+     "en": "offset",
+     "ja": "オフセット",
+     "evidence": "04:10 엣지에서 몇 mm 떨어진 오프셋까지 계산해",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "레이저 커팅",
+     "vi": "cắt laser",
+     "zh": "激光裁剪 / 激光切割",
+     "en": "laser cutting",
+     "ja": "レーザーカッティング",
+     "evidence": "04:23 레이저 커팅 존은 장관이다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "타설 (탄 흔적)",
+     "vi": "vết cháy cạnh do laser",
+     "zh": "焦边 / 烧焦痕迹",
+     "en": "scorch mark / laser burn edge",
+     "ja": "焦げ跡",
+     "evidence": "04:31 타설(탄 흔적)을 줄이려면",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라인 밸런싱",
+     "vi": "cân bằng chuyền",
+     "zh": "产线平衡 (line balancing)",
+     "en": "line balancing",
+     "ja": "ラインバランシング",
+     "evidence": "05:25 분업과 라인 밸런싱으로 피로를 줄이고",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "UV-A 블랙라이트",
+     "vi": "đèn chiếu UV-A kiểm tra keo",
+     "zh": "UV-A黑光灯 / 紫外线检测灯",
+     "en": "UV-A blacklight",
+     "ja": "UV-Aブラックライト",
+     "evidence": "05:37 정확히 말하면 UV-A 블랙라이트다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "형광 트레이서",
+     "vi": "chất phản quang đánh dấu keo",
+     "zh": "荧光指示剂 / 荧光追踪剂",
+     "en": "fluorescent tracer",
+     "ja": "蛍光トレーサー",
+     "evidence": "05:39 접착제에 섞인 형광 트레이서가",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스팅 해머",
+     "vi": "búa gò giày",
+     "zh": "结帮锤 / 夹帮锤",
+     "en": "lasting hammer",
+     "ja": "ラスティングハンマー",
+     "evidence": "06:36 바닥 쪽을 라스팅 해머로 리듬 있게 두드린다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스트로벨 스티칭",
+     "vi": "may luồn Strobel",
+     "zh": "斯脱贝尔缝法 (Strobel stitching)",
+     "en": "Strobel stitching",
+     "ja": "ストローベルステッチ",
+     "evidence": "06:57 스트로벨 스티칭으로 어퍼와 인솔을 한 번 더 단단히 엮는다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "플렉스 테스트 (반복 굽힘)",
+     "vi": "kiểm tra độ uốn gập lặp lại",
+     "zh": "耐折测试 / 弯折测试",
+     "en": "flex test / flexing endurance test",
+     "ja": "屈曲試験 (フレックス・テスト)",
+     "evidence": "08:00 플렉스 테스트(반복 굽힘)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "박리강도",
+     "vi": "độ bền bóc tách / lực bóc keo",
+     "zh": "剥离强度",
+     "en": "peel strength / bond strength",
+     "ja": "剥離強度",
+     "evidence": "08:02 박리강도(붙임 힘)",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 23.4
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=-TvhgEqU3kY",
+   "topic": "Vietnamese introduction of footwear production process at a shoe factory (THG): cutting, sewing uppers, lasting, assembly, finishing",
+   "errors": [],
+   "video_title": "Quy trình sản xuất giày cao gót tại THG Thiên Hương",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "라스트(구두골) 설계 및 패턴 제작",
+     "vi": "Thiết kế & lên form giày",
+     "zh": "鞋楦设计与开版",
+     "en": "Shoe pattern and last design",
+     "ja": "靴型（ラスト）設計・パターン作成",
+     "evidence": "00:21 on-screen text: 'Thiết kế & lên Form giày'",
+     "confusable": "lên form / len form",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 (구두골)",
+     "vi": "Form giày",
+     "zh": "鞋楦",
+     "en": "Shoe last",
+     "ja": "ラスト（靴型）",
+     "evidence": "00:21 'Form giày'",
+     "confusable": "form / phom",
+     "confidence": "high"
+    },
+    {
+     "ko": "자동 재봉기로 부품 봉제",
+     "vi": "May chi tiết bằng máy tự động",
+     "zh": "自动缝纫机缝制部件",
+     "en": "Stitching components with automatic sewing machine",
+     "ja": "自動ミシンによるパーツ縫製",
+     "evidence": "00:29 on-screen text: 'May chi tiết bằng máy tự động'",
+     "confusable": "may / máy",
+     "confidence": "high"
+    },
+    {
+     "ko": "까래(중창 커버/인솔)에 품번 인쇄",
+     "vi": "In mã sản phẩm lên talon",
+     "zh": "鞋垫/垫脚印产品编码",
+     "en": "Printing product code on sockliner",
+     "ja": "中敷き（タロン）への品番印字",
+     "evidence": "00:33 on-screen text: 'IN MÃ SẢN PHẨM LÊN TALON'",
+     "confusable": "talon / tơ-lông",
+     "confidence": "high"
+    },
+    {
+     "ko": "까래 (인솔 커버 / 양말 안창)",
+     "vi": "Talon",
+     "zh": "鞋垫 / 垫脚",
+     "en": "Sockliner / insole cover",
+     "ja": "ソックライナー / 中敷き",
+     "evidence": "00:33 'TALON'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "상표 라벨 봉제",
+     "vi": "May nhãn mác",
+     "zh": "缝制商标布标",
+     "en": "Sewing brand labels",
+     "ja": "ブランドネーム・ラベル縫製",
+     "evidence": "00:43 on-screen text: 'MAY NHÃN MÁC'",
+     "confusable": "mác / mát",
+     "confidence": "high"
+    },
+    {
+     "ko": "원자재 부품 재단",
+     "vi": "Cắt chi tiết nguyên liệu",
+     "zh": "材料零部件裁断",
+     "en": "Cutting raw material components",
+     "ja": "材料パーツの裁断",
+     "evidence": "00:47 on-screen text: 'CẮT CHI TIẾT NGUYÊN LIỆU'",
+     "confusable": "cắt / cất",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐(굽) 제작 공정",
+     "vi": "Công đoạn làm gót",
+     "zh": "鞋跟加工制作工序",
+     "en": "Heel making process",
+     "ja": "ヒール製造工程",
+     "evidence": "01:05 on-screen text: 'CÔNG ĐOẠN LÀM GÓT'",
+     "confusable": "gót / gọt",
+     "confidence": "high"
+    },
+    {
+     "ko": "구두 굽 (힐)",
+     "vi": "Gót giày",
+     "zh": "鞋跟",
+     "en": "Shoe heel",
+     "ja": "ヒール（かかと）",
+     "evidence": "01:05 'LÀM GÓT'",
+     "confusable": "gót / gọt",
+     "confidence": "high"
+    },
+    {
+     "ko": "월형 성형 (뒷축 보강 성형)",
+     "vi": "Định hình hậu",
+     "zh": "后帮定型",
+     "en": "Back counter moulding / counter forming",
+     "ja": "カウンター成形 / かかと部フォーミング",
+     "evidence": "01:13 on-screen text: 'ĐỊNH HÌNH HẬU'",
+     "confusable": "hậu / hầu",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피 라스트 조립 (라스트 끼우기)",
+     "vi": "Ráp giày vào form",
+     "zh": "套楦 / 上楦",
+     "en": "Fitting upper onto last",
+     "ja": "靴型（ラスト）へのアッパー装着",
+     "evidence": "01:24 on-screen text: 'RÁP GIÀY VÀO FORM'",
+     "confusable": "ráp / ráp nối",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스팅 (갑피 라스트 압착 성형)",
+     "vi": "Ép giày vào form",
+     "zh": "结帮 / 攀帮",
+     "en": "Upper lasting / lasting press",
+     "ja": "ラスティング（吊り込み圧着）",
+     "evidence": "01:35 on-screen text: 'ÉP GIÀY VÀO FORM'",
+     "confusable": "ép / ẹp",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 접착제 칠 (풀칠)",
+     "vi": "Quét keo dán đế",
+     "zh": "刷大底胶水",
+     "en": "Applying cement for sole bonding",
+     "ja": "本底接着剤塗布（糊付け）",
+     "evidence": "01:55 on-screen text: 'QUÉT KEO GIÁN ĐẾ'",
+     "confusable": "dán đế / gián đế",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 (아웃솔)",
+     "vi": "Đế giày",
+     "zh": "鞋底 / 大底",
+     "en": "Outsole",
+     "ja": "靴底（アウトソール）",
+     "evidence": "01:55 'DÁN ĐẾ'",
+     "confusable": "đế / để",
+     "confidence": "high"
+    },
+    {
+     "ko": "아웃솔 압착 (창 붙이기 압착)",
+     "vi": "Ép đế",
+     "zh": "压底 / 压大底",
+     "en": "Sole attaching press",
+     "ja": "底圧着（ソール圧着）",
+     "evidence": "02:16 on-screen text: 'ÉP ĐẾ'",
+     "confusable": "ép / ẹp",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐 못박기 고정",
+     "vi": "Đóng đinh gót",
+     "zh": "打跟钉 / 钉跟",
+     "en": "Heel nailing",
+     "ja": "ヒール釘打ち固定",
+     "evidence": "02:28 on-screen text: 'ĐÓNG ĐINH GÓT'",
+     "confusable": "đinh / đình",
+     "confidence": "high"
+    },
+    {
+     "ko": "까래(안창) 접착제 도포",
+     "vi": "Quét keo dán talon",
+     "zh": "刷鞋垫胶水",
+     "en": "Applying cement to sockliner",
+     "ja": "中敷き（タロン）接着剤塗布",
+     "evidence": "02:39 on-screen text: 'QUÉT KEO GIÁN TALON'",
+     "confusable": "dán talon / gián talon",
+     "confidence": "high"
+    },
+    {
+     "ko": "완제품 품질 검사",
+     "vi": "Kiểm tra chất lượng sản phẩm",
+     "zh": "成品质量检验 / QC检查",
+     "en": "Finished product quality inspection",
+     "ja": "完成品品質検査（検品）",
+     "evidence": "02:51 on-screen text: 'KIỂM TRA CHẤT LƯỢNG SẢN PHẨM'",
+     "confusable": "chất lượng / chất liệu",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 29.9
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=CtA0cAGm4_s",
+   "topic": "Taiwanese handmade shoe process step: lasting (攀 / 拉幫), pulling the upper over the last",
+   "errors": [],
+   "video_title": "Taiwanese Handmade Shoe Lasting Process (攀幫 / 拉幫 / 結幫)",
+   "language_of_video": "zh-TW",
+   "terms": [
+    {
+     "ko": "골씌우기 (라스팅)",
+     "vi": "gò giày",
+     "zh": "攀帮",
+     "en": "lasting",
+     "ja": "つり込み",
+     "evidence": "00:00 on-screen text '攀幫'",
+     "confusable": "gò / gô",
+     "confidence": "high"
+    },
+    {
+     "ko": "라방 (라스팅)",
+     "vi": "kéo gò",
+     "zh": "拉帮",
+     "en": "pulling over (lasting)",
+     "ja": "引き込み (つり込み)",
+     "evidence": "00:04 on-screen text '又稱為拉幫或結幫'",
+     "confusable": "kéo gò / keo gò",
+     "confidence": "high"
+    },
+    {
+     "ko": "결방 (라스팅)",
+     "vi": "kết gò",
+     "zh": "结帮",
+     "en": "lasting",
+     "ja": "つり込み",
+     "evidence": "00:04 on-screen text '又稱為拉幫或結幫'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피",
+     "vi": "quai giày (mặt giày)",
+     "zh": "鞋面",
+     "en": "shoe upper",
+     "ja": "甲革 (アッパー)",
+     "evidence": "00:15 on-screen text '是將鞋面與鞋底固定的重要步驟'",
+     "confusable": "mặt giày / mắt giày",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 (신발바닥)",
+     "vi": "đế giày",
+     "zh": "鞋底",
+     "en": "shoe sole",
+     "ja": "靴底 (ソール)",
+     "evidence": "00:15 on-screen text '是將鞋面與鞋底固定的重要步驟'",
+     "confusable": "đế / để",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스트 (구두골)",
+     "vi": "phom giày (khuôn giày)",
+     "zh": "楦头",
+     "en": "shoe last",
+     "ja": "靴型 (ラスト)",
+     "evidence": "00:50 on-screen text '將鞋面服貼在楦頭上'",
+     "confusable": "khuôn / khôn",
+     "confidence": "high"
+    },
+    {
+     "ko": "라스팅 집게 (와니)",
+     "vi": "kìm gò giày",
+     "zh": "攀帮钳",
+     "en": "lasting pincers (lasting pliers)",
+     "ja": "つり込みやっとこ (ワニ)",
+     "evidence": "00:05 tool used by craftsman to grip and pull upper",
+     "confusable": "kìm / kim",
+     "confidence": "high"
+    },
+    {
+     "ko": "에어 타카 (공압 타카)",
+     "vi": "súng bắn đinh hơi",
+     "zh": "气动钉枪",
+     "en": "pneumatic tacker (staple gun)",
+     "ja": "エアー釘打機 (タッカー)",
+     "evidence": "00:07 craftsman uses pneumatic staple gun to tack upper",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "구두망치",
+     "vi": "búa đóng giày",
+     "zh": "鞋锤",
+     "en": "shoemaker hammer",
+     "ja": "靴ハンマー",
+     "evidence": "00:48 craftsman hammering lasting edge smooth",
+     "confusable": "búa / bùa",
+     "confidence": "high"
+    },
+    {
+     "ko": "밀착시키다",
+     "vi": "ôm sát (dán áp sát)",
+     "zh": "服贴",
+     "en": "conform smoothly (fit snugly)",
+     "ja": "密着させる",
+     "evidence": "00:50 on-screen text '將鞋面服貼在楦頭上'",
+     "confusable": "",
+     "confidence": "medium"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 25.7
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=8BrNUYZkZPk",
+   "topic": "Chinese video on the shoe-making process in a factory: cutting, stitching, lasting, cementing, sole pressing",
+   "errors": [
+    "gemini-3.8-flash HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n"
+   ]
+  }
+ ]
+}
