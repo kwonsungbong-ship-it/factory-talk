@@ -1,0 +1,207 @@
+{
+ "generated_at": "2026-12-29T21:25:49.416164Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=k3FFBmEvD4c",
+   "topic": "Taiwanese tour of a rubber outsole factory: rubber compounding, mixing, sheeting, compression molding, trimming of shoe soles",
+   "errors": [],
+   "video_title": "ORINGO 林果良品 經典皮革休閒鞋 - 台灣在地橡膠大底製作",
+   "language_of_video": "zh-TW",
+   "terms": [
+    {
+     "ko": "밑창 / 아웃솔",
+     "vi": "đế giày / đế ngoài",
+     "zh": "鞋底",
+     "en": "shoe sole / outsole",
+     "ja": "靴底 / ソール",
+     "evidence": "00:11 on-screen subtitle '與鞋底設計結合'",
+     "confusable": "đế vs để",
+     "confidence": "high"
+    },
+    {
+     "ko": "금형 제작 / 금형 개발",
+     "vi": "mở khuôn / làm khuôn",
+     "zh": "开模",
+     "en": "mold opening / tooling / mold making",
+     "ja": "金型製作 / 金型開発",
+     "evidence": "00:28 on-screen subtitle '台灣在地開模生產'",
+     "confusable": "khuôn vs khôn",
+     "confidence": "high"
+    },
+    {
+     "ko": "배합 투입 / 원료 투입",
+     "vi": "nạp liệu / phối liệu cao su",
+     "zh": "打料",
+     "en": "rubber batching / compounding / material charging",
+     "ja": "配合投入 / バッチ投入",
+     "evidence": "00:32 on-screen text '打料'",
+     "confusable": "liệu vs liều",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무 원료",
+     "vi": "nguyên liệu cao su",
+     "zh": "橡胶原料",
+     "en": "rubber raw material",
+     "ja": "ゴム原料",
+     "evidence": "00:35 on-screen subtitle '橡膠原料相混合'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "혼련 / 배합 (밀링)",
+     "vi": "luyện cao su / cán luyện",
+     "zh": "混炼",
+     "en": "rubber mixing / kneading / compounding / milling",
+     "ja": "混錬 / ロール混練",
+     "evidence": "00:41 on-screen text '混煉'",
+     "confusable": "luyện vs lượn",
+     "confidence": "high"
+    },
+    {
+     "ko": "가류 / 소성 / 열가압",
+     "vi": "lưu hóa / ép nhiệt / nung",
+     "zh": "烧 (硫化)",
+     "en": "vulcanization / curing / hot pressing",
+     "ja": "加硫 / 焼成 / プレス加硫",
+     "evidence": "00:56 on-screen text '燒'",
+     "confusable": "hóa vs họa",
+     "confidence": "high"
+    },
+    {
+     "ko": "탈기 / 에어빼기 (범핑)",
+     "vi": "thoát khí / xả khí (bumping)",
+     "zh": "脱气",
+     "en": "degassing / air venting / bumping",
+     "ja": "脱気 / ガス抜き (エア抜き)",
+     "evidence": "01:01 on-screen subtitle '經過脫氣燒製'",
+     "confusable": "khí vs khỉ",
+     "confidence": "high"
+    },
+    {
+     "ko": "아웃솔 성형",
+     "vi": "định hình đế ngoài / ép thành hình đế",
+     "zh": "大底成型",
+     "en": "outsole molding / bottom forming",
+     "ja": "アウトソール成型 / 本底成型",
+     "evidence": "01:02 on-screen subtitle '大底成型'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아웃솔 / 겉창 (대저)",
+     "vi": "đế ngoài / đế lớn (đại để)",
+     "zh": "大底",
+     "en": "outsole",
+     "ja": "アウトソール / 本底 (大底)",
+     "evidence": "01:11 on-screen text '全新大底 LibreSole'",
+     "confusable": "đế vs để",
+     "confidence": "high"
+    },
+    {
+     "ko": "가죽 캐주얼화",
+     "vi": "giày da thường nhật / giày da casual",
+     "zh": "皮革休闲鞋",
+     "en": "leather casual shoes / leather sneakers",
+     "ja": "革製カジュアルシューズ / レザースニーカー",
+     "evidence": "01:12 on-screen text '經典皮革休閒鞋'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 46.3
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ok-1RWdm8Hw",
+   "topic": "Vietnamese worker pressing rubber shoe soles: rubber sole compression molding process in a factory",
+   "errors": [],
+   "video_title": "Vietnamese worker pressing rubber shoe soles - rubber sole vulcanization process",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "신발 밑창",
+     "vi": "đế giày",
+     "zh": "鞋底",
+     "en": "shoe sole / outsole",
+     "ja": "靴底 / アウトソール",
+     "evidence": "00:25 'làm đế giày'",
+     "confusable": "đề giày",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 프레스(성형)",
+     "vi": "ép đế",
+     "zh": "压底 / 压鞋底",
+     "en": "sole pressing / compression molding",
+     "ja": "ソールプレス成形",
+     "evidence": "01:53 'công nhân ép đế'",
+     "confusable": "ẹp đế",
+     "confidence": "high"
+    },
+    {
+     "ko": "가황 / 큐어링",
+     "vi": "lưu hóa",
+     "zh": "硫化",
+     "en": "vulcanization / curing",
+     "ja": "加硫 / キュアリング",
+     "evidence": "01:24 'ép lưu hóa'",
+     "confusable": "lưu trữ",
+     "confidence": "high"
+    },
+    {
+     "ko": "열 프레스 / 가열로",
+     "vi": "lò nhiệt",
+     "zh": "加温炉 / 热压机",
+     "en": "heating press / vulcanizing press",
+     "ja": "熱プレス機 / 加熱炉",
+     "evidence": "01:58 'ở cái lò nhiệt 180 200 độ'",
+     "confusable": "lò nướng",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업 / 조작 (오퍼레이션)",
+     "vi": "thao tác",
+     "zh": "操作",
+     "en": "operation / handling",
+     "ja": "操作 / 作業動作",
+     "evidence": "01:23 'lúc thao tác cho đến ép lưu hóa'",
+     "confusable": "thao túng",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무 칩 / 입자 (장식용)",
+     "vi": "hạt đá",
+     "zh": "彩色橡胶颗粒 / 石粒",
+     "en": "rubber chips / decorative speckles",
+     "ja": "ゴムチップ / 粒子",
+     "evidence": "01:03 'hạt đá như hạt gạo'",
+     "confusable": "hạt đỗ",
+     "confidence": "medium"
+    },
+    {
+     "ko": "완제품 / 완성품",
+     "vi": "thành phẩm",
+     "zh": "成品",
+     "en": "finished product",
+     "ja": "完成品 / 成品",
+     "evidence": "04:24 'và đây là thành phẩm vừa làm ra'",
+     "confusable": "thành phần",
+     "confidence": "high"
+    },
+    {
+     "ko": "금형 (몰드)",
+     "vi": "khuôn",
+     "zh": "模具",
+     "en": "mold / tooling",
+     "ja": "金型 / モールド",
+     "evidence": "00:41 (visual of shoe sole compression mold)",
+     "confusable": "khuông",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 38.6
+  }
+ ]
+}
