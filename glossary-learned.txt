@@ -182,3 +182,18 @@ UV 검사등(블랙라이트) (×혼동: UV 조사) = đèn UV = 紫光灯 = UV 
 에어 타카 = súng bắn đinh hơi = 气钉枪 = pneumatic tacker (staple gun) = エアタッカー
 뒤축 성형(후부 성형) (×혼동: 뒤축 성형기) = định hình hậu = 后帮定型 = back part molding (counter forming) = 
 탈기(가스빼기) = xả khí = 脱气 = degassing (bumping) = ガス抜き
+# 2026-12-31 품질 불량·검사 표현 (유튜브: 한국 신발 외관검사 요령 / 베트남어-중국어 외관 불량 어휘 / QC·검사 중국어 어휘 / HQTS 신발 품질검사 절차)
+이염(색 번짐) = lem màu (nhiễm màu) = 沾色 (串色) = color migration (color bleeding) = 色移り
+무늬맞춤 = khớp hoa văn = 对花 = pattern matching = 柄合わせ
+불량률 = tỷ lệ lỗi = 不良率 = defect rate = 不良率
+불량품 구역 = khu vực hàng lỗi = 不良品区 = defective goods area = 不良品置場
+검사 대기품 = hàng chờ kiểm = 待检品 = goods pending inspection = 検査待ち品
+눌림 자국 = vết hằn (lồi lõm) = 压痕 = press mark (indentation) = 圧痕
+본드 부족(접착제 부족) = thiếu keo = 缺胶 = insufficient glue = 接着剤不足
+크랙(균열) = vết nứt = 开裂 (裂缝) = crack = 亀裂
+치수 불량 = lỗi kích thước = 尺寸不良 = dimensional defect = 寸法不良
+고객 클레임(고객 불만) = khiếu nại của khách hàng = 客诉 = customer complaint = 顧客クレーム
+시정 조치 = hành động khắc phục = 纠正措施 = corrective action = 是正処置
+발생 원인 = nguyên nhân phát sinh = 发生原因 = occurrence cause = 発生原因
+유출 원인 = nguyên nhân lọt lỗi = 流出原因 = escape cause = 流出原因
+이력 추적(추적성) = truy xuất (truy xuất nguồn gốc) = 追溯 = traceability = トレーサビリティ
