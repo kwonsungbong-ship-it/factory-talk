@@ -1,0 +1,1145 @@
+{
+ "generated_at": "2026-12-30T21:21:27.077707Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=EXZh-_zUksA",
+   "topic": "Korean video: mastering shoe visual/appearance inspection, footwear defect types and inspection points",
+   "errors": [],
+   "video_title": "미스터 케이 신발 검사편",
+   "language_of_video": "ko",
+   "terms": [
+    {
+     "ko": "신발 검사",
+     "vi": "kiểm tra giày dép",
+     "zh": "鞋类检验",
+     "en": "footwear inspection",
+     "ja": "履物検査",
+     "evidence": "00:09 신발 검사편",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "제품검사",
+     "vi": "kiểm tra sản phẩm",
+     "zh": "产品检验",
+     "en": "product inspection",
+     "ja": "製品検査",
+     "evidence": "00:36 제품검사를 어떻게 하는지",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외관검사",
+     "vi": "kiểm tra ngoại quan",
+     "zh": "外观检验",
+     "en": "visual inspection",
+     "ja": "外観検査",
+     "evidence": "00:43 신발 외관검사 방법에 대해",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "앞축",
+     "vi": "mũi giày",
+     "zh": "鞋头",
+     "en": "toe / vamp",
+     "ja": "つま先",
+     "evidence": "00:55 신발의 앞축을 모아 가지런히 놓고",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "가죽상태",
+     "vi": "tình trạng da",
+     "zh": "皮革状态",
+     "en": "leather condition",
+     "ja": "革の状態",
+     "evidence": "00:58 가죽상태, 이염, 무늬맞춤",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "이염",
+     "vi": "nhiễm màu / lem màu",
+     "zh": "色移 / 沾色",
+     "en": "color migration / color bleeding",
+     "ja": "色移り",
+     "evidence": "00:58 가죽상태, 이염, 무늬맞춤",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "무늬맞춤",
+     "vi": "khớp hoa văn / khớp họa tiết",
+     "zh": "对花 / 对纹",
+     "en": "pattern matching",
+     "ja": "柄合わせ",
+     "evidence": "00:58 무늬맞춤, 실밥상태",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "실밥상태",
+     "vi": "tình trạng đầu chỉ / sợi chỉ",
+     "zh": "线头状态",
+     "en": "thread / stitching condition",
+     "ja": "糸くず・縫製状態",
+     "evidence": "00:58 실밥상태 등을 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "틀어짐",
+     "vi": "bị vặn / méo / lệch dáng",
+     "zh": "歪斜 / 扭曲",
+     "en": "distortion / twisting / skewing",
+     "ja": "歪み・ねじれ",
+     "evidence": "01:04 형태, 중심, 틀어짐도 확인해 줍니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원단상태",
+     "vi": "tình trạng vải / chất liệu",
+     "zh": "面料状态",
+     "en": "fabric / upper material condition",
+     "ja": "生地状態",
+     "evidence": "01:12 원단상태, 무늬맞춤",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "좌우 불균형",
+     "vi": "bất đối xứng trái phải / hai bên không đều",
+     "zh": "左右不对称",
+     "en": "left-right asymmetry / imbalance",
+     "ja": "左右不均衡",
+     "evidence": "01:12 좌우불균형을 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "뒷축",
+     "vi": "gót sau / phần hậu giày",
+     "zh": "后跟 / 后帮",
+     "en": "back counter / heel back",
+     "ja": "かかと部 / ヒールカウンター",
+     "evidence": "01:16 제품의 뒷축을 맞대어 놓고",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "절개위치",
+     "vi": "vị trí đường cắt / đường may ráp",
+     "zh": "剪裁位置 / 裁片接缝位置",
+     "en": "cut line / seam cut position",
+     "ja": "切り替え位置",
+     "evidence": "01:18 좌우 절개위치와 폭이 동일한지",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "굽상태",
+     "vi": "tình trạng gót giày",
+     "zh": "鞋跟状态",
+     "en": "heel condition",
+     "ja": "ヒール状態",
+     "evidence": "01:22 뒷축과 굽상태도 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "까래",
+     "vi": "lót giày / lót đế trong",
+     "zh": "鞋垫 / 中底垫皮",
+     "en": "sockliner / insole cover",
+     "ja": "中敷き / ソックシート",
+     "evidence": "01:31 까래형태, 장식 부착상태를 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "장식 부착상태",
+     "vi": "tình trạng đính phụ liệu / phụ kiện trang trí",
+     "zh": "饰扣/饰物附着状态",
+     "en": "ornament / accessory attachment condition",
+     "ja": "飾り金具・オーナメントの取付状態",
+     "evidence": "01:31 까래형태, 장식 부착상태를 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "옆날개",
+     "vi": "mang giày / hông giày",
+     "zh": "鞋帮侧翼 / 侧面裁片",
+     "en": "quarter / side panel",
+     "ja": "サイドクォーター / 外羽根・内羽根部",
+     "evidence": "01:41 옆날개에 본딩자국, 접착상태, 흠집등을 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "본딩자국",
+     "vi": "vết keo dán / vết lem keo",
+     "zh": "溢胶痕迹 / 胶印",
+     "en": "glue mark / bonding mark",
+     "ja": "糊跡 / ボンド跡",
+     "evidence": "01:41 옆날개에 본딩자국, 접착상태",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착상태",
+     "vi": "tình trạng dán keo / độ bám dính",
+     "zh": "粘合状态",
+     "en": "bonding state / adhesion condition",
+     "ja": "接着状態",
+     "evidence": "01:41 본딩자국, 접착상태, 흠집등을 확인",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "흠집",
+     "vi": "vết trầy xước / khuyết tật",
+     "zh": "划痕 / 瑕疵",
+     "en": "scratch / blemish / flaw",
+     "ja": "キズ / 擦り傷",
+     "evidence": "01:41 흠집등을 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "힐탑",
+     "vi": "đỉnh gót / mặt gót trên",
+     "zh": "后跟顶端 / 跟口",
+     "en": "heel top / top lift area",
+     "ja": "ヒールトップ",
+     "evidence": "01:47 힐탑, 굽, 굽싸개를 손으로 눌러보면서",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "굽싸개",
+     "vi": "bọc gót giày",
+     "zh": "包跟皮 / 跟包皮",
+     "en": "heel cover / heel wrap",
+     "ja": "ヒール巻き皮",
+     "evidence": "01:47 힐탑, 굽, 굽싸개를 손으로 눌러보면서",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "창바닥",
+     "vi": "mặt đáy đế ngoài",
+     "zh": "大底底面 / 大底底部",
+     "en": "outsole bottom surface",
+     "ja": "アウトソール底面",
+     "evidence": "01:55 창바닥을 보면서",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기포",
+     "vi": "bọt khí / lỗ bọt khí",
+     "zh": "气泡",
+     "en": "air bubble / void",
+     "ja": "気泡",
+     "evidence": "01:57 기포, 흠집을 확인합니다",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 47.2
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=v54T-zA_nuI",
+   "topic": "Vietnamese-Chinese vocabulary: appearance (cosmetic) defects in factory QC, defect names",
+   "errors": [
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-3.8-flash HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "gemini-flash-latest HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+   ],
+   "video_title": "Các lỗi ngoại quan trong tiếng Trung - Từ vựng tiếng Trung công xưởng",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "불량품",
+     "vi": "sản phẩm lỗi",
+     "zh": "不良品",
+     "en": "defective product",
+     "ja": "不良品",
+     "evidence": "00:12 on-screen: 不良品 bùliángpǐn: Sản phẩm lỗi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량품 구역",
+     "vi": "khu vực sản phẩm lỗi",
+     "zh": "不良品区",
+     "en": "defective product area",
+     "ja": "不良品置場",
+     "evidence": "00:12 on-screen: 不良品区 bùliángpǐn qū: Khu vực sản phẩm lỗi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "품질",
+     "vi": "chất lượng sản phẩm",
+     "zh": "品质",
+     "en": "quality",
+     "ja": "品質",
+     "evidence": "00:12 on-screen: 品质 pǐnzhì: Chất lượng sản phẩm",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량",
+     "vi": "không đạt (NG)",
+     "zh": "不良",
+     "en": "defective (NG)",
+     "ja": "不良",
+     "evidence": "00:12 on-screen: 不良 bùliáng: NG (không đạt)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량률",
+     "vi": "tỷ lệ lỗi",
+     "zh": "不良率",
+     "en": "defect rate",
+     "ja": "不良率",
+     "evidence": "00:12 on-screen: 不良率 bù liáng lǜ: Tỷ lệ lỗi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "폐기",
+     "vi": "báo phế",
+     "zh": "报废",
+     "en": "scrap",
+     "ja": "廃棄",
+     "evidence": "02:24 on-screen: 报废 bàofèi: Báo phế, báo loại",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재작업",
+     "vi": "trả về làm lại",
+     "zh": "返工",
+     "en": "rework",
+     "ja": "手直し",
+     "evidence": "02:24 on-screen: 返工 fǎngōng: Trả về làm lại",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "녹",
+     "vi": "gỉ sét",
+     "zh": "生锈",
+     "en": "rust",
+     "ja": "錆",
+     "evidence": "02:24 on-screen: 生锈 shēng xiù: Gỉ, gỉ sét",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "눌림 자국",
+     "vi": "vết hằn ép",
+     "zh": "压痕",
+     "en": "indentation mark",
+     "ja": "圧痕",
+     "evidence": "02:24 on-screen: 压痕 yā hén: Lồi lõm",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "먼지",
+     "vi": "bụi",
+     "zh": "灰尘",
+     "en": "dust",
+     "ja": "埃",
+     "evidence": "02:24 on-screen: 灰尘 huīchén: Bụi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "버",
+     "vi": "bavia",
+     "zh": "毛边",
+     "en": "burr",
+     "ja": "バリ",
+     "evidence": "04:50 on-screen: 毛边 máobiān: Bavia",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "곰팡이",
+     "vi": "mốc",
+     "zh": "发霉",
+     "en": "mildew",
+     "ja": "カビ",
+     "evidence": "04:50 on-screen: 发霉 fāméi: Mốc",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "변형",
+     "vi": "biến dạng",
+     "zh": "变形",
+     "en": "deformation",
+     "ja": "変形",
+     "evidence": "04:50 on-screen: 变形 biànxíng: Biến dạng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부품 누락",
+     "vi": "thiếu linh kiện",
+     "zh": "欠件",
+     "en": "missing parts",
+     "ja": "欠品",
+     "evidence": "04:50 on-screen: 欠件 qiàn jiàn: Thiếu linh kiện",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착제 부족",
+     "vi": "thiếu keo",
+     "zh": "缺胶",
+     "en": "insufficient glue",
+     "ja": "接着剤不足",
+     "evidence": "06:36 on-screen: 缺胶 quē jiāo: Thiếu keo",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "파열",
+     "vi": "nứt vỡ",
+     "zh": "破裂",
+     "en": "rupture",
+     "ja": "破裂",
+     "evidence": "06:36 on-screen: 破裂 pòliè: Vỡ, nứt",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "플로우 마크",
+     "vi": "loang",
+     "zh": "料花",
+     "en": "flow marks",
+     "ja": "フローマーク",
+     "evidence": "06:36 on-screen: 料花 liào huā: Loang",
+     "confusable": "",
+     "confidence": "medium"
+    },
+    {
+     "ko": "침수",
+     "vi": "ngấm nước",
+     "zh": "进水",
+     "en": "water ingress",
+     "ja": "浸水",
+     "evidence": "06:36 on-screen: 进水 jìn shuǐ: Ngấm nước (nước vào)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스크래치",
+     "vi": "vết xước",
+     "zh": "划痕",
+     "en": "scratch mark",
+     "ja": "引掻き傷",
+     "evidence": "06:36 on-screen: 划痕/划伤 huá hén/ huá shāng: Vết xước, cào xước",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "균열",
+     "vi": "vết nứt",
+     "zh": "裂缝",
+     "en": "crack",
+     "ja": "亀裂",
+     "evidence": "08:34 on-screen: 裂缝 lièfèng: Vết nứt",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오조립",
+     "vi": "lắp ráp sai",
+     "zh": "组装错误",
+     "en": "misassembly",
+     "ja": "誤組立",
+     "evidence": "08:34 on-screen: 组装错误 zǔzhuāng cuòwù: Lắp ráp sai",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "형상 불일치",
+     "vi": "sai hình dạng",
+     "zh": "形状不符",
+     "en": "incorrect shape",
+     "ja": "形状不一致",
+     "evidence": "08:34 on-screen: 形状不符 xíngzhuàng bùfú: Sai hình dạng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "규격 불일치",
+     "vi": "sai quy cách",
+     "zh": "规格不符",
+     "en": "specification mismatch",
+     "ja": "規格不一致",
+     "evidence": "08:34 on-screen: 规格不符 guīgé bùfú: Sai quy cách",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조립 곤란",
+     "vi": "khó lắp ráp",
+     "zh": "组立困难",
+     "en": "assembly difficulty",
+     "ja": "組立困難",
+     "evidence": "08:34 on-screen: 组立困难 zǔ lì kùnnán: Khó lắp ráp",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조립 변형",
+     "vi": "biến dạng sau khi lắp ráp",
+     "zh": "组立变形",
+     "en": "assembly deformation",
+     "ja": "組立変形",
+     "evidence": "10:25 on-screen: 组立变形 zǔ lì biànxíng: Biến dạng sau khi lắp ráp",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-flash-latest",
+   "seconds": 271.5
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LKyTr0fFY64",
+   "topic": "Vietnamese-Chinese vocabulary for QC / quality management staff in factories",
+   "errors": [],
+   "video_title": "Tiếng Trung chuyên ngành QC / Kiểm hàng trong công xưởng",
+   "language_of_video": "Vietnamese",
+   "terms": [
+    {
+     "ko": "품질 검사",
+     "vi": "quản lý chất lượng",
+     "zh": "质检",
+     "en": "quality inspection",
+     "ja": "品質検査",
+     "evidence": "00:48 on-screen text '质检 / Quản lí chất lượng'",
+     "confusable": "zhìliàng (quality)",
+     "confidence": "high"
+    },
+    {
+     "ko": "품질",
+     "vi": "chất lượng sản phẩm",
+     "zh": "品质",
+     "en": "quality",
+     "ja": "品質",
+     "evidence": "01:11 on-screen text '品质 / Chất lượng sản phẩm'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "샘플",
+     "vi": "sản phẩm mẫu",
+     "zh": "样品",
+     "en": "sample",
+     "ja": "見本",
+     "evidence": "01:24 on-screen text '样品 / Sản phẩm mẫu'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "양품",
+     "vi": "hàng đạt",
+     "zh": "良品",
+     "en": "good product",
+     "ja": "良品",
+     "evidence": "01:29 on-screen text '良品 | 合格品 / Hàng OK | Hàng đạt'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "불량품",
+     "vi": "hàng không đạt",
+     "zh": "不良品",
+     "en": "defective product",
+     "ja": "不良品",
+     "evidence": "01:50 on-screen text '不良品 | 不合格品 / Hàng NG | Hàng không đạt'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "버",
+     "vi": "ba via",
+     "zh": "毛边",
+     "en": "flash",
+     "ja": "バリ",
+     "evidence": "02:10 on-screen text '毛边 / Bavia'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외관",
+     "vi": "ngoại quan",
+     "zh": "外观",
+     "en": "appearance",
+     "ja": "外観",
+     "evidence": "02:15 on-screen text '外观 / Ngoại quan'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "샘플링",
+     "vi": "lấy mẫu",
+     "zh": "取样",
+     "en": "sampling",
+     "ja": "サンプリング",
+     "evidence": "02:20 on-screen text '取样 / Lấy mẫu'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공차",
+     "vi": "sai số",
+     "zh": "误差",
+     "en": "error margin",
+     "ja": "誤差",
+     "evidence": "02:26 on-screen text '误差 / Sai số'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전수 검사",
+     "vi": "kiểm tra toàn bộ",
+     "zh": "全检",
+     "en": "100% inspection",
+     "ja": "全数検査",
+     "evidence": "02:32 on-screen text '全检 / Kiểm tra toàn bộ'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "샘플 검사",
+     "vi": "kiểm tra xác suất",
+     "zh": "抽检",
+     "en": "sampling inspection",
+     "ja": "抜取検査",
+     "evidence": "02:42 on-screen text '抽检 / Kiểm tra xác suất'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검사 대기품",
+     "vi": "hàng chờ kiểm tra",
+     "zh": "待检品",
+     "en": "goods pending inspection",
+     "ja": "検査待ち品",
+     "evidence": "03:01 on-screen text '待检品 / Hàng chờ kiểm tra'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "완제품",
+     "vi": "thành phẩm",
+     "zh": "成品",
+     "en": "finished product",
+     "ja": "完成品",
+     "evidence": "03:10 on-screen text '成品 / Thành phẩm'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "반제품",
+     "vi": "bán thành phẩm",
+     "zh": "半成品",
+     "en": "semi-finished goods",
+     "ja": "半製品",
+     "evidence": "03:14 on-screen text '半成品 / Bán thành phẩm'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고객 불만",
+     "vi": "khiếu nại của khách hàng",
+     "zh": "客诉",
+     "en": "customer complaint",
+     "ja": "顧客クレーム",
+     "evidence": "03:20 on-screen text '客诉 / Khiếu nại của khách hàng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "교정",
+     "vi": "hiệu chuẩn",
+     "zh": "校准",
+     "en": "calibration",
+     "ja": "校正",
+     "evidence": "03:40 on-screen text '校准 / Hiệu chuẩn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "라벨",
+     "vi": "tem",
+     "zh": "表示贴标",
+     "en": "label",
+     "ja": "ラベル",
+     "evidence": "03:44 on-screen text '表示贴标 / Tem'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "시정 조치",
+     "vi": "hành động khắc phục",
+     "zh": "纠正措施",
+     "en": "corrective action",
+     "ja": "是正処置",
+     "evidence": "03:50 on-screen text '纠正措施 / Hành động khắc phục'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "유출 원인",
+     "vi": "nguyên nhân lọt lỗi",
+     "zh": "流出原因",
+     "en": "outflow cause",
+     "ja": "流出原因",
+     "evidence": "03:57 on-screen text '流出原因 / Nguyên nhân lọt lỗi'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "발생 원인",
+     "vi": "nguyên nhân phát sinh",
+     "zh": "发生原因",
+     "en": "root cause",
+     "ja": "発生原因",
+     "evidence": "04:04 on-screen text '发生原因 / Nguyên nhân phát sinh'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "대책",
+     "vi": "đối sách",
+     "zh": "对策",
+     "en": "countermeasure",
+     "ja": "対策",
+     "evidence": "04:20 on-screen text '对策 / Đối sách'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "추적",
+     "vi": "truy xuất",
+     "zh": "追溯",
+     "en": "traceability",
+     "ja": "追跡",
+     "evidence": "04:26 on-screen text '追溯 / Truy xuất'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재작업",
+     "vi": "làm lại",
+     "zh": "返工",
+     "en": "rework",
+     "ja": "手直し",
+     "evidence": "04:32 on-screen text '返工 | 重新生产 / Làm lại | Làm lại từ đầu'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "캘리퍼스",
+     "vi": "thước cặp",
+     "zh": "卡尺",
+     "en": "caliper",
+     "ja": "ノギス",
+     "evidence": "05:11 on-screen text '卡尺 / Thước cặp'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "마이크로미터",
+     "vi": "thước panme",
+     "zh": "千分尺",
+     "en": "micrometer",
+     "ja": "マイクロメーター",
+     "evidence": "05:16 on-screen text '千分尺 / Thước Panme'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "줄자",
+     "vi": "thước cuộn",
+     "zh": "卷尺",
+     "en": "tape measure",
+     "ja": "巻尺",
+     "evidence": "05:25 on-screen text '卷尺 / Thước cuộn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "측정 공구",
+     "vi": "dụng cụ đo lường",
+     "zh": "测量工具",
+     "en": "measuring tool",
+     "ja": "測定工具",
+     "evidence": "05:40 on-screen text '测量工具 / Dụng cụ đo lường'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "온습도계",
+     "vi": "đồng hồ đo nhiệt độ độ ẩm",
+     "zh": "温湿表",
+     "en": "thermo-hygrometer",
+     "ja": "温湿度計",
+     "evidence": "05:52 on-screen text '温湿表 / Đồng hồ đo nhiệt độ độ ẩm'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "간극 게이지",
+     "vi": "thước đo khe hở",
+     "zh": "塞尺",
+     "en": "feeler gauge",
+     "ja": "隙間ゲージ",
+     "evidence": "05:59 on-screen text '塞尺 / Thước đo khe hở'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "온도계",
+     "vi": "nhiệt kế",
+     "zh": "温度计",
+     "en": "thermometer",
+     "ja": "温度計",
+     "evidence": "06:04 on-screen text '温度计 / Nhiệt kế'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "치수 불량",
+     "vi": "lỗi kích thước",
+     "zh": "尺寸不良",
+     "en": "dimensional defect",
+     "ja": "寸法不良",
+     "evidence": "10:34 on-screen text '尺寸不良 / Lỗi kích thước'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공차 초과",
+     "vi": "vượt quá dung sai",
+     "zh": "超过公差范围",
+     "en": "out of tolerance",
+     "ja": "公差外れ",
+     "evidence": "10:39 on-screen text '超过公差范围 / Vượt quá dung sai'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원료 부족",
+     "vi": "hụt nguyên liệu",
+     "zh": "缺料",
+     "en": "short shot",
+     "ja": "ショートショット",
+     "evidence": "11:10 on-screen text '缺料 / Hụt nguyên liệu'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재료 균열",
+     "vi": "rách vật liệu",
+     "zh": "材料裂开",
+     "en": "material cracking",
+     "ja": "材料割れ",
+     "evidence": "11:27 on-screen text '材料裂开 / Rách vật liệu'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외관 불량",
+     "vi": "lỗi ngoại quan",
+     "zh": "外观不良",
+     "en": "visual defect",
+     "ja": "外観不良",
+     "evidence": "12:06 on-screen text '外观不良 / Lỗi ngoại quan'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부품 흠집",
+     "vi": "linh kiện bị xước",
+     "zh": "零件刮伤",
+     "en": "scratched part",
+     "ja": "部品キズ",
+     "evidence": "12:41 on-screen text '零件刮伤 / Linh kiện bị xước'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부품 주름",
+     "vi": "linh kiện bị nhăn",
+     "zh": "零件有皱纹",
+     "en": "wrinkled component",
+     "ja": "部品シワ",
+     "evidence": "12:49 on-screen text '零件有皱纹 / Linh kiện bị nhăn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "구멍 누락",
+     "vi": "thiếu lỗ",
+     "zh": "缺孔",
+     "en": "missing hole",
+     "ja": "穴欠落",
+     "evidence": "12:58 on-screen text '缺孔 / Thiếu lỗ'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공정 누락",
+     "vi": "thiếu công đoạn",
+     "zh": "缺工程",
+     "en": "missing process step",
+     "ja": "工程抜け",
+     "evidence": "13:05 on-screen text '缺工程 / Thiếu công đoạn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "반품",
+     "vi": "trả hàng",
+     "zh": "退货",
+     "en": "return goods",
+     "ja": "返品",
+     "evidence": "14:28 on-screen text '要求退货 / yêu cầu trả hàng'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 52.4
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=o9IdHNF_h-Q",
+   "topic": "Footwear quality control: shoe defects and inspection in a shoe factory",
+   "errors": [],
+   "video_title": "Footwear Quality Inspection: How to Inspect Shoes for Quality Control",
+   "language_of_video": "en",
+   "terms": [
+    {
+     "ko": "신발 품질 검사",
+     "vi": "kiểm tra chất lượng giày dép",
+     "zh": "鞋类质量检验",
+     "en": "footwear quality inspection",
+     "ja": "履物品質検査",
+     "evidence": "00:28 on-screen 'HQTS Footwear Quality Inspection'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검사 체크리스트",
+     "vi": "danh sách kiểm tra",
+     "zh": "检验清单",
+     "en": "inspection checklist",
+     "ja": "検査チェックリスト",
+     "evidence": "00:31 'inspection checklist'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수량 확인",
+     "vi": "kiểm tra số lượng",
+     "zh": "数量核对",
+     "en": "quantity check",
+     "ja": "数量確認",
+     "evidence": "00:40 on-screen 'Quantity Check'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외관 품질 평가",
+     "vi": "đánh giá tay nghề",
+     "zh": "做工评估",
+     "en": "workmanship assessment",
+     "ja": "仕上がり評価",
+     "evidence": "00:41 on-screen 'Workmanship Assessment'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "현장 테스트 및 치수 측정",
+     "vi": "kiểm tra thực địa và đo đạc",
+     "zh": "现场测试与测量",
+     "en": "field test and measurement",
+     "ja": "現場テストおよび測定",
+     "evidence": "00:43 on-screen 'Field Test & Measurement'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "쉬핑 마크 및 포장",
+     "vi": "ký mã hiệu và đóng gói",
+     "zh": "箱唛与包装",
+     "en": "shipping mark and packaging",
+     "ja": "荷印および梱包",
+     "evidence": "00:45 on-screen 'Shipping Mark & Packaging'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외포장 라벨",
+     "vi": "nhãn thùng carton",
+     "zh": "外箱标签",
+     "en": "outer box label",
+     "ja": "外箱ラベル",
+     "evidence": "01:07 'outer box label'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "내포장 상자",
+     "vi": "hộp trong",
+     "zh": "内盒",
+     "en": "inner box",
+     "ja": "内箱",
+     "evidence": "01:14 'inner box'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "AQL 샘플링 기준",
+     "vi": "tiêu chuẩn lấy mẫu AQL",
+     "zh": "AQL抽样标准",
+     "en": "AQL sampling standard",
+     "ja": "AQL抜取基準",
+     "evidence": "01:22 wall poster 'AQL 抽样标准表'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "접착제 검사",
+     "vi": "kiểm tra keo",
+     "zh": "胶水检查",
+     "en": "glue check",
+     "ja": "接着剤検査",
+     "evidence": "01:22 on-screen caption 'checks the glue'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "외관 결함",
+     "vi": "lỗi ngoại quan",
+     "zh": "外观缺陷",
+     "en": "visual defect",
+     "ja": "外観不良",
+     "evidence": "01:22 on-screen caption 'visual defects'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오염 / 얼룩",
+     "vi": "vết bẩn",
+     "zh": "污渍 / 脏点",
+     "en": "dirty marks",
+     "ja": "汚れ・シミ",
+     "evidence": "01:37 'dirty marks'",
+     "confusable": "vết bẩn / vết bầm",
+     "confidence": "high"
+    },
+    {
+     "ko": "잔사 / 정리 안 된 실밥",
+     "vi": "chỉ thừa",
+     "zh": "未剪线头",
+     "en": "uncut threads",
+     "ja": "糸くず / 切り残し糸",
+     "evidence": "01:38 'uncut threads'",
+     "confusable": "chỉ thừa / chỉ may",
+     "confidence": "high"
+    },
+    {
+     "ko": "주름",
+     "vi": "nếp nhăn",
+     "zh": "起皱 / 褶皱",
+     "en": "wrinkles",
+     "ja": "シワ",
+     "evidence": "01:40 'wrinkles'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "냄새 확인",
+     "vi": "kiểm tra mùi",
+     "zh": "气味检查",
+     "en": "smell check",
+     "ja": "臭気検査",
+     "evidence": "02:04 'smell check'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "바코드 인식",
+     "vi": "độ đọc mã vạch",
+     "zh": "条码可读性",
+     "en": "barcode readability",
+     "ja": "バーコード読み取り",
+     "evidence": "02:09 caption 'checking barcode readability'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "마찰 견뢰도 테스트",
+     "vi": "kiểm tra ma sát",
+     "zh": "摩擦测试",
+     "en": "rub test",
+     "ja": "摩擦試験",
+     "evidence": "02:11 'rub test'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "테이프 부착력 테스트",
+     "vi": "kiểm tra bám dính bằng băng keo",
+     "zh": "胶带测试",
+     "en": "tape test",
+     "ja": "テープ密着試験",
+     "evidence": "02:12 'tape tests'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "낙하 시험",
+     "vi": "kiểm tra thả rơi",
+     "zh": "跌落测试",
+     "en": "drop test",
+     "ja": "落下試験",
+     "evidence": "02:13 'drop tests'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "포장재",
+     "vi": "vật liệu đóng gói",
+     "zh": "包装材料",
+     "en": "packaging materials",
+     "ja": "梱包材",
+     "evidence": "02:32 'packaging materials'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 21.5
+  }
+ ]
+}
