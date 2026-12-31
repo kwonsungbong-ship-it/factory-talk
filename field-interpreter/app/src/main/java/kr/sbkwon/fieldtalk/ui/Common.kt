@@ -54,6 +54,9 @@ object C {
     val stop = Color(0xFFC62828)
     val barRtt = Color(0xFF3987E5)
     val barFirst = Color(0xFF199E70)
+    val stageStt = Color(0xFF338CED)
+    val stageLlm = Color(0xFFE76624)
+    val stageTts = Color(0xFF00A888)
 }
 
 @Composable

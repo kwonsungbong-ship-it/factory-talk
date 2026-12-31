@@ -38,7 +38,7 @@ class PipelineTest {
             this.on = on; opens += cfg; on(SttEvent.Ready)
             return object : SttSession { override fun send(pcm: ByteArray) {}; override fun close() {} }
         }
-        override fun probe(key: String) = Request.Builder().url("http://127.0.0.1:1/").build()
+        override fun probe(key: String, region: String) = Request.Builder().url("http://127.0.0.1:1/").build()
     }
     private class FakeLlm(val reply: suspend FlowCollector<String>.(String) -> Unit) : LlmEngine {
         override val id = "gemini"; override val label = "f"; override val secret = Secret.GEMINI; override val models = listOf("m")

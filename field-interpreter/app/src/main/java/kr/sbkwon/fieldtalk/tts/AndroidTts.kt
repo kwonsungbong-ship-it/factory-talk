@@ -63,6 +63,7 @@ class AndroidTts(private val context: Context) : TtsEngine {
             synchronized(this@AndroidTts) {
                 if (t.setLanguage(Locale.forLanguageTag(r.lang.locale)) < TextToSpeech.LANG_AVAILABLE)
                     throw ApiException(0, "기기에 ${r.lang.label} 음성 데이터가 없습니다. 휴대폰의 TTS 설정에서 내려받으세요")
+                t.setSpeechRate(r.speed)
                 if (t.synthesizeToFile(r.text, Bundle(), file, id) != TextToSpeech.SUCCESS) throw ApiException(0, "기본 TTS가 요청을 거부했습니다")
             }
             for (c in job.out) emit(c)

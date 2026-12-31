@@ -36,5 +36,5 @@ jobs:
       - name: Publish release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          TAG="field-v0.1.${{ github.run_number }}"
+          TAG="field-v0.2.${{ github.run_number }}"
           gh release create "$TAG" FieldInterpreter.apk --title "현장 통역 $TAG" --latest=false --notes "블루투스 AI 안경용 실시간 현장 통역 앱 (안드로이드 8 이상)."

@@ -59,11 +59,11 @@ class Benchmark(private val registry: Registry, private val secret: (Secret) -> 
                     Stage.STT -> {
                         val e = registry.stt.first { it.id == row.id }
                         val key = secret(e.secret)
-                        rtt = rtt(e.probe(key))
+                        rtt = rtt(e.probe(key, s.azureRegion))
                         if (e is OpenAiWhisperStt) null else {
                             val ready = CompletableDeferred<String?>()
                             val t0 = now()
-                            val session = e.open(SttConfig(key, row.model, s.src)) {
+                            val session = e.open(SttConfig(key, row.model, s.src, region = s.azureRegion)) {
                                 if (it is SttEvent.Ready) ready.complete(null) else if (it is SttEvent.Closed) ready.complete(it.reason)
                             }
                             try { ready.await()?.let { error(it) }; now() - t0 } finally { session.close() }

@@ -43,7 +43,7 @@ class DeepgramStt(private val base: String = "https://api.deepgram.com") : SttEn
     override val secret = Secret.DEEPGRAM
     override val defaultModel = "nova-3"
     override val sampleRate = 16_000
-    override fun probe(key: String) = Request.Builder().url("$base/v1/projects").header("Authorization", "Token $key").build()
+    override fun probe(key: String, region: String) = Request.Builder().url("$base/v1/projects").header("Authorization", "Token $key").build()
 
     override fun open(cfg: SttConfig, on: (SttEvent) -> Unit): SttSession {
         val url = "$base/v1/listen".toHttpUrl().newBuilder()
@@ -89,7 +89,7 @@ class SonioxStt(
     override val secret = Secret.SONIOX
     override val defaultModel = "stt-rt-v6"
     override val sampleRate = 16_000
-    override fun probe(key: String) = Request.Builder().url("$apiBase/v1/models").header("Authorization", "Bearer $key").build()
+    override fun probe(key: String, region: String) = Request.Builder().url("$apiBase/v1/models").header("Authorization", "Bearer $key").build()
 
     override fun open(cfg: SttConfig, on: (SttEvent) -> Unit): SttSession {
         // 키를 첫 메시지에 넣는 옛 방식은 2027-01-15부터 거부되므로 헤더로 보낸다.
@@ -143,7 +143,7 @@ class OpenAiRealtimeStt(private val base: String = "https://api.openai.com") : S
     override val secret = Secret.OPENAI
     override val defaultModel = "gpt-live-transcribe"
     override val sampleRate = 24_000
-    override fun probe(key: String) = Request.Builder().url("$base/v1/models").header("Authorization", "Bearer $key").build()
+    override fun probe(key: String, region: String) = Request.Builder().url("$base/v1/models").header("Authorization", "Bearer $key").build()
 
     override fun open(cfg: SttConfig, on: (SttEvent) -> Unit): SttSession {
         val req = Request.Builder().url("$base/v1/realtime?intent=transcription").header("Authorization", "Bearer ${cfg.key}").build()
@@ -223,7 +223,7 @@ class OpenAiWhisperStt(private val base: String = "https://api.openai.com") : St
     override val secret = Secret.OPENAI
     override val defaultModel = "gpt-transcribe"
     override val sampleRate = 16_000
-    override fun probe(key: String) = Request.Builder().url("$base/v1/models").header("Authorization", "Bearer $key").build()
+    override fun probe(key: String, region: String) = Request.Builder().url("$base/v1/models").header("Authorization", "Bearer $key").build()
 
     override fun open(cfg: SttConfig, on: (SttEvent) -> Unit): SttSession = object : SttSession {
         private val seg = Segmenter(sampleRate)

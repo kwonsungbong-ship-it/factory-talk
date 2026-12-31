@@ -19,7 +19,9 @@ android {
         minSdk = 26
         targetSdk = 35
         versionCode = verCode
-        versionName = "0.1.$verCode"
+        versionName = "0.2.$verCode"
+        // 음성 SDK의 네이티브 파일이 커서 실제 휴대폰용만 넣는다.
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
     }
 
     signingConfigs {
@@ -46,7 +48,13 @@ android {
     kotlinOptions { jvmTarget = "17" }
     buildFeatures { compose = true }
     testOptions { unitTests { isIncludeAndroidResources = true } }
-    packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
+    packaging {
+        resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        jniLibs {
+            useLegacyPackaging = true // 압축해서 넣어 내려받는 크기를 줄인다
+            excludes += "**/libMicrosoft.CognitiveServices.Speech.extension.kws*.so" // 호출어 인식은 쓰지 않는다
+        }
+    }
 }
 
 dependencies {
@@ -59,6 +67,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("androidx.security:security-crypto:1.1.0")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.microsoft.cognitiveservices.speech:client-sdk:1.53.2")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
 

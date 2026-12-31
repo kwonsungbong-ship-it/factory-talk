@@ -16,6 +16,8 @@ data class SttConfig(
     val lang: Lang,
     /** 인식 강화 단어 (용어집의 stt_boost). */
     val boost: List<String> = emptyList(),
+    /** Azure에서만 쓴다. */
+    val region: String = "",
 )
 
 sealed interface SttEvent {
@@ -43,7 +45,7 @@ interface SttEngine {
     val sampleRate: Int
     fun open(cfg: SttConfig, on: (SttEvent) -> Unit): SttSession
     /** 비용이 거의 없는 인증 확인 요청. */
-    fun probe(key: String): Request
+    fun probe(key: String, region: String): Request
 }
 
 /** WebSocket 방식 STT의 공통 부분. 연결이 끝나면 Closed를 정확히 한 번 알린다. */

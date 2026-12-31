@@ -73,6 +73,8 @@ data class Settings(
     /** "엔진id/언어" → 목소리. 비어 있으면 엔진 기본값. */
     val voices: Map<String, String> = emptyMap(),
     val azureRegion: String = "koreacentral",
+    /** 통역 음성의 말하기 속도. 1이 보통. */
+    val speed: Float = 1f,
 )
 
 class SettingsStore(context: Context) {
@@ -88,7 +90,7 @@ class SettingsStore(context: Context) {
             putString("mic", s.mic.name); putString("out", s.out.name)
             putString("stt", s.stt); putString("llm", s.llm); putString("tts", s.tts)
             putString("models", Json.encodeToString(s.models)); putString("voices", Json.encodeToString(s.voices))
-            putString("azureRegion", s.azureRegion)
+            putString("azureRegion", s.azureRegion); putFloat("speed", s.speed)
         }
     }
 
@@ -100,7 +102,7 @@ class SettingsStore(context: Context) {
             Lang.of(p.getString("src", d.src.code)), Lang.of(p.getString("tgt", d.tgt.code)), p.getString("preset", d.preset)!!,
             ep("mic", d.mic), ep("out", d.out),
             p.getString("stt", d.stt)!!, p.getString("llm", d.llm)!!, p.getString("tts", d.tts)!!,
-            map("models"), map("voices"), p.getString("azureRegion", d.azureRegion)!!,
+            map("models"), map("voices"), p.getString("azureRegion", d.azureRegion)!!, p.getFloat("speed", d.speed),
         )
     }
 }

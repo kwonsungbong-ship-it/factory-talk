@@ -6,6 +6,7 @@ import android.media.AudioDeviceInfo
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.MutableStateFlow
 import kr.sbkwon.fieldtalk.audio.AudioRouter
 import kr.sbkwon.fieldtalk.audio.Endpoint
 import kr.sbkwon.fieldtalk.audio.Mic
@@ -42,4 +43,8 @@ open class App : Application() {
         Interpreter(scope, audio, registry, settings.state, glossary.state, secrets::get, history::add)
     }
     val benchmark by lazy { Benchmark(registry, secrets::get) }
+    val combo by lazy { ComboTest(registry, audio, secrets::get) }
+    val clips by lazy { ClipStore(filesDir) }
+    /** 조합 테스트 결과. 엔진을 바꿔 가며 비교할 수 있게 탭을 옮겨도 남겨 둔다. */
+    val comboResults = MutableStateFlow<List<ComboResult>>(emptyList())
 }

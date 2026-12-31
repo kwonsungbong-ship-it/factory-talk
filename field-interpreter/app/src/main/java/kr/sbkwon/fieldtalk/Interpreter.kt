@@ -109,7 +109,7 @@ class Interpreter(
     /** STT 연결을 새로 맺어야 하는 설정들. 번역과 TTS 엔진은 다음 문장부터 바로 바뀐다. */
     private data class SessionKey(
         val src: Lang, val tgt: Lang, val preset: String, val mic: Endpoint, val out: Endpoint,
-        val stt: String, val model: String, val glasses: String?, val glossary: Glossary,
+        val stt: String, val model: String, val glasses: String?, val glossary: Glossary, val region: String,
     )
 
     private var run: Job? = null
@@ -135,7 +135,7 @@ class Interpreter(
                     launch { warmUp() }
                     combine(settings, glossary, io.glasses) { s, g, bt ->
                         val e = registry.stt(s)
-                        SessionKey(s.src, s.tgt, s.preset, s.mic, s.out, e.id, s.model(e.id, e.defaultModel), bt, g)
+                        SessionKey(s.src, s.tgt, s.preset, s.mic, s.out, e.id, s.model(e.id, e.defaultModel), bt, g, if (e.secret == Secret.AZURE) s.azureRegion else "")
                     }.distinctUntilChanged().collectLatest { listen(it, this, tts, speech) }
                 }
             } catch (e: Fatal) {
@@ -182,7 +182,7 @@ class Interpreter(
         _state.update { it.copy(route = route) }
         if (route != Route(k.mic, k.out)) notice("안경을 쓸 수 없어 폰으로 대신합니다 (마이크: ${name(route.mic)}, 스피커: ${name(route.out)})")
 
-        val cfg = SttConfig(key, k.model, k.src, GlossaryEngine.boost(k.glossary.termsFor(k.preset), k.src, 100))
+        val cfg = SttConfig(key, k.model, k.src, GlossaryEngine.boost(k.glossary.termsFor(k.preset), k.src, 100), k.region)
         var wait = 500L
         while (true) {
             val openedAt = now()
@@ -297,7 +297,7 @@ class Interpreter(
         seg.job = scope.launch {
             var got = false
             suspend fun play(e: TtsEngine) = e.stream(
-                TtsRequest(e.secret?.let(secret).orEmpty(), s.model(e.id, e.models.first()), text, lang, s.voices["${e.id}/${lang.code}"].orEmpty(), s.azureRegion)
+                TtsRequest(e.secret?.let(secret).orEmpty(), s.model(e.id, e.models.first()), text, lang, s.voices["${e.id}/${lang.code}"].orEmpty(), s.azureRegion, s.speed)
             ).collect { if (!got) { got = true; seg.firstAt = now() }; out.send(it) }
 
             try {

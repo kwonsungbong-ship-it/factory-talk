@@ -1,5 +1,6 @@
 package kr.sbkwon.fieldtalk
 
+import com.microsoft.cognitiveservices.speech.CancellationErrorCode
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.toList
 import kr.sbkwon.fieldtalk.core.*
@@ -82,6 +83,24 @@ class AdapterTest {
         assertArrayEquals(pcm.copyOf(20000), out.fold(ByteArray(0)) { a, c -> a + c.pcm })
         server.takeRequest(); val b = body()
         assertEquals("vi1", b.obj("voice")?.str("id")); assertEquals("vi", b.str("language"))
+    }
+
+    @Test fun speechSpeedReachesEachEngine() = runBlocking {
+        server.enqueue(MockResponse().setBody(Buffer().write(ByteArray(10))))
+        CartesiaTts(base).stream(TtsRequest("k", "sonic-3.6", "hi", Lang.EN, voice = "v", speed = 1.2f)).toList()
+        assertEquals("1.2", body().obj("generation_config")?.str("speed"))
+        server.enqueue(MockResponse().setBody(Buffer().write(ByteArray(10))))
+        AzureTts { base }.stream(TtsRequest("k", "neural", "hi", Lang.EN, region = "r", speed = 0.8f)).toList()
+        assertTrue(server.takeRequest().body.readUtf8().contains("<prosody rate='-20%'>hi</prosody>"))
+        ws(onText = { w, t -> if ("response.create" in t) w.send("""{"type":"response.done","response":{"status":"completed"}}""") })
+        OpenAiTts(base).stream(TtsRequest("k", "m", "hi", Lang.EN, speed = 1.3f)).toList()
+        assertEquals("1.3", parseObj(got.poll() as String)!!.obj("session")!!.obj("audio")!!.obj("output")!!.str("speed"))
+    }
+
+    @Test fun azureSttErrors() {
+        assertTrue(azureError(CancellationErrorCode.AuthenticationFailure, "x").fatal)
+        assertFalse(azureError(CancellationErrorCode.ConnectionFailure, null).fatal)
+        assertEquals("https://koreacentral.api.cognitive.microsoft.com/sts/v1.0/issueToken", AzureStt().probe("k", "koreacentral").url.toString())
     }
 
     @Test fun azureEscapesSsml() = runBlocking {

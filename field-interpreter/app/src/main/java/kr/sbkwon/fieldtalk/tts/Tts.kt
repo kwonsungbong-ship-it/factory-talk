@@ -46,6 +46,8 @@ data class TtsRequest(
     /** 비어 있으면 엔진이 언어에 맞는 기본 목소리를 고른다. */
     val voice: String = "",
     val region: String = "",
+    /** 말하기 속도. 1이 보통. */
+    val speed: Float = 1f,
 )
 
 /** 새 TTS를 추가하려면 이 인터페이스를 구현하고 Registry에 등록한다. */
@@ -61,6 +63,9 @@ interface TtsEngine {
 }
 
 private const val RATE = 24_000
+/** 화면에서 고르는 범위. 네 엔진이 모두 지원하는 범위 안에 있다. */
+val SPEEDS = 0.7f..1.5f
+private fun Float.tenths() = Math.round(this * 10) / 10.0
 
 class CartesiaTts(private val base: String = "https://api.cartesia.ai") : TtsEngine {
     override val id = "cartesia"
@@ -80,6 +85,7 @@ class CartesiaTts(private val base: String = "https://api.cartesia.ai") : TtsEng
             put("model_id", r.model); put("transcript", r.text); put("language", r.lang.code)
             putJsonObject("voice") { put("id", voice) }
             putJsonObject("output_format") { put("container", "raw"); put("encoding", "pcm_s16le"); put("sample_rate", RATE) }
+            if (r.speed != 1f) putJsonObject("generation_config") { put("speed", r.speed.tenths()) }
         }
         emitAll(pcm(builder(r.key).url("$base/tts/bytes").post(body.toBody()).build()).map { TtsChunk(it, RATE) })
     }
@@ -106,8 +112,10 @@ class AzureTts(private val baseFor: (String) -> String = { "https://$it.tts.spee
 
     override fun stream(r: TtsRequest): Flow<TtsChunk> {
         val voice = r.voice.ifBlank { VOICES.getValue(r.lang).first().id }
+        val rate = Math.round((r.speed - 1) * 100)
+        val text = if (rate == 0) escape(r.text) else "<prosody rate='${if (rate > 0) "+" else ""}$rate%'>${escape(r.text)}</prosody>"
         val ssml = "<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='${r.lang.locale}'>" +
-            "<voice name='${escape(voice)}'>${escape(r.text)}</voice></speak>"
+            "<voice name='${escape(voice)}'>$text</voice></speak>"
         val req = Request.Builder().url("${baseFor(r.region)}/cognitiveservices/v1")
             .header("Ocp-Apim-Subscription-Key", r.key).header("X-Microsoft-OutputFormat", "raw-24khz-16bit-mono-pcm").header("User-Agent", "FieldInterpreter")
             .post(ssml.toByteArray().toRequestBody("application/ssml+xml".toMediaType())).build()
@@ -147,6 +155,11 @@ class OpenAiTts(private val base: String = "https://api.openai.com") : TtsEngine
         val url = "$base/v1/realtime".toHttpUrl().newBuilder().addQueryParameter("model", r.model).build()
         val ws = http.newWebSocket(Request.Builder().url(url).header("Authorization", "Bearer ${r.key}").build(), object : WebSocketListener() {
             override fun onOpen(webSocket: WebSocket, response: Response) {
+                // 속도는 응답이 아니라 세션 설정에만 넣을 수 있다.
+                if (r.speed != 1f) webSocket.send(buildJsonObject {
+                    put("type", "session.update")
+                    putJsonObject("session") { put("type", "realtime"); putJsonObject("audio") { putJsonObject("output") { put("speed", r.speed.tenths()) } } }
+                }.toString())
                 webSocket.send(buildJsonObject {
                     put("type", "response.create")
                     putJsonObject("response") {

@@ -5,6 +5,7 @@ import kr.sbkwon.fieldtalk.llm.AnthropicLlm
 import kr.sbkwon.fieldtalk.llm.GeminiLlm
 import kr.sbkwon.fieldtalk.llm.LlmEngine
 import kr.sbkwon.fieldtalk.llm.OpenAiLlm
+import kr.sbkwon.fieldtalk.stt.AzureStt
 import kr.sbkwon.fieldtalk.stt.DeepgramStt
 import kr.sbkwon.fieldtalk.stt.OpenAiRealtimeStt
 import kr.sbkwon.fieldtalk.stt.OpenAiWhisperStt
@@ -19,7 +20,7 @@ import kr.sbkwon.fieldtalk.tts.TtsEngine
 class Registry(
     /** 오프라인 폴백. */
     val offlineTts: TtsEngine,
-    val stt: List<SttEngine> = listOf(DeepgramStt(), OpenAiRealtimeStt(), OpenAiWhisperStt(), SonioxStt()),
+    val stt: List<SttEngine> = listOf(DeepgramStt(), OpenAiRealtimeStt(), OpenAiWhisperStt(), SonioxStt(), AzureStt()),
     val llm: List<LlmEngine> = listOf(GeminiLlm(), OpenAiLlm(), AnthropicLlm()),
     cloudTts: List<TtsEngine> = listOf(CartesiaTts(), AzureTts(), OpenAiTts()),
 ) {

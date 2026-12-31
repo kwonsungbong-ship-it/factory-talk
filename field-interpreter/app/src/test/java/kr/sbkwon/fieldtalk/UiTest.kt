@@ -73,6 +73,26 @@ class UiTest {
         rule.onNodeWithText("기록").performClick(); rule.onNodeWithText("응답 속도").assertIsDisplayed()
     }
 
+    @Test fun comboChart() {
+        val rows = listOf(
+            ComboResult("Deepgram + Google Gemini + Cartesia", 420, 510, 230, "미드솔 경도를 확인해 주세요", "Vui lòng kiểm tra độ cứng đế giữa."),
+            ComboResult("Azure Speech + OpenAI + Azure Speech", 640, 720, 390, "미드솔 경도를 확인해 주세요", "Hãy kiểm tra độ cứng đế giữa."),
+            ComboResult("Soniox + Anthropic Claude + Cartesia", error = "Soniox API 키가 없습니다"),
+        )
+        rule.setContent { FieldTheme { Box(Modifier.fillMaxSize().background(C.bg).padding(12.dp)) { Card { ComboChart(rows) } } } }
+        rule.onNodeWithText("1160 ms").assertIsDisplayed(); rule.onNodeWithText("목표 초과", substring = true).assertIsDisplayed(); shot("2c_combo")
+    }
+
+    @Test fun engineTabControls() {
+        app.settings.update { it.copy(tts = "android", speed = 1f) }
+        rule.setContent { AppUi(app, 1) {} }
+        rule.onNodeWithContentDescription("말하기 속도").performSemanticsAction(androidx.compose.ui.semantics.SemanticsActions.SetProgress) { it(1.3f) }
+        rule.onNodeWithText("1.3배").assertExists()
+        assertEquals(1.3f, SettingsStore(app).state.value.speed)
+        rule.onNodeWithText("미리듣기", substring = true).assertIsEnabled()
+        rule.onNodeWithText("문장 녹음").performScrollTo(); rule.onNodeWithText("이 조합 측정").assertIsNotEnabled(); shot("2d_controls")
+    }
+
     @Test fun history() {
         rule.setContent { FieldTheme { Box(Modifier.fillMaxSize().background(C.bg)) { HistoryScreen(turns) {} } } }
         rule.onNodeWithText("50%").assertIsDisplayed(); shot("4_history")

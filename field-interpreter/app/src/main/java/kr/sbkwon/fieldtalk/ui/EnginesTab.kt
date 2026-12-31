@@ -66,13 +66,14 @@ fun EnginesTab(app: App) {
             Title("엔진 선택")
             val stt = r.stt(s)
             Engine("STT", stt, r.stt, { it.label }, stt.secret, keys) { e -> set { it.copy(stt = e.id) } }
-            ModelField(stt.id, listOf(stt.defaultModel), s, set)
+            if (stt.id != "azure_stt") ModelField(stt.id, listOf(stt.defaultModel), s, set) // Azure는 언어로만 고른다
             val llm = r.llm(s)
             Engine("번역 LLM", llm, r.llm, { it.label }, llm.secret, keys) { e -> set { it.copy(llm = e.id) } }
             ModelField(llm.id, llm.models, s, set)
             val tts = r.tts(s)
             Engine("TTS", tts, r.tts, { it.label }, tts.secret, keys) { e -> set { it.copy(tts = e.id) } }
-            if (tts.secret != null) { ModelField(tts.id, tts.models, s, set); VoicePicker(app, tts, s) }
+            if (tts.secret != null) { if (tts.id != "azure") ModelField(tts.id, tts.models, s, set); VoicePicker(app, tts, s) }
+            VoiceControls(app, s, live.running)
             if (tts.secret != null) Note("클라우드 TTS가 실패하면 기기 음성으로 대신 읽습니다.")
         }
         Card {
@@ -82,8 +83,9 @@ fun EnginesTab(app: App) {
             OutlinedTextField(s.azureRegion, { v -> set { it.copy(azureRegion = v.trim().lowercase().filter { c -> c.isLetterOrDigit() }) } },
                 Modifier.fillMaxWidth(), label = { Text("Azure 지역") }, singleLine = true)
         }
+        ComboCard(app, s, live.running)
         Card {
-            Title("속도 벤치마크")
+            Title("엔진별 속도 벤치마크")
             Note("키가 있는 엔진에 짧은 요청을 하나씩 보냅니다. 엔진마다 문장 하나 분량의 요금이 듭니다.")
             val busy = job?.isActive == true && bench.any { it.running }
             Button({
@@ -188,7 +190,7 @@ fun BenchChart(rows: List<BenchResult>) = Column(verticalArrangement = Arrangeme
 }
 
 @Composable
-private fun Legend(color: Color, text: String) = Row(verticalAlignment = Alignment.CenterVertically) {
+fun Legend(color: Color, text: String) = Row(verticalAlignment = Alignment.CenterVertically) {
     Box(Modifier.size(10.dp).clip(RoundedCornerShape(2.dp)).background(color))
     Text(text, Modifier.padding(start = 5.dp), color = C.dim, fontSize = 12.sp)
 }
