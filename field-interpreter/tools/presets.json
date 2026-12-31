@@ -1,0 +1,305 @@
+{
+ "schema_version": "1.0",
+ "presets": {
+  "footwear_material": {
+   "description": "신발 소재, 미드솔 폼, 갑피 원단 및 물성 협의",
+   "terms": [
+    {
+     "id": "mat_midsole",
+     "canonical": "midsole",
+     "aliases": [
+      "미드솔",
+      "중창"
+     ],
+     "translations": {
+      "ko": "미드솔",
+      "en": "midsole",
+      "vi": "đế giữa",
+      "zh": "中底",
+      "ja": "ミッドソール"
+     },
+     "stt_boost": [
+      "midsole",
+      "미드솔"
+     ]
+    },
+    {
+     "id": "mat_upper",
+     "canonical": "upper",
+     "aliases": [
+      "갑피",
+      "어퍼"
+     ],
+     "translations": {
+      "ko": "갑피",
+      "en": "upper",
+      "vi": "mũ giày",
+      "zh": "鞋面",
+      "ja": "アッパー"
+     },
+     "stt_boost": [
+      "upper",
+      "갑피",
+      "어퍼"
+     ]
+    },
+    {
+     "id": "mat_hardness",
+     "canonical": "Asker C hardness",
+     "aliases": [
+      "Asker C 경도",
+      "아스커 C",
+      "아스커 C 경도",
+      "Asker C"
+     ],
+     "translations": {
+      "ko": "Asker C 경도",
+      "en": "Asker C hardness",
+      "vi": "độ cứng Asker C",
+      "zh": "Asker C 硬度",
+      "ja": "Asker C 硬度"
+     },
+     "stt_boost": [
+      "Asker C",
+      "아스커 C"
+     ],
+     "regex_fix": {
+      "아스커\\s*[시씨C](?!험)": "Asker C"
+     }
+    },
+    {
+     "id": "mat_hardness_generic",
+     "canonical": "hardness",
+     "aliases": [
+      "경도"
+     ],
+     "translations": {
+      "ko": "경도",
+      "en": "hardness",
+      "vi": "độ cứng",
+      "zh": "硬度",
+      "ja": "硬度"
+     },
+     "stt_boost": [
+      "경도"
+     ]
+    },
+    {
+     "id": "mat_peba",
+     "canonical": "PEBA",
+     "aliases": [
+      "페바"
+     ],
+     "translations": {
+      "ko": "PEBA",
+      "en": "PEBA",
+      "vi": "PEBA",
+      "zh": "PEBA",
+      "ja": "PEBA"
+     },
+     "stt_boost": [
+      "PEBA",
+      "페바"
+     ],
+     "regex_fix": {
+      "피이비에이|페바": "PEBA"
+     }
+    },
+    {
+     "id": "mat_m_atpu",
+     "canonical": "M-ATPU",
+     "aliases": [
+      "M ATPU"
+     ],
+     "translations": {
+      "ko": "M-ATPU",
+      "en": "M-ATPU",
+      "vi": "M-ATPU",
+      "zh": "M-ATPU",
+      "ja": "M-ATPU"
+     },
+     "stt_boost": [
+      "M-ATPU"
+     ],
+     "regex_fix": {
+      "엠\\s*-?\\s*에이티피유": "M-ATPU"
+     }
+    },
+    {
+     "id": "mat_atpu",
+     "canonical": "ATPU",
+     "aliases": [],
+     "translations": {
+      "ko": "ATPU",
+      "en": "ATPU",
+      "vi": "ATPU",
+      "zh": "ATPU",
+      "ja": "ATPU"
+     },
+     "stt_boost": [
+      "ATPU"
+     ],
+     "regex_fix": {
+      "에이티피유": "ATPU"
+     }
+    },
+    {
+     "id": "mat_tpee",
+     "canonical": "TPEE",
+     "aliases": [],
+     "translations": {
+      "ko": "TPEE",
+      "en": "TPEE",
+      "vi": "TPEE",
+      "zh": "TPEE",
+      "ja": "TPEE"
+     },
+     "stt_boost": [
+      "TPEE"
+     ],
+     "regex_fix": {
+      "티피이이": "TPEE"
+     }
+    },
+    {
+     "id": "mat_mono_nylon",
+     "canonical": "Mono Nylon",
+     "aliases": [
+      "모노 나일론",
+      "모노나일론"
+     ],
+     "translations": {
+      "ko": "모노 나일론",
+      "en": "Mono Nylon",
+      "vi": "Mono Nylon",
+      "zh": "Mono Nylon",
+      "ja": "モノナイロン"
+     },
+     "stt_boost": [
+      "Mono Nylon",
+      "모노 나일론"
+     ]
+    },
+    {
+     "id": "mat_spec_gravity",
+     "canonical": "specific gravity",
+     "aliases": [
+      "비중",
+      "SG"
+     ],
+     "translations": {
+      "ko": "비중",
+      "en": "specific gravity",
+      "vi": "tỷ trọng",
+      "zh": "比重",
+      "ja": "比重"
+     },
+     "stt_boost": [
+      "비중",
+      "specific gravity"
+     ]
+    }
+   ]
+  },
+  "mold_cnc": {
+   "description": "금형, 툴링, CNC 가공, 3D 프린팅 샘플 확인",
+   "terms": [
+    {
+     "id": "mld_tooling",
+     "canonical": "tooling mold",
+     "aliases": [
+      "금형",
+      "툴링",
+      "몰드",
+      "tooling",
+      "mold"
+     ],
+     "translations": {
+      "ko": "금형",
+      "en": "tooling mold",
+      "vi": "khuôn",
+      "zh": "模具",
+      "ja": "金型"
+     },
+     "stt_boost": [
+      "금형",
+      "몰드",
+      "tooling"
+     ]
+    },
+    {
+     "id": "mld_cnc",
+     "canonical": "CNC machining",
+     "aliases": [
+      "CNC 가공"
+     ],
+     "translations": {
+      "ko": "CNC 가공",
+      "en": "CNC machining",
+      "vi": "gia công CNC",
+      "zh": "CNC加工",
+      "ja": "CNC加工"
+     },
+     "stt_boost": [
+      "CNC"
+     ],
+     "regex_fix": {
+      "씨엔씨": "CNC"
+     }
+    },
+    {
+     "id": "mld_lattice",
+     "canonical": "open-lattice 3D printing",
+     "aliases": [
+      "오픈 래티스 3D 프린팅"
+     ],
+     "translations": {
+      "ko": "오픈 래티스 3D 프린팅",
+      "en": "open-lattice 3D printing",
+      "vi": "in 3D cấu trúc lưới mở",
+      "zh": "开放式晶格3D打印",
+      "ja": "オープンラティス3Dプリント"
+     }
+    },
+    {
+     "id": "mld_lattice_struct",
+     "canonical": "open lattice",
+     "aliases": [
+      "오픈 래티스",
+      "래티스",
+      "lattice"
+     ],
+     "translations": {
+      "ko": "오픈 래티스",
+      "en": "open lattice",
+      "vi": "cấu trúc lưới mở",
+      "zh": "开放式晶格",
+      "ja": "オープンラティス"
+     },
+     "stt_boost": [
+      "래티스",
+      "lattice"
+     ]
+    },
+    {
+     "id": "mld_3dp",
+     "canonical": "3D printing",
+     "aliases": [
+      "3D 프린팅",
+      "3D 프린터"
+     ],
+     "translations": {
+      "ko": "3D 프린팅",
+      "en": "3D printing",
+      "vi": "in 3D",
+      "zh": "3D打印",
+      "ja": "3Dプリント"
+     },
+     "stt_boost": [
+      "3D 프린팅"
+     ]
+    }
+   ]
+  }
+ }
+}
