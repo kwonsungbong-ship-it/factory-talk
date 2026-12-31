@@ -1,0 +1,6591 @@
+{
+ "schema_version": "1.0",
+ "presets": {
+  "footwear_material": {
+   "description": "신발 소재, 미드솔 폼, 갑피 원단 및 물성 협의",
+   "terms": [
+    {
+     "id": "mat_midsole",
+     "canonical": "midsole",
+     "aliases": [
+      "미드솔",
+      "중창"
+     ],
+     "translations": {
+      "ko": "미드솔",
+      "en": "midsole",
+      "vi": "đế giữa",
+      "zh": "中底",
+      "ja": "ミッドソール"
+     },
+     "stt_boost": [
+      "midsole",
+      "미드솔"
+     ]
+    },
+    {
+     "id": "mat_upper",
+     "canonical": "upper",
+     "aliases": [
+      "갑피",
+      "어퍼"
+     ],
+     "translations": {
+      "ko": "갑피",
+      "en": "upper",
+      "vi": "mũ giày",
+      "zh": "鞋面",
+      "ja": "アッパー"
+     },
+     "stt_boost": [
+      "upper",
+      "갑피",
+      "어퍼"
+     ]
+    },
+    {
+     "id": "mat_hardness",
+     "canonical": "Asker C hardness",
+     "aliases": [
+      "Asker C 경도",
+      "아스커 C",
+      "아스커 C 경도",
+      "Asker C"
+     ],
+     "translations": {
+      "ko": "Asker C 경도",
+      "en": "Asker C hardness",
+      "vi": "độ cứng Asker C",
+      "zh": "Asker C 硬度",
+      "ja": "Asker C 硬度"
+     },
+     "stt_boost": [
+      "Asker C",
+      "아스커 C"
+     ],
+     "regex_fix": {
+      "아스커\\s*[시씨C](?!험)": "Asker C"
+     }
+    },
+    {
+     "id": "mat_hardness_generic",
+     "canonical": "hardness",
+     "aliases": [
+      "경도"
+     ],
+     "translations": {
+      "ko": "경도",
+      "en": "hardness",
+      "vi": "độ cứng",
+      "zh": "硬度",
+      "ja": "硬度"
+     },
+     "stt_boost": [
+      "경도"
+     ]
+    },
+    {
+     "id": "mat_peba",
+     "canonical": "PEBA",
+     "aliases": [
+      "페바"
+     ],
+     "translations": {
+      "ko": "PEBA",
+      "en": "PEBA",
+      "vi": "PEBA",
+      "zh": "PEBA",
+      "ja": "PEBA"
+     },
+     "stt_boost": [
+      "PEBA",
+      "페바"
+     ],
+     "regex_fix": {
+      "피이비에이|페바": "PEBA"
+     }
+    },
+    {
+     "id": "mat_m_atpu",
+     "canonical": "M-ATPU",
+     "aliases": [
+      "M ATPU"
+     ],
+     "translations": {
+      "ko": "M-ATPU",
+      "en": "M-ATPU",
+      "vi": "M-ATPU",
+      "zh": "M-ATPU",
+      "ja": "M-ATPU"
+     },
+     "stt_boost": [
+      "M-ATPU"
+     ],
+     "regex_fix": {
+      "엠\\s*-?\\s*에이티피유": "M-ATPU"
+     }
+    },
+    {
+     "id": "mat_atpu",
+     "canonical": "ATPU",
+     "aliases": [],
+     "translations": {
+      "ko": "ATPU",
+      "en": "ATPU",
+      "vi": "ATPU",
+      "zh": "ATPU",
+      "ja": "ATPU"
+     },
+     "stt_boost": [
+      "ATPU"
+     ],
+     "regex_fix": {
+      "에이티피유": "ATPU"
+     }
+    },
+    {
+     "id": "mat_tpee",
+     "canonical": "TPEE",
+     "aliases": [],
+     "translations": {
+      "ko": "TPEE",
+      "en": "TPEE",
+      "vi": "TPEE",
+      "zh": "TPEE",
+      "ja": "TPEE"
+     },
+     "stt_boost": [
+      "TPEE"
+     ],
+     "regex_fix": {
+      "티피이이": "TPEE"
+     }
+    },
+    {
+     "id": "mat_mono_nylon",
+     "canonical": "Mono Nylon",
+     "aliases": [
+      "모노 나일론",
+      "모노나일론"
+     ],
+     "translations": {
+      "ko": "모노 나일론",
+      "en": "Mono Nylon",
+      "vi": "Mono Nylon",
+      "zh": "Mono Nylon",
+      "ja": "モノナイロン"
+     },
+     "stt_boost": [
+      "Mono Nylon",
+      "모노 나일론"
+     ]
+    },
+    {
+     "id": "mat_spec_gravity",
+     "canonical": "specific gravity",
+     "aliases": [
+      "비중",
+      "SG"
+     ],
+     "translations": {
+      "ko": "비중",
+      "en": "specific gravity",
+      "vi": "tỷ trọng",
+      "zh": "比重",
+      "ja": "比重"
+     },
+     "stt_boost": [
+      "비중",
+      "specific gravity"
+     ]
+    }
+   ]
+  },
+  "mold_cnc": {
+   "description": "금형, 툴링, CNC 가공, 3D 프린팅 샘플 확인",
+   "terms": [
+    {
+     "id": "mld_tooling",
+     "canonical": "tooling mold",
+     "aliases": [
+      "금형",
+      "툴링",
+      "몰드",
+      "tooling",
+      "mold"
+     ],
+     "translations": {
+      "ko": "금형",
+      "en": "tooling mold",
+      "vi": "khuôn",
+      "zh": "模具",
+      "ja": "金型"
+     },
+     "stt_boost": [
+      "금형",
+      "몰드",
+      "tooling"
+     ]
+    },
+    {
+     "id": "mld_cnc",
+     "canonical": "CNC machining",
+     "aliases": [
+      "CNC 가공"
+     ],
+     "translations": {
+      "ko": "CNC 가공",
+      "en": "CNC machining",
+      "vi": "gia công CNC",
+      "zh": "CNC加工",
+      "ja": "CNC加工"
+     },
+     "stt_boost": [
+      "CNC"
+     ],
+     "regex_fix": {
+      "씨엔씨": "CNC"
+     }
+    },
+    {
+     "id": "mld_lattice",
+     "canonical": "open-lattice 3D printing",
+     "aliases": [
+      "오픈 래티스 3D 프린팅"
+     ],
+     "translations": {
+      "ko": "오픈 래티스 3D 프린팅",
+      "en": "open-lattice 3D printing",
+      "vi": "in 3D cấu trúc lưới mở",
+      "zh": "开放式晶格3D打印",
+      "ja": "オープンラティス3Dプリント"
+     }
+    },
+    {
+     "id": "mld_lattice_struct",
+     "canonical": "open lattice",
+     "aliases": [
+      "오픈 래티스",
+      "래티스",
+      "lattice"
+     ],
+     "translations": {
+      "ko": "오픈 래티스",
+      "en": "open lattice",
+      "vi": "cấu trúc lưới mở",
+      "zh": "开放式晶格",
+      "ja": "オープンラティス"
+     },
+     "stt_boost": [
+      "래티스",
+      "lattice"
+     ]
+    },
+    {
+     "id": "mld_3dp",
+     "canonical": "3D printing",
+     "aliases": [
+      "3D 프린팅",
+      "3D 프린터"
+     ],
+     "translations": {
+      "ko": "3D 프린팅",
+      "en": "3D printing",
+      "vi": "in 3D",
+      "zh": "3D打印",
+      "ja": "3Dプリント"
+     },
+     "stt_boost": [
+      "3D 프린팅"
+     ]
+    }
+   ]
+  },
+  "general": {
+   "description": "공장 공통 용어 (모든 프리셋에 함께 적용)",
+   "terms": [
+    {
+     "id": "gen_001",
+     "canonical": "outsole",
+     "aliases": [
+      "아웃솔",
+      "겉창"
+     ],
+     "translations": {
+      "ko": "아웃솔",
+      "en": "outsole",
+      "vi": "đế ngoài",
+      "zh": "大底",
+      "ja": "アウトソール"
+     }
+    },
+    {
+     "id": "gen_002",
+     "canonical": "insole",
+     "aliases": [
+      "인솔",
+      "깔창",
+      "sockliner"
+     ],
+     "translations": {
+      "ko": "인솔",
+      "en": "insole",
+      "vi": "lót giày",
+      "zh": "鞋垫",
+      "ja": "インソール"
+     }
+    },
+    {
+     "id": "gen_003",
+     "canonical": "lining",
+     "aliases": [
+      "안감"
+     ],
+     "translations": {
+      "ko": "안감",
+      "en": "lining",
+      "vi": "lót trong",
+      "zh": "里布",
+      "ja": "ライニング"
+     }
+    },
+    {
+     "id": "gen_004",
+     "canonical": "tongue",
+     "aliases": [
+      "설포"
+     ],
+     "translations": {
+      "ko": "설포",
+      "en": "tongue",
+      "vi": "lưỡi gà",
+      "zh": "鞋舌",
+      "ja": "ベロ"
+     }
+    },
+    {
+     "id": "gen_005",
+     "canonical": "toe",
+     "aliases": [
+      "앞코"
+     ],
+     "translations": {
+      "ko": "토",
+      "en": "toe",
+      "vi": "mũi giày",
+      "zh": "鞋头",
+      "ja": "つま先"
+     }
+    },
+    {
+     "id": "gen_006",
+     "canonical": "heel",
+     "aliases": [
+      "뒤축"
+     ],
+     "translations": {
+      "ko": "힐",
+      "en": "heel",
+      "vi": "gót giày",
+      "zh": "后跟",
+      "ja": "かかと"
+     }
+    },
+    {
+     "id": "gen_007",
+     "canonical": "heel counter",
+     "aliases": [
+      "월형",
+      "힐카운터"
+     ],
+     "translations": {
+      "ko": "월형",
+      "en": "heel counter",
+      "vi": "pho hậu",
+      "zh": "港宝",
+      "ja": "月型"
+     }
+    },
+    {
+     "id": "gen_008",
+     "canonical": "toe puff",
+     "aliases": [
+      "선심",
+      "토퍼프"
+     ],
+     "translations": {
+      "ko": "선심",
+      "en": "toe puff",
+      "vi": "pho mũi",
+      "zh": "包头",
+      "ja": "先芯"
+     }
+    },
+    {
+     "id": "gen_009",
+     "canonical": "collar",
+     "aliases": [
+      "발목",
+      "카라"
+     ],
+     "translations": {
+      "ko": "발목",
+      "en": "collar",
+      "vi": "cổ giày",
+      "zh": "领口",
+      "ja": "履き口"
+     }
+    },
+    {
+     "id": "gen_010",
+     "canonical": "lace",
+     "aliases": [
+      "신발끈"
+     ],
+     "translations": {
+      "ko": "신발끈",
+      "en": "lace",
+      "vi": "dây giày",
+      "zh": "鞋带",
+      "ja": "靴ひも"
+     }
+    },
+    {
+     "id": "gen_011",
+     "canonical": "eyelet",
+     "aliases": [
+      "아일렛"
+     ],
+     "translations": {
+      "ko": "아일렛",
+      "en": "eyelet",
+      "vi": "lỗ xỏ dây",
+      "zh": "鞋眼",
+      "ja": "ハトメ"
+     }
+    },
+    {
+     "id": "gen_012",
+     "canonical": "velcro",
+     "aliases": [
+      "벨크로"
+     ],
+     "translations": {
+      "ko": "벨크로",
+      "en": "velcro",
+      "vi": "khóa dán",
+      "zh": "魔术贴",
+      "ja": "マジックテープ"
+     }
+    },
+    {
+     "id": "gen_013",
+     "canonical": "logo",
+     "aliases": [
+      "로고"
+     ],
+     "translations": {
+      "ko": "로고",
+      "en": "logo",
+      "vi": "logo",
+      "zh": "标志",
+      "ja": "ロゴ"
+     }
+    },
+    {
+     "id": "gen_014",
+     "canonical": "hangtag",
+     "aliases": [
+      "행택"
+     ],
+     "translations": {
+      "ko": "택",
+      "en": "hangtag",
+      "vi": "tem treo",
+      "zh": "吊牌",
+      "ja": "下げ札"
+     }
+    },
+    {
+     "id": "gen_015",
+     "canonical": "label",
+     "aliases": [
+      "라벨"
+     ],
+     "translations": {
+      "ko": "라벨",
+      "en": "label",
+      "vi": "tem",
+      "zh": "标签",
+      "ja": "ラベル"
+     }
+    },
+    {
+     "id": "gen_016",
+     "canonical": "shank",
+     "aliases": [
+      "쉥크"
+     ],
+     "translations": {
+      "ko": "쉥크",
+      "en": "shank",
+      "vi": "thanh đỡ",
+      "zh": "勾心",
+      "ja": "シャンク"
+     }
+    },
+    {
+     "id": "gen_017",
+     "canonical": "leather",
+     "aliases": [
+      "가죽"
+     ],
+     "translations": {
+      "ko": "가죽",
+      "en": "leather",
+      "vi": "da",
+      "zh": "皮革",
+      "ja": "革"
+     }
+    },
+    {
+     "id": "gen_018",
+     "canonical": "synthetic leather",
+     "aliases": [
+      "합성피혁"
+     ],
+     "translations": {
+      "ko": "합성피혁",
+      "en": "synthetic leather",
+      "vi": "da tổng hợp",
+      "zh": "合成革",
+      "ja": "合成皮革"
+     }
+    },
+    {
+     "id": "gen_019",
+     "canonical": "mesh",
+     "aliases": [
+      "메쉬"
+     ],
+     "translations": {
+      "ko": "메쉬",
+      "en": "mesh",
+      "vi": "vải lưới",
+      "zh": "网布",
+      "ja": "メッシュ"
+     }
+    },
+    {
+     "id": "gen_020",
+     "canonical": "knit upper",
+     "aliases": [
+      "니트 갑피"
+     ],
+     "translations": {
+      "ko": "니트 갑피",
+      "en": "knit upper",
+      "vi": "mũ dệt",
+      "zh": "飞织鞋面",
+      "ja": "ニットアッパー"
+     }
+    },
+    {
+     "id": "gen_021",
+     "canonical": "rubber",
+     "aliases": [
+      "고무"
+     ],
+     "translations": {
+      "ko": "고무",
+      "en": "rubber",
+      "vi": "cao su",
+      "zh": "橡胶",
+      "ja": "ゴム"
+     }
+    },
+    {
+     "id": "gen_022",
+     "canonical": "EVA foam",
+     "aliases": [
+      "EVA 폼"
+     ],
+     "translations": {
+      "ko": "EVA 폼",
+      "en": "EVA foam",
+      "vi": "xốp EVA",
+      "zh": "EVA泡棉",
+      "ja": "EVAフォーム"
+     }
+    },
+    {
+     "id": "gen_023",
+     "canonical": "phylon",
+     "aliases": [
+      "파일론"
+     ],
+     "translations": {
+      "ko": "파일론",
+      "en": "phylon",
+      "vi": "phylon",
+      "zh": "飞龙",
+      "ja": "ファイロン"
+     }
+    },
+    {
+     "id": "gen_024",
+     "canonical": "TPU",
+     "aliases": [
+      "TPU"
+     ],
+     "translations": {
+      "ko": "TPU",
+      "en": "TPU",
+      "vi": "TPU",
+      "zh": "TPU",
+      "ja": "TPU"
+     }
+    },
+    {
+     "id": "gen_025",
+     "canonical": "adhesive",
+     "aliases": [
+      "접착제",
+      "glue"
+     ],
+     "translations": {
+      "ko": "접착제",
+      "en": "adhesive",
+      "vi": "keo",
+      "zh": "胶水",
+      "ja": "接着剤"
+     }
+    },
+    {
+     "id": "gen_026",
+     "canonical": "primer",
+     "aliases": [
+      "프라이머"
+     ],
+     "translations": {
+      "ko": "프라이머",
+      "en": "primer",
+      "vi": "chất xử lý",
+      "zh": "处理剂",
+      "ja": "プライマー"
+     }
+    },
+    {
+     "id": "gen_027",
+     "canonical": "hot melt",
+     "aliases": [
+      "핫멜트"
+     ],
+     "translations": {
+      "ko": "핫멜트",
+      "en": "hot melt",
+      "vi": "keo nhiệt",
+      "zh": "热熔胶",
+      "ja": "ホットメルト"
+     }
+    },
+    {
+     "id": "gen_028",
+     "canonical": "thread",
+     "aliases": [],
+     "translations": {
+      "ko": "실",
+      "en": "thread",
+      "vi": "chỉ",
+      "zh": "线",
+      "ja": "糸"
+     }
+    },
+    {
+     "id": "gen_029",
+     "canonical": "reinforcement",
+     "aliases": [
+      "보강재"
+     ],
+     "translations": {
+      "ko": "보강재",
+      "en": "reinforcement",
+      "vi": "vật liệu gia cường",
+      "zh": "补强材",
+      "ja": "補強材"
+     }
+    },
+    {
+     "id": "gen_030",
+     "canonical": "material",
+     "aliases": [
+      "자재"
+     ],
+     "translations": {
+      "ko": "자재",
+      "en": "material",
+      "vi": "nguyên liệu",
+      "zh": "材料",
+      "ja": "材料"
+     }
+    },
+    {
+     "id": "gen_031",
+     "canonical": "trim",
+     "aliases": [
+      "부자재",
+      "accessories"
+     ],
+     "translations": {
+      "ko": "부자재",
+      "en": "trim",
+      "vi": "phụ liệu",
+      "zh": "辅料",
+      "ja": "副資材"
+     }
+    },
+    {
+     "id": "gen_032",
+     "canonical": "cutting",
+     "aliases": [
+      "재단"
+     ],
+     "translations": {
+      "ko": "재단",
+      "en": "cutting",
+      "vi": "chặt",
+      "zh": "裁断",
+      "ja": "裁断"
+     }
+    },
+    {
+     "id": "gen_033",
+     "canonical": "cutting die",
+     "aliases": [
+      "재단칼"
+     ],
+     "translations": {
+      "ko": "재단칼",
+      "en": "cutting die",
+      "vi": "dao chặt",
+      "zh": "刀模",
+      "ja": "抜き型"
+     }
+    },
+    {
+     "id": "gen_034",
+     "canonical": "skiving",
+     "aliases": [
+      "스카이빙"
+     ],
+     "translations": {
+      "ko": "스카이빙",
+      "en": "skiving",
+      "vi": "lạng mỏng",
+      "zh": "削边",
+      "ja": "漉き"
+     }
+    },
+    {
+     "id": "gen_035",
+     "canonical": "stitching",
+     "aliases": [
+      "재봉"
+     ],
+     "translations": {
+      "ko": "재봉",
+      "en": "stitching",
+      "vi": "may",
+      "zh": "车缝",
+      "ja": "縫製"
+     }
+    },
+    {
+     "id": "gen_036",
+     "canonical": "stitching line",
+     "aliases": [
+      "재봉라인"
+     ],
+     "translations": {
+      "ko": "재봉라인",
+      "en": "stitching line",
+      "vi": "chuyền may",
+      "zh": "针车线",
+      "ja": "縫製ライン"
+     }
+    },
+    {
+     "id": "gen_037",
+     "canonical": "lasting",
+     "aliases": [
+      "성형",
+      "골싸기"
+     ],
+     "translations": {
+      "ko": "성형",
+      "en": "lasting",
+      "vi": "gò",
+      "zh": "成型",
+      "ja": "吊り込み"
+     }
+    },
+    {
+     "id": "gen_038",
+     "canonical": "lasting line",
+     "aliases": [
+      "성형라인"
+     ],
+     "translations": {
+      "ko": "성형라인",
+      "en": "lasting line",
+      "vi": "chuyền gò",
+      "zh": "成型线",
+      "ja": "吊り込みライン"
+     }
+    },
+    {
+     "id": "gen_039",
+     "canonical": "last",
+     "aliases": [
+      "라스트"
+     ],
+     "translations": {
+      "ko": "라스트",
+      "en": "last",
+      "vi": "phom giày",
+      "zh": "鞋楦",
+      "ja": "ラスト"
+     }
+    },
+    {
+     "id": "gen_040",
+     "canonical": "buffing",
+     "aliases": [
+      "버핑"
+     ],
+     "translations": {
+      "ko": "버핑",
+      "en": "buffing",
+      "vi": "mài",
+      "zh": "打粗",
+      "ja": "バフ"
+     }
+    },
+    {
+     "id": "gen_041",
+     "canonical": "bonding",
+     "aliases": [
+      "접착"
+     ],
+     "translations": {
+      "ko": "접착",
+      "en": "bonding",
+      "vi": "dán keo",
+      "zh": "粘合",
+      "ja": "接着"
+     }
+    },
+    {
+     "id": "gen_042",
+     "canonical": "pressing",
+     "aliases": [
+      "압착"
+     ],
+     "translations": {
+      "ko": "압착",
+      "en": "pressing",
+      "vi": "ép",
+      "zh": "压底",
+      "ja": "圧着"
+     }
+    },
+    {
+     "id": "gen_043",
+     "canonical": "oven",
+     "aliases": [
+      "건조오븐"
+     ],
+     "translations": {
+      "ko": "건조오븐",
+      "en": "oven",
+      "vi": "lò sấy",
+      "zh": "烘箱",
+      "ja": "乾燥炉"
+     }
+    },
+    {
+     "id": "gen_044",
+     "canonical": "vulcanizing",
+     "aliases": [
+      "가류"
+     ],
+     "translations": {
+      "ko": "가류",
+      "en": "vulcanizing",
+      "vi": "lưu hóa",
+      "zh": "硫化",
+      "ja": "加硫"
+     }
+    },
+    {
+     "id": "gen_045",
+     "canonical": "heat press",
+     "aliases": [
+      "열압착"
+     ],
+     "translations": {
+      "ko": "열압착",
+      "en": "heat press",
+      "vi": "ép nhiệt",
+      "zh": "热压",
+      "ja": "熱プレス"
+     }
+    },
+    {
+     "id": "gen_046",
+     "canonical": "injection",
+     "aliases": [
+      "사출"
+     ],
+     "translations": {
+      "ko": "사출",
+      "en": "injection",
+      "vi": "ép phun",
+      "zh": "射出",
+      "ja": "射出"
+     }
+    },
+    {
+     "id": "gen_047",
+     "canonical": "lamination",
+     "aliases": [
+      "합포"
+     ],
+     "translations": {
+      "ko": "합포",
+      "en": "lamination",
+      "vi": "dán ép",
+      "zh": "贴合",
+      "ja": "貼り合わせ"
+     }
+    },
+    {
+     "id": "gen_048",
+     "canonical": "screen print",
+     "aliases": [
+      "실크인쇄"
+     ],
+     "translations": {
+      "ko": "실크인쇄",
+      "en": "screen print",
+      "vi": "in lụa",
+      "zh": "丝印",
+      "ja": "シルク印刷"
+     }
+    },
+    {
+     "id": "gen_049",
+     "canonical": "emboss",
+     "aliases": [
+      "엠보"
+     ],
+     "translations": {
+      "ko": "엠보",
+      "en": "emboss",
+      "vi": "ép nổi",
+      "zh": "压花",
+      "ja": "エンボス"
+     }
+    },
+    {
+     "id": "gen_050",
+     "canonical": "high frequency welding",
+     "aliases": [
+      "고주파"
+     ],
+     "translations": {
+      "ko": "고주파",
+      "en": "high frequency welding",
+      "vi": "ép cao tần",
+      "zh": "高周波",
+      "ja": "高周波"
+     }
+    },
+    {
+     "id": "gen_051",
+     "canonical": "cleaning",
+     "aliases": [
+      "세척"
+     ],
+     "translations": {
+      "ko": "세척",
+      "en": "cleaning",
+      "vi": "lau chùi",
+      "zh": "清洁",
+      "ja": "清掃"
+     }
+    },
+    {
+     "id": "gen_052",
+     "canonical": "packing",
+     "aliases": [
+      "포장"
+     ],
+     "translations": {
+      "ko": "포장",
+      "en": "packing",
+      "vi": "đóng gói",
+      "zh": "包装",
+      "ja": "梱包"
+     }
+    },
+    {
+     "id": "gen_053",
+     "canonical": "carton",
+     "aliases": [
+      "외박스"
+     ],
+     "translations": {
+      "ko": "외박스",
+      "en": "carton",
+      "vi": "thùng carton",
+      "zh": "外箱",
+      "ja": "外箱"
+     }
+    },
+    {
+     "id": "gen_054",
+     "canonical": "sample",
+     "aliases": [
+      "샘플"
+     ],
+     "translations": {
+      "ko": "샘플",
+      "en": "sample",
+      "vi": "mẫu",
+      "zh": "样品",
+      "ja": "サンプル"
+     }
+    },
+    {
+     "id": "gen_055",
+     "canonical": "confirmation sample",
+     "aliases": [
+      "확인샘플"
+     ],
+     "translations": {
+      "ko": "확인샘플",
+      "en": "confirmation sample",
+      "vi": "mẫu xác nhận",
+      "zh": "确认样",
+      "ja": "確認サンプル"
+     }
+    },
+    {
+     "id": "gen_056",
+     "canonical": "development sample",
+     "aliases": [
+      "개발샘플"
+     ],
+     "translations": {
+      "ko": "개발샘플",
+      "en": "development sample",
+      "vi": "mẫu phát triển",
+      "zh": "开发样",
+      "ja": "開発サンプル"
+     }
+    },
+    {
+     "id": "gen_057",
+     "canonical": "mass production",
+     "aliases": [
+      "양산"
+     ],
+     "translations": {
+      "ko": "양산",
+      "en": "mass production",
+      "vi": "sản xuất hàng loạt",
+      "zh": "量产",
+      "ja": "量産"
+     }
+    },
+    {
+     "id": "gen_058",
+     "canonical": "pattern",
+     "aliases": [
+      "패턴"
+     ],
+     "translations": {
+      "ko": "패턴",
+      "en": "pattern",
+      "vi": "rập",
+      "zh": "版型",
+      "ja": "パターン"
+     }
+    },
+    {
+     "id": "gen_059",
+     "canonical": "spec",
+     "aliases": [
+      "스펙"
+     ],
+     "translations": {
+      "ko": "스펙",
+      "en": "spec",
+      "vi": "thông số",
+      "zh": "规格",
+      "ja": "仕様"
+     }
+    },
+    {
+     "id": "gen_060",
+     "canonical": "BOM",
+     "aliases": [
+      "BOM"
+     ],
+     "translations": {
+      "ko": "BOM",
+      "en": "BOM",
+      "vi": "BOM",
+      "zh": "物料清单",
+      "ja": "部品表"
+     }
+    },
+    {
+     "id": "gen_061",
+     "canonical": "consumption",
+     "aliases": [
+      "소요량"
+     ],
+     "translations": {
+      "ko": "소요량",
+      "en": "consumption",
+      "vi": "định mức",
+      "zh": "用量",
+      "ja": "使用量"
+     }
+    },
+    {
+     "id": "gen_062",
+     "canonical": "colorway",
+     "aliases": [
+      "배색"
+     ],
+     "translations": {
+      "ko": "배색",
+      "en": "colorway",
+      "vi": "phối màu",
+      "zh": "配色",
+      "ja": "配色"
+     }
+    },
+    {
+     "id": "gen_063",
+     "canonical": "size",
+     "aliases": [
+      "사이즈"
+     ],
+     "translations": {
+      "ko": "사이즈",
+      "en": "size",
+      "vi": "cỡ",
+      "zh": "尺码",
+      "ja": "サイズ"
+     }
+    },
+    {
+     "id": "gen_064",
+     "canonical": "wear test",
+     "aliases": [
+      "착화테스트"
+     ],
+     "translations": {
+      "ko": "착화테스트",
+      "en": "wear test",
+      "vi": "thử mang",
+      "zh": "试穿",
+      "ja": "試し履き"
+     }
+    },
+    {
+     "id": "gen_065",
+     "canonical": "inspection",
+     "aliases": [
+      "검사"
+     ],
+     "translations": {
+      "ko": "검사",
+      "en": "inspection",
+      "vi": "kiểm tra",
+      "zh": "检查",
+      "ja": "検査"
+     }
+    },
+    {
+     "id": "gen_066",
+     "canonical": "defect",
+     "aliases": [
+      "불량"
+     ],
+     "translations": {
+      "ko": "불량",
+      "en": "defect",
+      "vi": "lỗi",
+      "zh": "不良",
+      "ja": "不良"
+     }
+    },
+    {
+     "id": "gen_067",
+     "canonical": "open bond",
+     "aliases": [
+      "접착불량",
+      "벌어짐"
+     ],
+     "translations": {
+      "ko": "접착불량",
+      "en": "open bond",
+      "vi": "hở keo",
+      "zh": "开胶",
+      "ja": "接着剥がれ"
+     }
+    },
+    {
+     "id": "gen_068",
+     "canonical": "misalignment",
+     "aliases": [
+      "틀어짐"
+     ],
+     "translations": {
+      "ko": "틀어짐",
+      "en": "misalignment",
+      "vi": "lệch",
+      "zh": "偏位",
+      "ja": "ズレ"
+     }
+    },
+    {
+     "id": "gen_069",
+     "canonical": "wrinkle",
+     "aliases": [
+      "주름"
+     ],
+     "translations": {
+      "ko": "주름",
+      "en": "wrinkle",
+      "vi": "nhăn",
+      "zh": "皱褶",
+      "ja": "シワ"
+     }
+    },
+    {
+     "id": "gen_070",
+     "canonical": "scratch",
+     "aliases": [
+      "스크래치"
+     ],
+     "translations": {
+      "ko": "스크래치",
+      "en": "scratch",
+      "vi": "trầy",
+      "zh": "刮伤",
+      "ja": "キズ"
+     }
+    },
+    {
+     "id": "gen_071",
+     "canonical": "stain",
+     "aliases": [
+      "오염"
+     ],
+     "translations": {
+      "ko": "오염",
+      "en": "stain",
+      "vi": "dơ",
+      "zh": "污渍",
+      "ja": "汚れ"
+     }
+    },
+    {
+     "id": "gen_072",
+     "canonical": "loose thread",
+     "aliases": [
+      "실밥"
+     ],
+     "translations": {
+      "ko": "실밥",
+      "en": "loose thread",
+      "vi": "chỉ thừa",
+      "zh": "线头",
+      "ja": "糸くず"
+     }
+    },
+    {
+     "id": "gen_073",
+     "canonical": "bad stitch",
+     "aliases": [
+      "바늘땀 불량"
+     ],
+     "translations": {
+      "ko": "바늘땀 불량",
+      "en": "bad stitch",
+      "vi": "mũi may lỗi",
+      "zh": "针距不良",
+      "ja": "縫い不良"
+     }
+    },
+    {
+     "id": "gen_074",
+     "canonical": "left",
+     "aliases": [
+      "좌우 차이",
+      "right mismatch"
+     ],
+     "translations": {
+      "ko": "좌우 차이",
+      "en": "left",
+      "vi": "lệch trái phải",
+      "zh": "左右不一",
+      "ja": "左右差"
+     }
+    },
+    {
+     "id": "gen_075",
+     "canonical": "color difference",
+     "aliases": [
+      "색상 차이"
+     ],
+     "translations": {
+      "ko": "색상 차이",
+      "en": "color difference",
+      "vi": "lệch màu",
+      "zh": "色差",
+      "ja": "色差"
+     }
+    },
+    {
+     "id": "gen_076",
+     "canonical": "rework",
+     "aliases": [
+      "재작업"
+     ],
+     "translations": {
+      "ko": "재작업",
+      "en": "rework",
+      "vi": "làm lại",
+      "zh": "返工",
+      "ja": "手直し"
+     }
+    },
+    {
+     "id": "gen_077",
+     "canonical": "pass",
+     "aliases": [
+      "합격"
+     ],
+     "translations": {
+      "ko": "합격",
+      "en": "pass",
+      "vi": "đạt",
+      "zh": "合格",
+      "ja": "合格"
+     }
+    },
+    {
+     "id": "gen_078",
+     "canonical": "fail",
+     "aliases": [
+      "불합격"
+     ],
+     "translations": {
+      "ko": "불합격",
+      "en": "fail",
+      "vi": "không đạt",
+      "zh": "不合格",
+      "ja": "不合格"
+     }
+    },
+    {
+     "id": "gen_079",
+     "canonical": "delivery date",
+     "aliases": [
+      "납기"
+     ],
+     "translations": {
+      "ko": "납기",
+      "en": "delivery date",
+      "vi": "ngày giao",
+      "zh": "交期",
+      "ja": "納期"
+     }
+    },
+    {
+     "id": "gen_080",
+     "canonical": "delay",
+     "aliases": [
+      "지연"
+     ],
+     "translations": {
+      "ko": "지연",
+      "en": "delay",
+      "vi": "trễ",
+      "zh": "延误",
+      "ja": "遅れ"
+     }
+    },
+    {
+     "id": "gen_081",
+     "canonical": "order",
+     "aliases": [
+      "오더"
+     ],
+     "translations": {
+      "ko": "오더",
+      "en": "order",
+      "vi": "đơn hàng",
+      "zh": "订单",
+      "ja": "オーダー"
+     }
+    },
+    {
+     "id": "gen_082",
+     "canonical": "shipment",
+     "aliases": [
+      "출고"
+     ],
+     "translations": {
+      "ko": "출고",
+      "en": "shipment",
+      "vi": "xuất hàng",
+      "zh": "出货",
+      "ja": "出荷"
+     }
+    },
+    {
+     "id": "gen_083",
+     "canonical": "receiving",
+     "aliases": [
+      "입고"
+     ],
+     "translations": {
+      "ko": "입고",
+      "en": "receiving",
+      "vi": "nhập kho",
+      "zh": "入库",
+      "ja": "入庫"
+     }
+    },
+    {
+     "id": "gen_084",
+     "canonical": "stock",
+     "aliases": [
+      "재고"
+     ],
+     "translations": {
+      "ko": "재고",
+      "en": "stock",
+      "vi": "tồn kho",
+      "zh": "库存",
+      "ja": "在庫"
+     }
+    },
+    {
+     "id": "gen_085",
+     "canonical": "schedule",
+     "aliases": [
+      "일정"
+     ],
+     "translations": {
+      "ko": "일정",
+      "en": "schedule",
+      "vi": "lịch",
+      "zh": "排程",
+      "ja": "スケジュール"
+     }
+    },
+    {
+     "id": "gen_086",
+     "canonical": "quantity",
+     "aliases": [
+      "수량"
+     ],
+     "translations": {
+      "ko": "수량",
+      "en": "quantity",
+      "vi": "số lượng",
+      "zh": "数量",
+      "ja": "数量"
+     }
+    },
+    {
+     "id": "gen_087",
+     "canonical": "urgent",
+     "aliases": [
+      "긴급"
+     ],
+     "translations": {
+      "ko": "긴급",
+      "en": "urgent",
+      "vi": "gấp",
+      "zh": "紧急",
+      "ja": "至急"
+     }
+    },
+    {
+     "id": "gen_088",
+     "canonical": "please check",
+     "aliases": [
+      "확인 부탁드립니다"
+     ],
+     "translations": {
+      "ko": "확인 부탁드립니다",
+      "en": "please check",
+      "vi": "vui lòng kiểm tra",
+      "zh": "请确认",
+      "ja": "ご確認ください"
+     }
+    },
+    {
+     "id": "gen_089",
+     "canonical": "fabric inspection",
+     "aliases": [
+      "검단",
+      "원단검사"
+     ],
+     "translations": {
+      "ko": "검단",
+      "en": "fabric inspection",
+      "vi": "kiểm vải",
+      "zh": "验布",
+      "ja": "生地検査"
+     }
+    },
+    {
+     "id": "gen_090",
+     "canonical": "marking",
+     "aliases": [
+      "마킹"
+     ],
+     "translations": {
+      "ko": "마킹",
+      "en": "marking",
+      "vi": "vẽ dấu",
+      "zh": "画线",
+      "ja": "マーキング"
+     }
+    },
+    {
+     "id": "gen_091",
+     "canonical": "auto cutting",
+     "aliases": [
+      "자동재단"
+     ],
+     "translations": {
+      "ko": "자동재단",
+      "en": "auto cutting",
+      "vi": "chặt tự động",
+      "zh": "自动裁断",
+      "ja": "自動裁断"
+     }
+    },
+    {
+     "id": "gen_092",
+     "canonical": "laser cutting",
+     "aliases": [
+      "레이저 재단"
+     ],
+     "translations": {
+      "ko": "레이저 재단",
+      "en": "laser cutting",
+      "vi": "cắt laser",
+      "zh": "激光切割",
+      "ja": "レーザーカット"
+     }
+    },
+    {
+     "id": "gen_093",
+     "canonical": "cutting direction",
+     "aliases": [
+      "재단 방향"
+     ],
+     "translations": {
+      "ko": "재단 방향",
+      "en": "cutting direction",
+      "vi": "hướng chặt",
+      "zh": "裁断方向",
+      "ja": "裁断方向"
+     }
+    },
+    {
+     "id": "gen_094",
+     "canonical": "waste rate",
+     "aliases": [
+      "손실률"
+     ],
+     "translations": {
+      "ko": "손실률",
+      "en": "waste rate",
+      "vi": "tỷ lệ hao hụt",
+      "zh": "损耗率",
+      "ja": "ロス率"
+     }
+    },
+    {
+     "id": "gen_095",
+     "canonical": "one set",
+     "aliases": [
+      "한 벌",
+      "한 켤레분"
+     ],
+     "translations": {
+      "ko": "한 벌",
+      "en": "one set",
+      "vi": "một bộ",
+      "zh": "一套",
+      "ja": "1足分"
+     }
+    },
+    {
+     "id": "gen_096",
+     "canonical": "numbering",
+     "aliases": [
+      "번호 찍기"
+     ],
+     "translations": {
+      "ko": "번호 찍기",
+      "en": "numbering",
+      "vi": "đánh số",
+      "zh": "打号",
+      "ja": "番号付け"
+     }
+    },
+    {
+     "id": "gen_097",
+     "canonical": "seam allowance",
+     "aliases": [
+      "시접"
+     ],
+     "translations": {
+      "ko": "시접",
+      "en": "seam allowance",
+      "vi": "đường biên",
+      "zh": "缝份",
+      "ja": "縫い代"
+     }
+    },
+    {
+     "id": "gen_098",
+     "canonical": "stitches per inch",
+     "aliases": [
+      "바늘땀 수"
+     ],
+     "translations": {
+      "ko": "바늘땀 수",
+      "en": "stitches per inch",
+      "vi": "số mũi may",
+      "zh": "针数",
+      "ja": "針数"
+     }
+    },
+    {
+     "id": "gen_099",
+     "canonical": "stitch",
+     "aliases": [
+      "스티치"
+     ],
+     "translations": {
+      "ko": "스티치",
+      "en": "stitch",
+      "vi": "đường may",
+      "zh": "线迹",
+      "ja": "ステッチ"
+     }
+    },
+    {
+     "id": "gen_100",
+     "canonical": "zigzag stitch",
+     "aliases": [
+      "지그재그"
+     ],
+     "translations": {
+      "ko": "지그재그",
+      "en": "zigzag stitch",
+      "vi": "may zigzag",
+      "zh": "之字缝",
+      "ja": "ジグザグ縫い"
+     }
+    },
+    {
+     "id": "gen_101",
+     "canonical": "computer stitching",
+     "aliases": [
+      "컴퓨터 재봉"
+     ],
+     "translations": {
+      "ko": "컴퓨터 재봉",
+      "en": "computer stitching",
+      "vi": "may vi tính",
+      "zh": "电脑车",
+      "ja": "コンピューターミシン"
+     }
+    },
+    {
+     "id": "gen_102",
+     "canonical": "embroidery",
+     "aliases": [
+      "자수"
+     ],
+     "translations": {
+      "ko": "자수",
+      "en": "embroidery",
+      "vi": "thêu",
+      "zh": "刺绣",
+      "ja": "刺繍"
+     }
+    },
+    {
+     "id": "gen_103",
+     "canonical": "binding",
+     "aliases": [
+      "바인딩",
+      "테두리 감기"
+     ],
+     "translations": {
+      "ko": "바인딩",
+      "en": "binding",
+      "vi": "viền",
+      "zh": "包边",
+      "ja": "パイピング"
+     }
+    },
+    {
+     "id": "gen_104",
+     "canonical": "taping",
+     "aliases": [
+      "테이핑"
+     ],
+     "translations": {
+      "ko": "테이핑",
+      "en": "taping",
+      "vi": "dán băng keo",
+      "zh": "贴胶带",
+      "ja": "テーピング"
+     }
+    },
+    {
+     "id": "gen_105",
+     "canonical": "no-sew",
+     "aliases": [
+      "노슈",
+      "열접합"
+     ],
+     "translations": {
+      "ko": "노슈",
+      "en": "no-sew",
+      "vi": "ép không chỉ",
+      "zh": "无缝压合",
+      "ja": "ノーソー"
+     }
+    },
+    {
+     "id": "gen_106",
+     "canonical": "reinforcement tape",
+     "aliases": [
+      "보강 테이프"
+     ],
+     "translations": {
+      "ko": "보강 테이프",
+      "en": "reinforcement tape",
+      "vi": "băng gia cường",
+      "zh": "补强带",
+      "ja": "補強テープ"
+     }
+    },
+    {
+     "id": "gen_107",
+     "canonical": "folding",
+     "aliases": [
+      "접어박기"
+     ],
+     "translations": {
+      "ko": "접어박기",
+      "en": "folding",
+      "vi": "gấp mép",
+      "zh": "折边",
+      "ja": "折り込み"
+     }
+    },
+    {
+     "id": "gen_108",
+     "canonical": "closing",
+     "aliases": [
+      "갑피 봉합",
+      "클로징"
+     ],
+     "translations": {
+      "ko": "갑피 봉합",
+      "en": "closing",
+      "vi": "may hoàn chỉnh mũ",
+      "zh": "帮面缝合",
+      "ja": "甲合わせ"
+     }
+    },
+    {
+     "id": "gen_109",
+     "canonical": "thread trimming",
+     "aliases": [
+      "실 끊기"
+     ],
+     "translations": {
+      "ko": "실 끊기",
+      "en": "thread trimming",
+      "vi": "cắt chỉ",
+      "zh": "剪线",
+      "ja": "糸切り"
+     }
+    },
+    {
+     "id": "gen_110",
+     "canonical": "strobel stitching",
+     "aliases": [
+      "스트로벨"
+     ],
+     "translations": {
+      "ko": "스트로벨",
+      "en": "strobel stitching",
+      "vi": "may strobel",
+      "zh": "斯特罗贝尔车缝",
+      "ja": "ストローベル"
+     }
+    },
+    {
+     "id": "gen_111",
+     "canonical": "board lasting",
+     "aliases": [
+      "보드 라스팅"
+     ],
+     "translations": {
+      "ko": "보드 라스팅",
+      "en": "board lasting",
+      "vi": "gò board",
+      "zh": "中底板成型",
+      "ja": "中底吊り込み"
+     }
+    },
+    {
+     "id": "gen_112",
+     "canonical": "toe lasting",
+     "aliases": [
+      "앞골",
+      "토 라스팅"
+     ],
+     "translations": {
+      "ko": "앞골",
+      "en": "toe lasting",
+      "vi": "gò mũi",
+      "zh": "前帮",
+      "ja": "つま先吊り込み"
+     }
+    },
+    {
+     "id": "gen_113",
+     "canonical": "side lasting",
+     "aliases": [
+      "옆골",
+      "사이드 라스팅"
+     ],
+     "translations": {
+      "ko": "옆골",
+      "en": "side lasting",
+      "vi": "gò hông",
+      "zh": "腰帮",
+      "ja": "サイド吊り込み"
+     }
+    },
+    {
+     "id": "gen_114",
+     "canonical": "heel lasting",
+     "aliases": [
+      "뒷골",
+      "힐 라스팅"
+     ],
+     "translations": {
+      "ko": "뒷골",
+      "en": "heel lasting",
+      "vi": "gò gót",
+      "zh": "后帮",
+      "ja": "かかと吊り込み"
+     }
+    },
+    {
+     "id": "gen_115",
+     "canonical": "heel setting",
+     "aliases": [
+      "힐 세팅"
+     ],
+     "translations": {
+      "ko": "힐 세팅",
+      "en": "heel setting",
+      "vi": "định hình gót",
+      "zh": "后跟定型",
+      "ja": "ヒールセット"
+     }
+    },
+    {
+     "id": "gen_116",
+     "canonical": "steaming",
+     "aliases": [
+      "스팀",
+      "가습"
+     ],
+     "translations": {
+      "ko": "스팀",
+      "en": "steaming",
+      "vi": "hấp hơi",
+      "zh": "蒸湿",
+      "ja": "スチーム"
+     }
+    },
+    {
+     "id": "gen_117",
+     "canonical": "lasting line marking",
+     "aliases": [
+      "라스팅 라인 표시"
+     ],
+     "translations": {
+      "ko": "라스팅 라인 표시",
+      "en": "lasting line marking",
+      "vi": "vẽ đường gò",
+      "zh": "画帮线",
+      "ja": "吊り込み線"
+     }
+    },
+    {
+     "id": "gen_118",
+     "canonical": "primer application",
+     "aliases": [
+      "프라이머 도포"
+     ],
+     "translations": {
+      "ko": "프라이머 도포",
+      "en": "primer application",
+      "vi": "quét chất xử lý",
+      "zh": "刷处理剂",
+      "ja": "プライマー塗布"
+     }
+    },
+    {
+     "id": "gen_119",
+     "canonical": "cement application",
+     "aliases": [
+      "접착제 도포"
+     ],
+     "translations": {
+      "ko": "접착제 도포",
+      "en": "cement application",
+      "vi": "quét keo",
+      "zh": "刷胶",
+      "ja": "接着剤塗布"
+     }
+    },
+    {
+     "id": "gen_120",
+     "canonical": "drying",
+     "aliases": [
+      "건조",
+      "드라이"
+     ],
+     "translations": {
+      "ko": "건조",
+      "en": "drying",
+      "vi": "sấy",
+      "zh": "烘干",
+      "ja": "乾燥"
+     }
+    },
+    {
+     "id": "gen_121",
+     "canonical": "UV treatment",
+     "aliases": [
+      "UV 조사"
+     ],
+     "translations": {
+      "ko": "UV 조사",
+      "en": "UV treatment",
+      "vi": "chiếu UV",
+      "zh": "照UV",
+      "ja": "UV照射"
+     }
+    },
+    {
+     "id": "gen_122",
+     "canonical": "chilling",
+     "aliases": [
+      "냉각",
+      "칠러"
+     ],
+     "translations": {
+      "ko": "냉각",
+      "en": "chilling",
+      "vi": "làm lạnh",
+      "zh": "冷冻定型",
+      "ja": "冷却"
+     }
+    },
+    {
+     "id": "gen_123",
+     "canonical": "delasting",
+     "aliases": [
+      "탈골",
+      "디라스팅"
+     ],
+     "translations": {
+      "ko": "탈골",
+      "en": "delasting",
+      "vi": "tháo phom",
+      "zh": "脱楦",
+      "ja": "ラスト抜き"
+     }
+    },
+    {
+     "id": "gen_124",
+     "canonical": "bond strength",
+     "aliases": [
+      "접착 강도"
+     ],
+     "translations": {
+      "ko": "접착 강도",
+      "en": "bond strength",
+      "vi": "độ bám keo",
+      "zh": "粘着强度",
+      "ja": "接着強度"
+     }
+    },
+    {
+     "id": "gen_125",
+     "canonical": "compound",
+     "aliases": [
+      "컴파운드",
+      "배합"
+     ],
+     "translations": {
+      "ko": "컴파운드",
+      "en": "compound",
+      "vi": "hợp chất cao su",
+      "zh": "配方",
+      "ja": "コンパウンド"
+     }
+    },
+    {
+     "id": "gen_126",
+     "canonical": "shrinkage",
+     "aliases": [
+      "수축"
+     ],
+     "translations": {
+      "ko": "수축",
+      "en": "shrinkage",
+      "vi": "co rút",
+      "zh": "收缩",
+      "ja": "収縮"
+     }
+    },
+    {
+     "id": "gen_127",
+     "canonical": "deflashing",
+     "aliases": [
+      "바리 제거",
+      "trimming"
+     ],
+     "translations": {
+      "ko": "바리 제거",
+      "en": "deflashing",
+      "vi": "cắt ba via",
+      "zh": "修边",
+      "ja": "バリ取り"
+     }
+    },
+    {
+     "id": "gen_128",
+     "canonical": "sidewall",
+     "aliases": [
+      "사이드월"
+     ],
+     "translations": {
+      "ko": "사이드월",
+      "en": "sidewall",
+      "vi": "thành đế",
+      "zh": "侧墙",
+      "ja": "サイドウォール"
+     }
+    },
+    {
+     "id": "gen_129",
+     "canonical": "tread",
+     "aliases": [
+      "아웃솔 홈",
+      "트레드"
+     ],
+     "translations": {
+      "ko": "아웃솔 홈",
+      "en": "tread",
+      "vi": "rãnh đế",
+      "zh": "纹路",
+      "ja": "トレッド"
+     }
+    },
+    {
+     "id": "gen_130",
+     "canonical": "injection phylon",
+     "aliases": [
+      "사출 파일론"
+     ],
+     "translations": {
+      "ko": "IP",
+      "en": "injection phylon",
+      "vi": "IP",
+      "zh": "射出中底",
+      "ja": "IP"
+     }
+    },
+    {
+     "id": "gen_131",
+     "canonical": "compression molded",
+     "aliases": [
+      "CMP",
+      "압축 성형"
+     ],
+     "translations": {
+      "ko": "CMP",
+      "en": "compression molded",
+      "vi": "CMP",
+      "zh": "压缩成型",
+      "ja": "CMP"
+     }
+    },
+    {
+     "id": "gen_132",
+     "canonical": "foaming",
+     "aliases": [
+      "발포"
+     ],
+     "translations": {
+      "ko": "발포",
+      "en": "foaming",
+      "vi": "phát bọt",
+      "zh": "发泡",
+      "ja": "発泡"
+     }
+    },
+    {
+     "id": "gen_133",
+     "canonical": "mold repair",
+     "aliases": [
+      "몰드 수리"
+     ],
+     "translations": {
+      "ko": "몰드 수리",
+      "en": "mold repair",
+      "vi": "sửa khuôn",
+      "zh": "修模",
+      "ja": "金型修理"
+     }
+    },
+    {
+     "id": "gen_134",
+     "canonical": "lacing",
+     "aliases": [
+      "끈 끼우기"
+     ],
+     "translations": {
+      "ko": "끈 끼우기",
+      "en": "lacing",
+      "vi": "xỏ dây",
+      "zh": "穿鞋带",
+      "ja": "ひも通し"
+     }
+    },
+    {
+     "id": "gen_135",
+     "canonical": "stuffing paper",
+     "aliases": [
+      "속지",
+      "종이 충전"
+     ],
+     "translations": {
+      "ko": "속지",
+      "en": "stuffing paper",
+      "vi": "giấy nhét",
+      "zh": "填纸",
+      "ja": "詰め紙"
+     }
+    },
+    {
+     "id": "gen_136",
+     "canonical": "wrapping paper",
+     "aliases": [
+      "포장지"
+     ],
+     "translations": {
+      "ko": "포장지",
+      "en": "wrapping paper",
+      "vi": "giấy gói",
+      "zh": "包装纸",
+      "ja": "包装紙"
+     }
+    },
+    {
+     "id": "gen_137",
+     "canonical": "inner box",
+     "aliases": [
+      "속박스"
+     ],
+     "translations": {
+      "ko": "속박스",
+      "en": "inner box",
+      "vi": "hộp giày",
+      "zh": "内盒",
+      "ja": "内箱"
+     }
+    },
+    {
+     "id": "gen_138",
+     "canonical": "final inspection",
+     "aliases": [
+      "완제품 검사"
+     ],
+     "translations": {
+      "ko": "완제품 검사",
+      "en": "final inspection",
+      "vi": "kiểm tra thành phẩm",
+      "zh": "成品检查",
+      "ja": "完成品検査"
+     }
+    },
+    {
+     "id": "gen_139",
+     "canonical": "100% inspection",
+     "aliases": [
+      "전수검사"
+     ],
+     "translations": {
+      "ko": "전수검사",
+      "en": "100% inspection",
+      "vi": "kiểm 100%",
+      "zh": "全检",
+      "ja": "全数検査"
+     }
+    },
+    {
+     "id": "gen_140",
+     "canonical": "random inspection",
+     "aliases": [
+      "발췌검사"
+     ],
+     "translations": {
+      "ko": "발췌검사",
+      "en": "random inspection",
+      "vi": "kiểm xác suất",
+      "zh": "抽检",
+      "ja": "抜き取り検査"
+     }
+    },
+    {
+     "id": "gen_141",
+     "canonical": "measurement",
+     "aliases": [
+      "측정"
+     ],
+     "translations": {
+      "ko": "측정",
+      "en": "measurement",
+      "vi": "đo",
+      "zh": "测量",
+      "ja": "測定"
+     }
+    },
+    {
+     "id": "gen_142",
+     "canonical": "tolerance",
+     "aliases": [
+      "공차"
+     ],
+     "translations": {
+      "ko": "공차",
+      "en": "tolerance",
+      "vi": "dung sai",
+      "zh": "公差",
+      "ja": "公差"
+     }
+    },
+    {
+     "id": "gen_143",
+     "canonical": "peel test",
+     "aliases": [
+      "접착 테스트",
+      "박리"
+     ],
+     "translations": {
+      "ko": "접착 테스트",
+      "en": "peel test",
+      "vi": "test bóc keo",
+      "zh": "拉力测试",
+      "ja": "剥離試験"
+     }
+    },
+    {
+     "id": "gen_144",
+     "canonical": "flex test",
+     "aliases": [
+      "굴곡 테스트"
+     ],
+     "translations": {
+      "ko": "굴곡 테스트",
+      "en": "flex test",
+      "vi": "test uốn",
+      "zh": "弯折测试",
+      "ja": "屈曲試験"
+     }
+    },
+    {
+     "id": "gen_145",
+     "canonical": "purchase order",
+     "aliases": [
+      "발주"
+     ],
+     "translations": {
+      "ko": "발주",
+      "en": "purchase order",
+      "vi": "đặt hàng",
+      "zh": "下单",
+      "ja": "発注"
+     }
+    },
+    {
+     "id": "gen_146",
+     "canonical": "ETA",
+     "aliases": [
+      "입고 예정일"
+     ],
+     "translations": {
+      "ko": "입고 예정일",
+      "en": "ETA",
+      "vi": "ngày dự kiến nhập",
+      "zh": "预计到料日",
+      "ja": "入荷予定日"
+     }
+    },
+    {
+     "id": "gen_147",
+     "canonical": "material shortage",
+     "aliases": [
+      "자재 부족"
+     ],
+     "translations": {
+      "ko": "자재 부족",
+      "en": "material shortage",
+      "vi": "thiếu nguyên liệu",
+      "zh": "缺料",
+      "ja": "材料不足"
+     }
+    },
+    {
+     "id": "gen_148",
+     "canonical": "FIFO",
+     "aliases": [
+      "선입선출"
+     ],
+     "translations": {
+      "ko": "선입선출",
+      "en": "FIFO",
+      "vi": "nhập trước xuất trước",
+      "zh": "先进先出",
+      "ja": "先入れ先出し"
+     }
+    },
+    {
+     "id": "gen_149",
+     "canonical": "production plan",
+     "aliases": [
+      "생산계획"
+     ],
+     "translations": {
+      "ko": "생산계획",
+      "en": "production plan",
+      "vi": "kế hoạch sản xuất",
+      "zh": "生产计划",
+      "ja": "生産計画"
+     }
+    },
+    {
+     "id": "gen_150",
+     "canonical": "daily output",
+     "aliases": [
+      "일일 생산량"
+     ],
+     "translations": {
+      "ko": "일일 생산량",
+      "en": "daily output",
+      "vi": "sản lượng ngày",
+      "zh": "日产量",
+      "ja": "日産"
+     }
+    },
+    {
+     "id": "gen_151",
+     "canonical": "line balance",
+     "aliases": [
+      "라인 밸런스"
+     ],
+     "translations": {
+      "ko": "라인 밸런스",
+      "en": "line balance",
+      "vi": "cân bằng chuyền",
+      "zh": "线平衡",
+      "ja": "ラインバランス"
+     }
+    },
+    {
+     "id": "gen_152",
+     "canonical": "work order",
+     "aliases": [
+      "작업지시서"
+     ],
+     "translations": {
+      "ko": "작업지시서",
+      "en": "work order",
+      "vi": "lệnh sản xuất",
+      "zh": "生产指令",
+      "ja": "作業指示書"
+     }
+    },
+    {
+     "id": "gen_153",
+     "canonical": "safety",
+     "aliases": [
+      "안전"
+     ],
+     "translations": {
+      "ko": "안전",
+      "en": "safety",
+      "vi": "an toàn",
+      "zh": "安全",
+      "ja": "安全"
+     }
+    },
+    {
+     "id": "gen_154",
+     "canonical": "factory issues",
+     "aliases": [
+      "공장 문제점"
+     ],
+     "translations": {
+      "ko": "공장 문제점",
+      "en": "factory issues",
+      "vi": "vấn đề tại nhà máy",
+      "zh": "工厂问题点",
+      "ja": "工場問題点"
+     }
+    },
+    {
+     "id": "gen_155",
+     "canonical": "issue",
+     "aliases": [
+      "문제점",
+      "원인",
+      "cause"
+     ],
+     "translations": {
+      "ko": "문제점",
+      "en": "issue",
+      "vi": "vấn đề",
+      "zh": "问题点",
+      "ja": "問題点／原因"
+     }
+    },
+    {
+     "id": "gen_156",
+     "canonical": "countermeasure",
+     "aliases": [
+      "대책"
+     ],
+     "translations": {
+      "ko": "대책",
+      "en": "countermeasure",
+      "vi": "biện pháp",
+      "zh": "对策",
+      "ja": "対策"
+     }
+    },
+    {
+     "id": "gen_157",
+     "canonical": "AHQ reply",
+     "aliases": [
+      "AHQ 회신"
+     ],
+     "translations": {
+      "ko": "AHQ 회신",
+      "en": "AHQ reply",
+      "vi": "phản hồi AHQ",
+      "zh": "AHQ回复",
+      "ja": "AHQ回答"
+     }
+    },
+    {
+     "id": "gen_158",
+     "canonical": "decision",
+     "aliases": [
+      "결정사항"
+     ],
+     "translations": {
+      "ko": "결정사항",
+      "en": "decision",
+      "vi": "quyết định",
+      "zh": "决定事项",
+      "ja": "決定事項"
+     }
+    },
+    {
+     "id": "gen_159",
+     "canonical": "proto",
+     "aliases": [
+      "프로토",
+      "시작"
+     ],
+     "translations": {
+      "ko": "프로토",
+      "en": "proto",
+      "vi": "mẫu proto",
+      "zh": "原型样",
+      "ja": "試作"
+     }
+    },
+    {
+     "id": "gen_160",
+     "canonical": "witness",
+     "aliases": [
+      "입회",
+      "attend"
+     ],
+     "translations": {
+      "ko": "입회",
+      "en": "witness",
+      "vi": "chứng kiến",
+      "zh": "跟线确认",
+      "ja": "立会い"
+     }
+    },
+    {
+     "id": "gen_161",
+     "canonical": "grading",
+     "aliases": [
+      "그레이딩"
+     ],
+     "translations": {
+      "ko": "그레이딩",
+      "en": "grading",
+      "vi": "grading",
+      "zh": "放码",
+      "ja": "グレーディング"
+     }
+    },
+    {
+     "id": "gen_162",
+     "canonical": "lasted upper",
+     "aliases": [
+      "성형 갑피",
+      "吊り込み甲"
+     ],
+     "translations": {
+      "ko": "성형 갑피",
+      "en": "lasted upper",
+      "vi": "mũ giày đã gò",
+      "zh": "成型帮面",
+      "ja": "吊り込み甲"
+     }
+    },
+    {
+     "id": "gen_163",
+     "canonical": "last center",
+     "aliases": [
+      "라스트 센터"
+     ],
+     "translations": {
+      "ko": "라스트 센터",
+      "en": "last center",
+      "vi": "tâm phom",
+      "zh": "鞋楦中心",
+      "ja": "ラストセンター"
+     }
+    },
+    {
+     "id": "gen_164",
+     "canonical": "bite line",
+     "aliases": [
+      "접착선",
+      "cement line"
+     ],
+     "translations": {
+      "ko": "접착선",
+      "en": "bite line",
+      "vi": "đường dán",
+      "zh": "贴线",
+      "ja": "貼線"
+     }
+    },
+    {
+     "id": "gen_165",
+     "canonical": "lateral ankle height",
+     "aliases": [
+      "외복사뼈 높이"
+     ],
+     "translations": {
+      "ko": "외복사뼈 높이",
+      "en": "lateral ankle height",
+      "vi": "chiều cao mắt cá ngoài",
+      "zh": "外踝高",
+      "ja": "外踝"
+     }
+    },
+    {
+     "id": "gen_166",
+     "canonical": "medial ankle height",
+     "aliases": [
+      "내복사뼈 높이"
+     ],
+     "translations": {
+      "ko": "내복사뼈 높이",
+      "en": "medial ankle height",
+      "vi": "chiều cao mắt cá trong",
+      "zh": "内踝高",
+      "ja": "内踝"
+     }
+    },
+    {
+     "id": "gen_167",
+     "canonical": "topline",
+     "aliases": [
+      "발목 입구",
+      "履き口",
+      "collar opening"
+     ],
+     "translations": {
+      "ko": "발목 입구",
+      "en": "topline",
+      "vi": "miệng giày",
+      "zh": "鞋口",
+      "ja": "履き口"
+     }
+    },
+    {
+     "id": "gen_168",
+     "canonical": "toe box",
+     "aliases": [
+      "토박스"
+     ],
+     "translations": {
+      "ko": "토박스",
+      "en": "toe box",
+      "vi": "hộp mũi giày",
+      "zh": "鞋头包头",
+      "ja": "Toe Box"
+     }
+    },
+    {
+     "id": "gen_169",
+     "canonical": "vamp",
+     "aliases": [
+      "뱀프"
+     ],
+     "translations": {
+      "ko": "뱀프",
+      "en": "vamp",
+      "vi": "thân giày",
+      "zh": "鞋面前帮",
+      "ja": "Vamp"
+     }
+    },
+    {
+     "id": "gen_170",
+     "canonical": "hem",
+     "aliases": [
+      "밑단",
+      "bottom edge"
+     ],
+     "translations": {
+      "ko": "밑단",
+      "en": "hem",
+      "vi": "gấu",
+      "zh": "下摆",
+      "ja": "裾"
+     }
+    },
+    {
+     "id": "gen_171",
+     "canonical": "ankle sponge",
+     "aliases": [
+      "앵클 스폰지"
+     ],
+     "translations": {
+      "ko": "앵클 스폰지",
+      "en": "ankle sponge",
+      "vi": "mút mắt cá chân",
+      "zh": "踝部海绵",
+      "ja": "Ankle sponge"
+     }
+    },
+    {
+     "id": "gen_172",
+     "canonical": "ankle lining",
+     "aliases": [
+      "앵클 라이닝"
+     ],
+     "translations": {
+      "ko": "앵클 라이닝",
+      "en": "ankle lining",
+      "vi": "lót mắt cá chân",
+      "zh": "踝部里布",
+      "ja": "Ankle Lining"
+     }
+    },
+    {
+     "id": "gen_173",
+     "canonical": "collar lining",
+     "aliases": [
+      "카라 라이닝"
+     ],
+     "translations": {
+      "ko": "카라 라이닝",
+      "en": "collar lining",
+      "vi": "lót cổ giày",
+      "zh": "领口里布",
+      "ja": "Collar Lining"
+     }
+    },
+    {
+     "id": "gen_174",
+     "canonical": "heel back seam",
+     "aliases": [
+      "힐 지봉",
+      "地縫い"
+     ],
+     "translations": {
+      "ko": "힐 지봉",
+      "en": "heel back seam",
+      "vi": "đường khâu gót",
+      "zh": "后跟合缝",
+      "ja": "Heel地縫い"
+     }
+    },
+    {
+     "id": "gen_175",
+     "canonical": "inside",
+     "aliases": [
+      "안쪽",
+      "바깥쪽",
+      "In측",
+      "Out측",
+      "outside"
+     ],
+     "translations": {
+      "ko": "안쪽",
+      "en": "inside",
+      "vi": "phía trong",
+      "zh": "内侧",
+      "ja": "In側／Out側"
+     }
+    },
+    {
+     "id": "gen_176",
+     "canonical": "allowance",
+     "aliases": [
+      "게프",
+      "여유량"
+     ],
+     "translations": {
+      "ko": "게프",
+      "en": "allowance",
+      "vi": "phần nhô ra",
+      "zh": "余量",
+      "ja": "ゲップ"
+     }
+    },
+    {
+     "id": "gen_177",
+     "canonical": "punch a hole",
+     "aliases": [
+      "구멍 뚫기"
+     ],
+     "translations": {
+      "ko": "구멍 뚫기",
+      "en": "punch a hole",
+      "vi": "khoét lỗ",
+      "zh": "打孔",
+      "ja": "穴を付ける"
+     }
+    },
+    {
+     "id": "gen_178",
+     "canonical": "spec dimension",
+     "aliases": [
+      "정규 치수"
+     ],
+     "translations": {
+      "ko": "정규 치수",
+      "en": "spec dimension",
+      "vi": "kích thước chỉ định",
+      "zh": "规定尺寸",
+      "ja": "正規寸法"
+     }
+    },
+    {
+     "id": "gen_179",
+     "canonical": "measured dimension",
+     "aliases": [
+      "체크 치수"
+     ],
+     "translations": {
+      "ko": "체크 치수",
+      "en": "measured dimension",
+      "vi": "kích thước đo được",
+      "zh": "实测尺寸",
+      "ja": "CHK寸法"
+     }
+    },
+    {
+     "id": "gen_180",
+     "canonical": "standard value",
+     "aliases": [
+      "기준값"
+     ],
+     "translations": {
+      "ko": "기준값",
+      "en": "standard value",
+      "vi": "giá trị tiêu chuẩn",
+      "zh": "基准值",
+      "ja": "基準値"
+     }
+    },
+    {
+     "id": "gen_181",
+     "canonical": "eyelet pull strength",
+     "aliases": [
+      "하토메 인장",
+      "아일렛"
+     ],
+     "translations": {
+      "ko": "하토메 인장",
+      "en": "eyelet pull strength",
+      "vi": "kéo lỗ xỏ dây",
+      "zh": "鞋眼拉力",
+      "ja": "ハトメ引張"
+     }
+    },
+    {
+     "id": "gen_182",
+     "canonical": "weight per shoe",
+     "aliases": [
+      "편족 중량"
+     ],
+     "translations": {
+      "ko": "편족 중량",
+      "en": "weight per shoe",
+      "vi": "trọng lượng một chiếc",
+      "zh": "单只重量",
+      "ja": "重量"
+     }
+    },
+    {
+     "id": "gen_183",
+     "canonical": "lace in",
+     "aliases": [
+      "신발끈 안",
+      "out"
+     ],
+     "translations": {
+      "ko": "신발끈 안",
+      "en": "lace in",
+      "vi": "dây giày trong",
+      "zh": "鞋带内",
+      "ja": "SHOELACE IN"
+     }
+    },
+    {
+     "id": "gen_184",
+     "canonical": "sticker sample",
+     "aliases": [
+      "스티커 대상 샘플"
+     ],
+     "translations": {
+      "ko": "스티커 대상 샘플",
+      "en": "sticker sample",
+      "vi": "mẫu dán sticker",
+      "zh": "贴标样品",
+      "ja": "ステッカー用対象サンプル"
+     }
+    },
+    {
+     "id": "gen_185",
+     "canonical": "animal-derived material",
+     "aliases": [
+      "동물성 원료"
+     ],
+     "translations": {
+      "ko": "동물성 원료",
+      "en": "animal-derived material",
+      "vi": "nguyên liệu nguồn gốc động vật",
+      "zh": "动物来源材料",
+      "ja": "動物由来原料"
+     }
+    },
+    {
+     "id": "gen_186",
+     "canonical": "vegan friendly",
+     "aliases": [
+      "비건 프렌들리"
+     ],
+     "translations": {
+      "ko": "비건 프렌들리",
+      "en": "vegan friendly",
+      "vi": "thân thiện với người ăn chay",
+      "zh": "纯素友好",
+      "ja": "Vegan friendly"
+     }
+    },
+    {
+     "id": "gen_187",
+     "canonical": "key control item",
+     "aliases": [
+      "중점 관리 품목"
+     ],
+     "translations": {
+      "ko": "중점 관리 품목",
+      "en": "key control item",
+      "vi": "hạng mục quản lý trọng điểm",
+      "zh": "重点管理项目",
+      "ja": "重点管理アイテム"
+     }
+    },
+    {
+     "id": "gen_188",
+     "canonical": "brand logo consistency",
+     "aliases": [
+      "브랜드 로고 통일"
+     ],
+     "translations": {
+      "ko": "브랜드 로고 통일",
+      "en": "brand logo consistency",
+      "vi": "thống nhất logo thương hiệu",
+      "zh": "品牌标志统一",
+      "ja": "BRAND LOGO統一"
+     }
+    },
+    {
+     "id": "gen_189",
+     "canonical": "one-coat cement",
+     "aliases": [
+      "원샷 접착",
+      "一回糊"
+     ],
+     "translations": {
+      "ko": "원샷 접착",
+      "en": "one-coat cement",
+      "vi": "dán keo một lần",
+      "zh": "一次上胶",
+      "ja": "一回糊"
+     }
+    },
+    {
+     "id": "gen_190",
+     "canonical": "non-marking compound",
+     "aliases": [
+      "논마킹 배합"
+     ],
+     "translations": {
+      "ko": "논마킹 배합",
+      "en": "non-marking compound",
+      "vi": "cao su không để lại vết",
+      "zh": "不留痕配方",
+      "ja": "NON MARKING配合"
+     }
+    },
+    {
+     "id": "gen_191",
+     "canonical": "visible GEL",
+     "aliases": [
+      "비저블 겔"
+     ],
+     "translations": {
+      "ko": "비저블 겔",
+      "en": "visible GEL",
+      "vi": "GEL nhìn thấy",
+      "zh": "可视GEL",
+      "ja": "VISIBLE GEL"
+     }
+    },
+    {
+     "id": "gen_192",
+     "canonical": "color code",
+     "aliases": [
+      "컬러 코드"
+     ],
+     "translations": {
+      "ko": "컬러 코드",
+      "en": "color code",
+      "vi": "mã màu",
+      "zh": "颜色代码",
+      "ja": "Color Code"
+     }
+    },
+    {
+     "id": "gen_193",
+     "canonical": "development number",
+     "aliases": [
+      "개발 품번"
+     ],
+     "translations": {
+      "ko": "개발 품번",
+      "en": "development number",
+      "vi": "mã phát triển",
+      "zh": "开发货号",
+      "ja": "開発品番"
+     }
+    },
+    {
+     "id": "gen_194",
+     "canonical": "1st",
+     "aliases": [
+      "1차",
+      "2차",
+      "3차 샘플",
+      "2nd",
+      "3rd sample"
+     ],
+     "translations": {
+      "ko": "1차",
+      "en": "1st",
+      "vi": "mẫu lần 1",
+      "zh": "第一",
+      "ja": "1ST"
+     }
+    },
+    {
+     "id": "gen_195",
+     "canonical": "pre-production test",
+     "aliases": [
+      "PHT",
+      "생산 전 테스트"
+     ],
+     "translations": {
+      "ko": "PHT",
+      "en": "pre-production test",
+      "vi": "PHT",
+      "zh": "产前测试",
+      "ja": "PHT"
+     }
+    },
+    {
+     "id": "gen_196",
+     "canonical": "will confirm",
+     "aliases": [
+      "확인합니다"
+     ],
+     "translations": {
+      "ko": "확인합니다",
+      "en": "will confirm",
+      "vi": "sẽ kiểm tra lại",
+      "zh": "将进行确认",
+      "ja": "確認します"
+     }
+    },
+    {
+     "id": "gen_197",
+     "canonical": "please review",
+     "aliases": [
+      "검토 부탁드립니다"
+     ],
+     "translations": {
+      "ko": "검토 부탁드립니다",
+      "en": "please review",
+      "vi": "vui lòng xem xét",
+      "zh": "请研讨",
+      "ja": "検討お願いします"
+     }
+    },
+    {
+     "id": "gen_198",
+     "canonical": "will revise and check",
+     "aliases": [
+      "수정하여 확인합니다"
+     ],
+     "translations": {
+      "ko": "수정하여 확인합니다",
+      "en": "will revise and check",
+      "vi": "điều chỉnh rồi kiểm tra lại",
+      "zh": "修正后确认",
+      "ja": "修正して確認します"
+     }
+    },
+    {
+     "id": "gen_199",
+     "canonical": "lasting check sheet",
+     "aliases": [
+      "라스팅 체크 시트"
+     ],
+     "translations": {
+      "ko": "라스팅 체크 시트",
+      "en": "lasting check sheet",
+      "vi": "phiếu kiểm tra lasting",
+      "zh": "成型检查表",
+      "ja": "LASTING CHK SHEET"
+     }
+    },
+    {
+     "id": "gen_200",
+     "canonical": "design guideline",
+     "aliases": [
+      "설계 가이드라인"
+     ],
+     "translations": {
+      "ko": "설계 가이드라인",
+      "en": "design guideline",
+      "vi": "nguyên tắc thiết kế",
+      "zh": "设计指南",
+      "ja": "設計ガイドライン"
+     }
+    },
+    {
+     "id": "gen_201",
+     "canonical": "shape retention",
+     "aliases": [
+      "보형",
+      "라스트 형상 유지"
+     ],
+     "translations": {
+      "ko": "보형",
+      "en": "shape retention",
+      "vi": "giữ form",
+      "zh": "保型",
+      "ja": "保型"
+     }
+    },
+    {
+     "id": "gen_202",
+     "canonical": "foot entry",
+     "aliases": [
+      "발걸림",
+      "발 들어감"
+     ],
+     "translations": {
+      "ko": "발걸림",
+      "en": "foot entry",
+      "vi": "thử chân",
+      "zh": "入脚感",
+      "ja": "足入れ"
+     }
+    },
+    {
+     "id": "gen_203",
+     "canonical": "heel fit",
+     "aliases": [
+      "힐 핏감"
+     ],
+     "translations": {
+      "ko": "힐 핏감",
+      "en": "heel fit",
+      "vi": "cảm giác ôm gót",
+      "zh": "后跟贴合感",
+      "ja": "踵FIT感"
+     }
+    },
+    {
+     "id": "gen_204",
+     "canonical": "upper center distortion",
+     "aliases": [
+      "어퍼 센터 비뚤어짐"
+     ],
+     "translations": {
+      "ko": "어퍼 센터 비뚤어짐",
+      "en": "upper center distortion",
+      "vi": "tâm upper bị lệch",
+      "zh": "帮面中心歪斜",
+      "ja": "UPPERセンター歪み"
+     }
+    },
+    {
+     "id": "gen_205",
+     "canonical": "alignment with sole center",
+     "aliases": [
+      "솔 센터와의 합치"
+     ],
+     "translations": {
+      "ko": "솔 센터와의 합치",
+      "en": "alignment with sole center",
+      "vi": "khớp tâm sole",
+      "zh": "与大底中心对齐",
+      "ja": "SOLEセンターとの合致"
+     }
+    },
+    {
+     "id": "gen_206",
+     "canonical": "reinforcement structure",
+     "aliases": [
+      "보강재 구조·형상"
+     ],
+     "translations": {
+      "ko": "보강재 구조·형상",
+      "en": "reinforcement structure",
+      "vi": "kết cấu",
+      "zh": "补强材结构形状",
+      "ja": "裏材の構造・形状"
+     }
+    },
+    {
+     "id": "gen_207",
+     "canonical": "vamp lining",
+     "aliases": [
+      "뱀프 라이닝"
+     ],
+     "translations": {
+      "ko": "뱀프 라이닝",
+      "en": "vamp lining",
+      "vi": "VAMP LINING",
+      "zh": "前帮里布",
+      "ja": "VAMP LINING"
+     }
+    },
+    {
+     "id": "gen_208",
+     "canonical": "toe spring height",
+     "aliases": [
+      "토 스프링 높이"
+     ],
+     "translations": {
+      "ko": "토 스프링 높이",
+      "en": "toe spring height",
+      "vi": "độ cao mũi đế",
+      "zh": "前翘高度",
+      "ja": "TOE SPRING高さ"
+     }
+    },
+    {
+     "id": "gen_209",
+     "canonical": "rocking",
+     "aliases": [
+      "롤링",
+      "흔들림"
+     ],
+     "translations": {
+      "ko": "롤링",
+      "en": "rocking",
+      "vi": "bập bênh",
+      "zh": "摇摆",
+      "ja": "ローリング"
+     }
+    },
+    {
+     "id": "gen_210",
+     "canonical": "sock lining",
+     "aliases": [
+      "삭 라이닝"
+     ],
+     "translations": {
+      "ko": "삭 라이닝",
+      "en": "sock lining",
+      "vi": "SOCK LINING",
+      "zh": "鞋垫布",
+      "ja": "SOCK LINING"
+     }
+    },
+    {
+     "id": "gen_211",
+     "canonical": "toe reinforcement",
+     "aliases": [
+      "토 보강",
+      "TOE RFMT"
+     ],
+     "translations": {
+      "ko": "토 보강",
+      "en": "toe reinforcement",
+      "vi": "TOE RFMT",
+      "zh": "前帮补强",
+      "ja": "TOE RFMT"
+     }
+    },
+    {
+     "id": "gen_212",
+     "canonical": "RR line",
+     "aliases": [
+      "RR선"
+     ],
+     "translations": {
+      "ko": "RR선",
+      "en": "RR line",
+      "vi": "đường RR",
+      "zh": "RR线",
+      "ja": "RR線"
+     }
+    },
+    {
+     "id": "gen_213",
+     "canonical": "toe box length",
+     "aliases": [
+      "토박스 길이·높이·딱딱함",
+      "height",
+      "hardness"
+     ],
+     "translations": {
+      "ko": "토박스 길이·높이·딱딱함",
+      "en": "toe box length",
+      "vi": "chiều dài",
+      "zh": "包头长度高度硬度",
+      "ja": "TOE BOX長さ・高さ・硬さ"
+     }
+    },
+    {
+     "id": "gen_214",
+     "canonical": "unevenness",
+     "aliases": [
+      "요철"
+     ],
+     "translations": {
+      "ko": "요철",
+      "en": "unevenness",
+      "vi": "lồi lõm",
+      "zh": "凹凸",
+      "ja": "凹凸"
+     }
+    },
+    {
+     "id": "gen_215",
+     "canonical": "tearing when flexed",
+     "aliases": [
+      "굴곡 시 찢어짐"
+     ],
+     "translations": {
+      "ko": "굴곡 시 찢어짐",
+      "en": "tearing when flexed",
+      "vi": "rách khi uốn",
+      "zh": "弯折撕裂",
+      "ja": "屈曲時の破れ"
+     }
+    },
+    {
+     "id": "gen_216",
+     "canonical": "vamp length",
+     "aliases": [
+      "뱀프 길이"
+     ],
+     "translations": {
+      "ko": "뱀프 길이",
+      "en": "vamp length",
+      "vi": "độ dài VAMP",
+      "zh": "前帮长度",
+      "ja": "VAMP長さ"
+     }
+    },
+    {
+     "id": "gen_217",
+     "canonical": "U-throat width",
+     "aliases": [
+      "U-스로트 폭"
+     ],
+     "translations": {
+      "ko": "U-스로트 폭",
+      "en": "U-throat width",
+      "vi": "chiều rộng U-THROAT",
+      "zh": "U口宽度",
+      "ja": "U-THROAT幅"
+     }
+    },
+    {
+     "id": "gen_218",
+     "canonical": "quarter top height",
+     "aliases": [
+      "쿼터 탑 높이"
+     ],
+     "translations": {
+      "ko": "쿼터 탑 높이",
+      "en": "quarter top height",
+      "vi": "chiều cao QUARTER TOP",
+      "zh": "后帮顶高度",
+      "ja": "QTR TOPの高さ"
+     }
+    },
+    {
+     "id": "gen_219",
+     "canonical": "lace holder",
+     "aliases": [
+      "신발끈 홀더",
+      "텅 테이프"
+     ],
+     "translations": {
+      "ko": "신발끈 홀더",
+      "en": "lace holder",
+      "vi": "SHOE LACE HOLDER",
+      "zh": "鞋带扣",
+      "ja": "SHOELACE HOLDER"
+     }
+    },
+    {
+     "id": "gen_220",
+     "canonical": "loop tack stitch",
+     "aliases": [
+      "루프 고정 스티치"
+     ],
+     "translations": {
+      "ko": "루프 고정 스티치",
+      "en": "loop tack stitch",
+      "vi": "khâu cố định LOOP",
+      "zh": "鞋环固定线",
+      "ja": "LOOP留ステッチ"
+     }
+    },
+    {
+     "id": "gen_221",
+     "canonical": "heel curve",
+     "aliases": [
+      "힐 커브 형상"
+     ],
+     "translations": {
+      "ko": "힐 커브 형상",
+      "en": "heel curve",
+      "vi": "hình dạng đường cong gót",
+      "zh": "后跟弧形",
+      "ja": "HEELカーブ形状"
+     }
+    },
+    {
+     "id": "gen_222",
+     "canonical": "topline gapping",
+     "aliases": [
+      "발 입구 벌어짐"
+     ],
+     "translations": {
+      "ko": "발 입구 벌어짐",
+      "en": "topline gapping",
+      "vi": "cổ giày không ôm sát",
+      "zh": "鞋口外翻",
+      "ja": "履き口のワライ"
+     }
+    },
+    {
+     "id": "gen_223",
+     "canonical": "topline length",
+     "aliases": [
+      "발 입구 길이"
+     ],
+     "translations": {
+      "ko": "발 입구 길이",
+      "en": "topline length",
+      "vi": "chiều dài cổ giày",
+      "zh": "鞋口长度",
+      "ja": "履き口長さ"
+     }
+    },
+    {
+     "id": "gen_224",
+     "canonical": "heel top hardness",
+     "aliases": [
+      "힐 탑 딱딱함"
+     ],
+     "translations": {
+      "ko": "힐 탑 딱딱함",
+      "en": "heel top hardness",
+      "vi": "độ cứng HEEL TOP",
+      "zh": "后跟顶硬度",
+      "ja": "HEEL TOP硬さ"
+     }
+    },
+    {
+     "id": "gen_225",
+     "canonical": "ankle sponge thickness",
+     "aliases": [
+      "앵클 스펀지 두께"
+     ],
+     "translations": {
+      "ko": "앵클 스펀지 두께",
+      "en": "ankle sponge thickness",
+      "vi": "độ dày ANKLE SPONGE",
+      "zh": "踝部海绵厚度",
+      "ja": "ANKLE SPONGEの厚み"
+     }
+    },
+    {
+     "id": "gen_226",
+     "canonical": "overlap margin",
+     "aliases": [
+      "겹침 마진"
+     ],
+     "translations": {
+      "ko": "겹침 마진",
+      "en": "overlap margin",
+      "vi": "phần chồng lên",
+      "zh": "重叠余量",
+      "ja": "重なり"
+     }
+    },
+    {
+     "id": "gen_227",
+     "canonical": "chemical sheet",
+     "aliases": [
+      "케미시트",
+      "M재"
+     ],
+     "translations": {
+      "ko": "케미시트",
+      "en": "chemical sheet",
+      "vi": "liệu H",
+      "zh": "热熔港宝片",
+      "ja": "H"
+     }
+    },
+    {
+     "id": "gen_228",
+     "canonical": "tack-down stitch",
+     "aliases": [
+      "오토시 스티치",
+      "고정 재봉"
+     ],
+     "translations": {
+      "ko": "오토시 스티치",
+      "en": "tack-down stitch",
+      "vi": "may dằn",
+      "zh": "落针固定线",
+      "ja": "落としステッチ"
+     }
+    },
+    {
+     "id": "gen_229",
+     "canonical": "upper design",
+     "aliases": [
+      "어퍼 의장"
+     ],
+     "translations": {
+      "ko": "어퍼 의장",
+      "en": "upper design",
+      "vi": "thiết kế upper",
+      "zh": "帮面设计",
+      "ja": "UPPER意匠"
+     }
+    },
+    {
+     "id": "gen_230",
+     "canonical": "clearance",
+     "aliases": [
+      "여유 치수"
+     ],
+     "translations": {
+      "ko": "여유 치수",
+      "en": "clearance",
+      "vi": "khoảng cách an toàn",
+      "zh": "余量尺寸",
+      "ja": "余裕寸法"
+     }
+    },
+    {
+     "id": "gen_231",
+     "canonical": "stripe",
+     "aliases": [
+      "스트라이프"
+     ],
+     "translations": {
+      "ko": "스트라이프",
+      "en": "stripe",
+      "vi": "striper",
+      "zh": "条纹",
+      "ja": "ストライプ"
+     }
+    },
+    {
+     "id": "gen_232",
+     "canonical": "logo position",
+     "aliases": [
+      "로고 위치·크기",
+      "size"
+     ],
+     "translations": {
+      "ko": "로고 위치·크기",
+      "en": "logo position",
+      "vi": "vị trí",
+      "zh": "标志位置大小",
+      "ja": "LOGO位置・大きさ"
+     }
+    },
+    {
+     "id": "gen_233",
+     "canonical": "stitch margin",
+     "aliases": [
+      "재봉 마진",
+      "스티치 폭"
+     ],
+     "translations": {
+      "ko": "재봉 마진",
+      "en": "stitch margin",
+      "vi": "chiều rộng đường may",
+      "zh": "针距边距",
+      "ja": "ステッチ幅"
+     }
+    },
+    {
+     "id": "gen_234",
+     "canonical": "computer stitching machine",
+     "aliases": [
+      "컴퓨터 미싱",
+      "CP 미싱"
+     ],
+     "translations": {
+      "ko": "컴퓨터 미싱",
+      "en": "computer stitching machine",
+      "vi": "máy may vi tính",
+      "zh": "电脑车",
+      "ja": "CPミシン"
+     }
+    },
+    {
+     "id": "gen_235",
+     "canonical": "zigzag cover width",
+     "aliases": [
+      "지그재그 커버 치수"
+     ],
+     "translations": {
+      "ko": "지그재그 커버 치수",
+      "en": "zigzag cover width",
+      "vi": "kích thước ZIG-ZAG cover",
+      "zh": "之字覆盖尺寸",
+      "ja": "ZIG-ZAGカバー寸法"
+     }
+    },
+    {
+     "id": "gen_236",
+     "canonical": "print",
+     "aliases": [
+      "프린트"
+     ],
+     "translations": {
+      "ko": "프린트",
+      "en": "print",
+      "vi": "PRINT",
+      "zh": "印刷",
+      "ja": "PRINT"
+     }
+    },
+    {
+     "id": "gen_237",
+     "canonical": "welding",
+     "aliases": [
+      "웰더"
+     ],
+     "translations": {
+      "ko": "웰더",
+      "en": "welding",
+      "vi": "WELDER",
+      "zh": "高周波压合",
+      "ja": "WELDER"
+     }
+    },
+    {
+     "id": "gen_238",
+     "canonical": "closed seam",
+     "aliases": [
+      "지누이",
+      "쓰마미 재봉"
+     ],
+     "translations": {
+      "ko": "지누이",
+      "en": "closed seam",
+      "vi": "may đấu",
+      "zh": "合缝",
+      "ja": "ツマミ縫い"
+     }
+    },
+    {
+     "id": "gen_239",
+     "canonical": "step",
+     "aliases": [
+      "단차",
+      "unevenness"
+     ],
+     "translations": {
+      "ko": "단차",
+      "en": "step",
+      "vi": "chênh lệch độ cao",
+      "zh": "段差",
+      "ja": "段差"
+     }
+    },
+    {
+     "id": "gen_240",
+     "canonical": "workability",
+     "aliases": [
+      "작업성"
+     ],
+     "translations": {
+      "ko": "작업성",
+      "en": "workability",
+      "vi": "dễ thao tác",
+      "zh": "作业性",
+      "ja": "作業性"
+     }
+    },
+    {
+     "id": "gen_241",
+     "canonical": "cutting welder",
+     "aliases": [
+      "컷팅 웰더"
+     ],
+     "translations": {
+      "ko": "컷팅 웰더",
+      "en": "cutting welder",
+      "vi": "ép cắt",
+      "zh": "切割压合",
+      "ja": "C"
+     }
+    },
+    {
+     "id": "gen_242",
+     "canonical": "vent hole",
+     "aliases": [
+      "통기 구멍"
+     ],
+     "translations": {
+      "ko": "통기 구멍",
+      "en": "vent hole",
+      "vi": "lỗ thông hơi",
+      "zh": "透气孔",
+      "ja": "通気孔"
+     }
+    },
+    {
+     "id": "gen_243",
+     "canonical": "decorative hole",
+     "aliases": [
+      "장식 구멍"
+     ],
+     "translations": {
+      "ko": "장식 구멍",
+      "en": "decorative hole",
+      "vi": "lỗ trang trí",
+      "zh": "装饰孔",
+      "ja": "飾り穴"
+     }
+    },
+    {
+     "id": "gen_244",
+     "canonical": "size label position",
+     "aliases": [
+      "사이즈 라벨 위치"
+     ],
+     "translations": {
+      "ko": "사이즈 라벨 위치",
+      "en": "size label position",
+      "vi": "vị trí SIZE LABEL",
+      "zh": "尺码标位置",
+      "ja": "SIZE LABEL位置"
+     }
+    },
+    {
+     "id": "gen_245",
+     "canonical": "upper shrinkage",
+     "aliases": [
+      "어퍼 수축",
+      "예축 가공",
+      "pre-shrink"
+     ],
+     "translations": {
+      "ko": "어퍼 수축",
+      "en": "upper shrinkage",
+      "vi": "co rút upper",
+      "zh": "帮面缩水",
+      "ja": "UPPERの縮み"
+     }
+    },
+    {
+     "id": "gen_246",
+     "canonical": "jacquard",
+     "aliases": [
+      "자카드",
+      "JQD"
+     ],
+     "translations": {
+      "ko": "자카드",
+      "en": "jacquard",
+      "vi": "JQD",
+      "zh": "提花",
+      "ja": "JQD"
+     }
+    },
+    {
+     "id": "gen_247",
+     "canonical": "GORE",
+     "aliases": [
+      "GORE",
+      "BOA",
+      "방수",
+      "발수",
+      "BOA",
+      "waterproof",
+      "water-repellent"
+     ],
+     "translations": {
+      "ko": "GORE",
+      "en": "GORE",
+      "vi": "GORE",
+      "zh": "GORE",
+      "ja": "GORE、BOA、防水、撥水"
+     }
+    },
+    {
+     "id": "gen_248",
+     "canonical": "substitute material",
+     "aliases": [
+      "대체재"
+     ],
+     "translations": {
+      "ko": "대체재",
+      "en": "substitute material",
+      "vi": "vật liệu thay thế",
+      "zh": "替代材料",
+      "ja": "代替材"
+     }
+    },
+    {
+     "id": "gen_249",
+     "canonical": "lasting allowance",
+     "aliases": [
+      "라스팅 마진 길이·범위",
+      "吊込代"
+     ],
+     "translations": {
+      "ko": "라스팅 마진 길이·범위",
+      "en": "lasting allowance",
+      "vi": "chiều dài",
+      "zh": "绷帮余量",
+      "ja": "吊込代の長さ、範囲"
+     }
+    },
+    {
+     "id": "gen_250",
+     "canonical": "insole shape",
+     "aliases": [
+      "인솔 형상"
+     ],
+     "translations": {
+      "ko": "인솔 형상",
+      "en": "insole shape",
+      "vi": "hình dạng insole",
+      "zh": "中底形状",
+      "ja": "INSOLE形状"
+     }
+    },
+    {
+     "id": "gen_251",
+     "canonical": "overlock match point",
+     "aliases": [
+      "오버로크 맞춤 위치",
+      "메우찌"
+     ],
+     "translations": {
+      "ko": "오버로크 맞춤 위치",
+      "en": "overlock match point",
+      "vi": "vị trí khớp overlock",
+      "zh": "拼接对位",
+      "ja": "オーバーロック合わせ位置"
+     }
+    },
+    {
+     "id": "gen_252",
+     "canonical": "notch mark",
+     "aliases": [
+      "목우치",
+      "노치",
+      "표시"
+     ],
+     "translations": {
+      "ko": "목우치",
+      "en": "notch mark",
+      "vi": "đánh dấu",
+      "zh": "刀口",
+      "ja": "目打ち"
+     }
+    },
+    {
+     "id": "gen_253",
+     "canonical": "eyelet stay lining",
+     "aliases": [
+      "아일렛 스테이 라이닝"
+     ],
+     "translations": {
+      "ko": "아일렛 스테이 라이닝",
+      "en": "eyelet stay lining",
+      "vi": "EYELET STAY LINING",
+      "zh": "鞋眼片里布",
+      "ja": "EYELET STAY LINING"
+     }
+    },
+    {
+     "id": "gen_254",
+     "canonical": "show-through",
+     "aliases": [
+      "비침",
+      "X-RAY"
+     ],
+     "translations": {
+      "ko": "비침",
+      "en": "show-through",
+      "vi": "lộ",
+      "zh": "透影",
+      "ja": "X-RAY"
+     }
+    },
+    {
+     "id": "gen_255",
+     "canonical": "yarn slippage",
+     "aliases": [
+      "실 밀림"
+     ],
+     "translations": {
+      "ko": "실 밀림",
+      "en": "yarn slippage",
+      "vi": "xô chỉ",
+      "zh": "跳线",
+      "ja": "糸ずれ"
+     }
+    },
+    {
+     "id": "gen_256",
+     "canonical": "clamp",
+     "aliases": [
+      "클램프"
+     ],
+     "translations": {
+      "ko": "클램프",
+      "en": "clamp",
+      "vi": "kẹp",
+      "zh": "夹具",
+      "ja": "CLAMP"
+     }
+    },
+    {
+     "id": "gen_257",
+     "canonical": "heating",
+     "aliases": [
+      "열 가하기",
+      "냉각",
+      "cooling"
+     ],
+     "translations": {
+      "ko": "열 가하기",
+      "en": "heating",
+      "vi": "gia nhiệt",
+      "zh": "加热",
+      "ja": "熱掛け／冷却"
+     }
+    },
+    {
+     "id": "gen_258",
+     "canonical": "weaving",
+     "aliases": [
+      "제직"
+     ],
+     "translations": {
+      "ko": "제직",
+      "en": "weaving",
+      "vi": "dệt",
+      "zh": "织造",
+      "ja": "製織"
+     }
+    },
+    {
+     "id": "gen_259",
+     "canonical": "air bubble",
+     "aliases": [
+      "기포"
+     ],
+     "translations": {
+      "ko": "기포",
+      "en": "air bubble",
+      "vi": "bọt khí",
+      "zh": "气泡",
+      "ja": "気泡"
+     }
+    },
+    {
+     "id": "gen_260",
+     "canonical": "body",
+     "aliases": [
+      "탄력",
+      "코시",
+      "stiffness"
+     ],
+     "translations": {
+      "ko": "탄력",
+      "en": "body",
+      "vi": "độ đàn hồi",
+      "zh": "挺度",
+      "ja": "コシ"
+     }
+    },
+    {
+     "id": "gen_261",
+     "canonical": "set back",
+     "aliases": [
+      "빼다",
+      "뒤로 물리다"
+     ],
+     "translations": {
+      "ko": "빼다",
+      "en": "set back",
+      "vi": "lùi vào",
+      "zh": "后退",
+      "ja": "控える"
+     }
+    },
+    {
+     "id": "gen_262",
+     "canonical": "bonding variation",
+     "aliases": [
+      "붙임 편차"
+     ],
+     "translations": {
+      "ko": "붙임 편차",
+      "en": "bonding variation",
+      "vi": "chênh lệch khi dán",
+      "zh": "贴合偏差",
+      "ja": "貼り合わせのバラツキ"
+     }
+    },
+    {
+     "id": "gen_263",
+     "canonical": "eyelet pull test",
+     "aliases": [
+      "구목 강도 시험",
+      "아일렛 인장"
+     ],
+     "translations": {
+      "ko": "구목 강도 시험",
+      "en": "eyelet pull test",
+      "vi": "test kéo lỗ xỏ dây",
+      "zh": "鞋眼拉力试验",
+      "ja": "ハトメ強度試験"
+     }
+    },
+    {
+     "id": "gen_264",
+     "canonical": "failed location",
+     "aliases": [
+      "불합격 위치"
+     ],
+     "translations": {
+      "ko": "불합격 위치",
+      "en": "failed location",
+      "vi": "vị trí không đạt",
+      "zh": "不合格部位",
+      "ja": "不合格箇所"
+     }
+    },
+    {
+     "id": "gen_265",
+     "canonical": "detailed issues",
+     "aliases": [
+      "상세 문제점"
+     ],
+     "translations": {
+      "ko": "상세 문제점",
+      "en": "detailed issues",
+      "vi": "vấn đề chi tiết",
+      "zh": "详细问题点",
+      "ja": "詳細問題点"
+     }
+    },
+    {
+     "id": "gen_266",
+     "canonical": "factory",
+     "aliases": [
+      "공장 담당자",
+      "ASICS 담당자",
+      "ASICS contact"
+     ],
+     "translations": {
+      "ko": "공장 담당자",
+      "en": "factory",
+      "vi": "người phụ trách nhà máy",
+      "zh": "工厂负责人",
+      "ja": "工場担当者／ASICS担当者"
+     }
+    },
+    {
+     "id": "gen_267",
+     "canonical": "factory check date",
+     "aliases": [
+      "공장 CHK일"
+     ],
+     "translations": {
+      "ko": "공장 CHK일",
+      "en": "factory check date",
+      "vi": "ngày nhà máy kiểm tra",
+      "zh": "工厂检查日",
+      "ja": "工場CHK日"
+     }
+    },
+    {
+     "id": "gen_268",
+     "canonical": "full strobel",
+     "aliases": [
+      "풀 스트로벨"
+     ],
+     "translations": {
+      "ko": "풀 스트로벨",
+      "en": "full strobel",
+      "vi": "FULL STROBEL",
+      "zh": "全斯特罗贝尔",
+      "ja": "FULL STROBEL"
+     }
+    },
+    {
+     "id": "gen_269",
+     "canonical": "night shift",
+     "aliases": [
+      "야간 근무",
+      "야간조"
+     ],
+     "translations": {
+      "ko": "야간 근무",
+      "en": "night shift",
+      "vi": "ca đêm",
+      "zh": "夜班",
+      "ja": "夜勤"
+     }
+    },
+    {
+     "id": "gen_270",
+     "canonical": "finish work",
+     "aliases": [
+      "퇴근",
+      "clock off"
+     ],
+     "translations": {
+      "ko": "퇴근",
+      "en": "finish work",
+      "vi": "tan ca",
+      "zh": "下班",
+      "ja": "退勤"
+     }
+    },
+    {
+     "id": "gen_271",
+     "canonical": "overtime",
+     "aliases": [
+      "잔업",
+      "야근"
+     ],
+     "translations": {
+      "ko": "잔업",
+      "en": "overtime",
+      "vi": "tăng ca",
+      "zh": "加班",
+      "ja": "残業"
+     }
+    },
+    {
+     "id": "gen_272",
+     "canonical": "overtime pay",
+     "aliases": [
+      "잔업 수당"
+     ],
+     "translations": {
+      "ko": "잔업 수당",
+      "en": "overtime pay",
+      "vi": "lương tăng ca",
+      "zh": "加班费",
+      "ja": "残業手当"
+     }
+    },
+    {
+     "id": "gen_273",
+     "canonical": "piece-rate pay",
+     "aliases": [
+      "개수 임금",
+      "성과급"
+     ],
+     "translations": {
+      "ko": "개수 임금",
+      "en": "piece-rate pay",
+      "vi": "lương tính theo sản phẩm",
+      "zh": "计件工资",
+      "ja": "出来高払い"
+     }
+    },
+    {
+     "id": "gen_274",
+     "canonical": "clock in",
+     "aliases": [
+      "출퇴근 카드 찍기",
+      "punch the card"
+     ],
+     "translations": {
+      "ko": "출퇴근 카드 찍기",
+      "en": "clock in",
+      "vi": "quẹt thẻ",
+      "zh": "打卡",
+      "ja": "タイムカードを押す"
+     }
+    },
+    {
+     "id": "gen_275",
+     "canonical": "late",
+     "aliases": [
+      "지각"
+     ],
+     "translations": {
+      "ko": "지각",
+      "en": "late",
+      "vi": "đi trễ",
+      "zh": "迟到",
+      "ja": "遅刻"
+     }
+    },
+    {
+     "id": "gen_276",
+     "canonical": "factory rules",
+     "aliases": [
+      "공장 규율"
+     ],
+     "translations": {
+      "ko": "공장 규율",
+      "en": "factory rules",
+      "vi": "kỷ luật nhà máy",
+      "zh": "工厂纪律",
+      "ja": "工場規律"
+     }
+    },
+    {
+     "id": "gen_277",
+     "canonical": "year-end bonus",
+     "aliases": [
+      "연말 보너스",
+      "설 보너스"
+     ],
+     "translations": {
+      "ko": "연말 보너스",
+      "en": "year-end bonus",
+      "vi": "thưởng Tết",
+      "zh": "年终奖",
+      "ja": "年末賞与"
+     }
+    },
+    {
+     "id": "gen_278",
+     "canonical": "factory manager",
+     "aliases": [
+      "공장장"
+     ],
+     "translations": {
+      "ko": "공장장",
+      "en": "factory manager",
+      "vi": "xưởng trưởng",
+      "zh": "厂长",
+      "ja": "工場長"
+     }
+    },
+    {
+     "id": "gen_279",
+     "canonical": "workshop",
+     "aliases": [
+      "작업장",
+      "생산 현장",
+      "shop floor"
+     ],
+     "translations": {
+      "ko": "작업장",
+      "en": "workshop",
+      "vi": "phân xưởng",
+      "zh": "车间",
+      "ja": "作業場"
+     }
+    },
+    {
+     "id": "gen_280",
+     "canonical": "be careful",
+     "aliases": [
+      "안전 주의",
+      "safety first"
+     ],
+     "translations": {
+      "ko": "안전 주의",
+      "en": "be careful",
+      "vi": "chú ý an toàn",
+      "zh": "注意安全",
+      "ja": "安全注意"
+     }
+    },
+    {
+     "id": "gen_281",
+     "canonical": "electric shock",
+     "aliases": [
+      "감전"
+     ],
+     "translations": {
+      "ko": "감전",
+      "en": "electric shock",
+      "vi": "điện giật",
+      "zh": "触电",
+      "ja": "感電"
+     }
+    },
+    {
+     "id": "gen_282",
+     "canonical": "circuit breaker",
+     "aliases": [
+      "차단기",
+      "두꺼비집"
+     ],
+     "translations": {
+      "ko": "차단기",
+      "en": "circuit breaker",
+      "vi": "cầu dao",
+      "zh": "电闸",
+      "ja": "ブレーカー"
+     }
+    },
+    {
+     "id": "gen_283",
+     "canonical": "raw materials",
+     "aliases": [
+      "원자재"
+     ],
+     "translations": {
+      "ko": "원자재",
+      "en": "raw materials",
+      "vi": "nguyên vật liệu",
+      "zh": "原材料",
+      "ja": "原材料"
+     }
+    },
+    {
+     "id": "gen_284",
+     "canonical": "machine oil",
+     "aliases": [
+      "기계 오일"
+     ],
+     "translations": {
+      "ko": "기계 오일",
+      "en": "machine oil",
+      "vi": "dầu máy",
+      "zh": "机油",
+      "ja": "機械油"
+     }
+    },
+    {
+     "id": "gen_285",
+     "canonical": "maintenance",
+     "aliases": [
+      "설비 정비",
+      "보전"
+     ],
+     "translations": {
+      "ko": "설비 정비",
+      "en": "maintenance",
+      "vi": "bảo dưỡng",
+      "zh": "保养",
+      "ja": "メンテナンス"
+     }
+    },
+    {
+     "id": "gen_286",
+     "canonical": "wrench",
+     "aliases": [
+      "스패너",
+      "렌치",
+      "spanner"
+     ],
+     "translations": {
+      "ko": "스패너",
+      "en": "wrench",
+      "vi": "cờ lê",
+      "zh": "扳手",
+      "ja": "スパナ"
+     }
+    },
+    {
+     "id": "gen_287",
+     "canonical": "screwdriver",
+     "aliases": [
+      "드라이버"
+     ],
+     "translations": {
+      "ko": "드라이버",
+      "en": "screwdriver",
+      "vi": "tua vít",
+      "zh": "螺丝刀",
+      "ja": "ドライバー"
+     }
+    },
+    {
+     "id": "gen_288",
+     "canonical": "outsole tread pattern",
+     "aliases": [
+      "밑창 패턴",
+      "아웃솔 문양"
+     ],
+     "translations": {
+      "ko": "밑창 패턴",
+      "en": "outsole tread pattern",
+      "vi": "hoa văn đế giày",
+      "zh": "鞋底纹",
+      "ja": "ソールパターン"
+     }
+    },
+    {
+     "id": "gen_289",
+     "canonical": "suede",
+     "aliases": [
+      "스웨이드"
+     ],
+     "translations": {
+      "ko": "스웨이드",
+      "en": "suede",
+      "vi": "da lộn",
+      "zh": "反绒皮",
+      "ja": "スエード"
+     }
+    },
+    {
+     "id": "gen_290",
+     "canonical": "artificial leather",
+     "aliases": [
+      "인조가죽"
+     ],
+     "translations": {
+      "ko": "인조가죽",
+      "en": "artificial leather",
+      "vi": "da nhân tạo",
+      "zh": "人造革",
+      "ja": "人工皮革"
+     }
+    },
+    {
+     "id": "gen_291",
+     "canonical": "safety helmet",
+     "aliases": [
+      "안전모"
+     ],
+     "translations": {
+      "ko": "안전모",
+      "en": "safety helmet",
+      "vi": "mũ bảo hộ",
+      "zh": "安全帽",
+      "ja": "ヘルメット"
+     }
+    },
+    {
+     "id": "gen_292",
+     "canonical": "safety goggles",
+     "aliases": [
+      "보호안경"
+     ],
+     "translations": {
+      "ko": "보호안경",
+      "en": "safety goggles",
+      "vi": "kính bảo hộ",
+      "zh": "护目镜",
+      "ja": "保護メガネ"
+     }
+    },
+    {
+     "id": "gen_293",
+     "canonical": "work gloves",
+     "aliases": [
+      "작업 장갑"
+     ],
+     "translations": {
+      "ko": "작업 장갑",
+      "en": "work gloves",
+      "vi": "găng tay",
+      "zh": "手套",
+      "ja": "作業手袋"
+     }
+    },
+    {
+     "id": "gen_294",
+     "canonical": "earplugs",
+     "aliases": [
+      "귀마개"
+     ],
+     "translations": {
+      "ko": "귀마개",
+      "en": "earplugs",
+      "vi": "nút bịt tai",
+      "zh": "耳塞",
+      "ja": "耳栓"
+     }
+    },
+    {
+     "id": "gen_295",
+     "canonical": "safety shoes",
+     "aliases": [
+      "안전화"
+     ],
+     "translations": {
+      "ko": "안전화",
+      "en": "safety shoes",
+      "vi": "giày bảo hộ",
+      "zh": "劳保鞋",
+      "ja": "安全靴"
+     }
+    },
+    {
+     "id": "gen_296",
+     "canonical": "static electricity",
+     "aliases": [
+      "정전기"
+     ],
+     "translations": {
+      "ko": "정전기",
+      "en": "static electricity",
+      "vi": "tĩnh điện",
+      "zh": "静电",
+      "ja": "静電気"
+     }
+    },
+    {
+     "id": "gen_297",
+     "canonical": "fire extinguisher",
+     "aliases": [
+      "소화기"
+     ],
+     "translations": {
+      "ko": "소화기",
+      "en": "fire extinguisher",
+      "vi": "bình chữa cháy",
+      "zh": "灭火器",
+      "ja": "消火器"
+     }
+    },
+    {
+     "id": "gen_298",
+     "canonical": "machine breakdown",
+     "aliases": [
+      "기계 고장"
+     ],
+     "translations": {
+      "ko": "기계 고장",
+      "en": "machine breakdown",
+      "vi": "máy bị hỏng",
+      "zh": "机器故障",
+      "ja": "機械故障"
+     }
+    },
+    {
+     "id": "gen_299",
+     "canonical": "parts",
+     "aliases": [
+      "부품",
+      "spare parts"
+     ],
+     "translations": {
+      "ko": "부품",
+      "en": "parts",
+      "vi": "linh kiện",
+      "zh": "零件",
+      "ja": "部品"
+     }
+    },
+    {
+     "id": "gen_300",
+     "canonical": "lubrication",
+     "aliases": [
+      "기름칠",
+      "주유",
+      "oiling"
+     ],
+     "translations": {
+      "ko": "기름칠",
+      "en": "lubrication",
+      "vi": "tra dầu",
+      "zh": "加润滑油",
+      "ja": "注油"
+     }
+    },
+    {
+     "id": "gen_301",
+     "canonical": "stop the line",
+     "aliases": [
+      "라인 정지"
+     ],
+     "translations": {
+      "ko": "라인 정지",
+      "en": "stop the line",
+      "vi": "dừng chuyền",
+      "zh": "停线",
+      "ja": "ライン停止"
+     }
+    },
+    {
+     "id": "gen_302",
+     "canonical": "yield rate",
+     "aliases": [
+      "수율"
+     ],
+     "translations": {
+      "ko": "수율",
+      "en": "yield rate",
+      "vi": "tỷ lệ đạt",
+      "zh": "良品率",
+      "ja": "歩留まり"
+     }
+    },
+    {
+     "id": "gen_303",
+     "canonical": "forklift",
+     "aliases": [
+      "지게차"
+     ],
+     "translations": {
+      "ko": "지게차",
+      "en": "forklift",
+      "vi": "xe nâng",
+      "zh": "叉车",
+      "ja": "フォークリフト"
+     }
+    },
+    {
+     "id": "gen_304",
+     "canonical": "thread snips",
+     "aliases": [
+      "쪽가위"
+     ],
+     "translations": {
+      "ko": "쪽가위",
+      "en": "thread snips",
+      "vi": "kéo bấm chỉ",
+      "zh": "纱剪",
+      "ja": "糸切りばさみ"
+     }
+    },
+    {
+     "id": "gen_305",
+     "canonical": "cutting press",
+     "aliases": [
+      "재단기"
+     ],
+     "translations": {
+      "ko": "재단기",
+      "en": "cutting press",
+      "vi": "máy chặt",
+      "zh": "裁断机",
+      "ja": "裁断機"
+     }
+    },
+    {
+     "id": "gen_306",
+     "canonical": "overlay",
+     "aliases": [
+      "오버레이",
+      "덧댐 조각"
+     ],
+     "translations": {
+      "ko": "오버레이",
+      "en": "overlay",
+      "vi": "chi tiết đắp",
+      "zh": "贴片",
+      "ja": "オーバーレイ"
+     }
+    },
+    {
+     "id": "gen_307",
+     "canonical": "eyestay",
+     "aliases": [
+      "아일렛 스테이",
+      "아이스테이"
+     ],
+     "translations": {
+      "ko": "아일렛 스테이",
+      "en": "eyestay",
+      "vi": "nẹp lỗ xỏ dây",
+      "zh": "鞋眼片",
+      "ja": "アイステイ"
+     }
+    },
+    {
+     "id": "gen_308",
+     "canonical": "elastic band",
+     "aliases": [
+      "고무줄",
+      "고무 밴드"
+     ],
+     "translations": {
+      "ko": "고무줄",
+      "en": "elastic band",
+      "vi": "dây chun",
+      "zh": "松紧带",
+      "ja": "ゴムバンド"
+     }
+    },
+    {
+     "id": "gen_309",
+     "canonical": "foxing tape",
+     "aliases": [
+      "폭싱 테이프",
+      "고무 띠"
+     ],
+     "translations": {
+      "ko": "폭싱 테이프",
+      "en": "foxing tape",
+      "vi": "viền cao su",
+      "zh": "围条",
+      "ja": "フォクシングテープ"
+     }
+    },
+    {
+     "id": "gen_310",
+     "canonical": "cupsole",
+     "aliases": [
+      "컵솔"
+     ],
+     "translations": {
+      "ko": "컵솔",
+      "en": "cupsole",
+      "vi": "đế cup",
+      "zh": "杯底",
+      "ja": "カップソール"
+     }
+    },
+    {
+     "id": "gen_311",
+     "canonical": "parting line",
+     "aliases": [
+      "파팅 라인",
+      "금형 분할선"
+     ],
+     "translations": {
+      "ko": "파팅 라인",
+      "en": "parting line",
+      "vi": "đường phân khuôn",
+      "zh": "分模线",
+      "ja": "パーティングライン"
+     }
+    },
+    {
+     "id": "gen_312",
+     "canonical": "carbon plate",
+     "aliases": [
+      "카본 플레이트"
+     ],
+     "translations": {
+      "ko": "카본 플레이트",
+      "en": "carbon plate",
+      "vi": "tấm carbon",
+      "zh": "碳板",
+      "ja": "カーボンプレート"
+     }
+    },
+    {
+     "id": "gen_313",
+     "canonical": "forefoot",
+     "aliases": [
+      "전족부",
+      "앞발 부위"
+     ],
+     "translations": {
+      "ko": "전족부",
+      "en": "forefoot",
+      "vi": "phần trước bàn chân",
+      "zh": "前掌",
+      "ja": "前足部"
+     }
+    },
+    {
+     "id": "gen_314",
+     "canonical": "heel drop",
+     "aliases": [
+      "힐 드롭",
+      "앞뒤 높이차"
+     ],
+     "translations": {
+      "ko": "힐 드롭",
+      "en": "heel drop",
+      "vi": "độ chênh gót mũi",
+      "zh": "前后掌落差",
+      "ja": "ドロップ"
+     }
+    },
+    {
+     "id": "gen_315",
+     "canonical": "single",
+     "aliases": [
+      "단침",
+      "쌍침",
+      "double needle stitch"
+     ],
+     "translations": {
+      "ko": "단침",
+      "en": "single",
+      "vi": "may 1 kim",
+      "zh": "单针",
+      "ja": "一本針／二本針"
+     }
+    },
+    {
+     "id": "gen_316",
+     "canonical": "skipped stitch",
+     "aliases": [
+      "땀뜀",
+      "스킵"
+     ],
+     "translations": {
+      "ko": "땀뜀",
+      "en": "skipped stitch",
+      "vi": "bỏ mũi",
+      "zh": "跳针",
+      "ja": "目飛び"
+     }
+    },
+    {
+     "id": "gen_317",
+     "canonical": "needle detector",
+     "aliases": [
+      "검침기"
+     ],
+     "translations": {
+      "ko": "검침기",
+      "en": "needle detector",
+      "vi": "máy rà kim",
+      "zh": "验针机",
+      "ja": "検針機"
+     }
+    },
+    {
+     "id": "gen_318",
+     "canonical": "PVC leather",
+     "aliases": [
+      "PVC 가죽"
+     ],
+     "translations": {
+      "ko": "PVC 가죽",
+      "en": "PVC leather",
+      "vi": "da PVC",
+      "zh": "PVC革",
+      "ja": "PVCレザー"
+     }
+    },
+    {
+     "id": "gen_319",
+     "canonical": "plasticizer",
+     "aliases": [
+      "가소제"
+     ],
+     "translations": {
+      "ko": "가소제",
+      "en": "plasticizer",
+      "vi": "chất hóa dẻo",
+      "zh": "增塑剂",
+      "ja": "可塑剤"
+     }
+    },
+    {
+     "id": "gen_320",
+     "canonical": "solvent",
+     "aliases": [
+      "용제",
+      "솔벤트"
+     ],
+     "translations": {
+      "ko": "용제",
+      "en": "solvent",
+      "vi": "dung môi",
+      "zh": "溶剂",
+      "ja": "溶剤"
+     }
+    },
+    {
+     "id": "gen_321",
+     "canonical": "glossy",
+     "aliases": [
+      "유광",
+      "무광",
+      "matte"
+     ],
+     "translations": {
+      "ko": "유광",
+      "en": "glossy",
+      "vi": "bóng",
+      "zh": "亮面",
+      "ja": "艶あり／艶消し"
+     }
+    },
+    {
+     "id": "gen_322",
+     "canonical": "tensile strength",
+     "aliases": [
+      "인장 강도"
+     ],
+     "translations": {
+      "ko": "인장 강도",
+      "en": "tensile strength",
+      "vi": "độ bền kéo",
+      "zh": "抗拉强度",
+      "ja": "引張強度"
+     }
+    },
+    {
+     "id": "gen_323",
+     "canonical": "breathability",
+     "aliases": [
+      "통기성"
+     ],
+     "translations": {
+      "ko": "통기성",
+      "en": "breathability",
+      "vi": "độ thoáng khí",
+      "zh": "透气性",
+      "ja": "通気性"
+     }
+    },
+    {
+     "id": "gen_324",
+     "canonical": "grain pattern",
+     "aliases": [
+      "가죽 무늬"
+     ],
+     "translations": {
+      "ko": "가죽 무늬",
+      "en": "grain pattern",
+      "vi": "vân da",
+      "zh": "皮纹",
+      "ja": "シボ"
+     }
+    },
+    {
+     "id": "gen_325",
+     "canonical": "tanning",
+     "aliases": [
+      "무두질"
+     ],
+     "translations": {
+      "ko": "무두질",
+      "en": "tanning",
+      "vi": "thuộc da",
+      "zh": "鞣制",
+      "ja": "なめし"
+     }
+    },
+    {
+     "id": "gen_326",
+     "canonical": "chrome tanning",
+     "aliases": [
+      "크롬 무두질"
+     ],
+     "translations": {
+      "ko": "크롬 무두질",
+      "en": "chrome tanning",
+      "vi": "thuộc da crom",
+      "zh": "铬鞣",
+      "ja": "クロムなめし"
+     }
+    },
+    {
+     "id": "gen_327",
+     "canonical": "vegetable tanning",
+     "aliases": [
+      "식물성 무두질",
+      "베지터블"
+     ],
+     "translations": {
+      "ko": "식물성 무두질",
+      "en": "vegetable tanning",
+      "vi": "thuộc da thực vật",
+      "zh": "植鞣",
+      "ja": "タンニンなめし"
+     }
+    },
+    {
+     "id": "gen_328",
+     "canonical": "grain side",
+     "aliases": [
+      "은면",
+      "육면",
+      "가죽 겉면",
+      "안쪽면",
+      "flesh side"
+     ],
+     "translations": {
+      "ko": "은면",
+      "en": "grain side",
+      "vi": "mặt cật",
+      "zh": "粒面",
+      "ja": "銀面／床面"
+     }
+    },
+    {
+     "id": "gen_329",
+     "canonical": "nubuck",
+     "aliases": [
+      "누벅"
+     ],
+     "translations": {
+      "ko": "누벅",
+      "en": "nubuck",
+      "vi": "da nubuck",
+      "zh": "磨砂革",
+      "ja": "ヌバック"
+     }
+    },
+    {
+     "id": "gen_330",
+     "canonical": "pigskin",
+     "aliases": [
+      "돼지가죽",
+      "돈피"
+     ],
+     "translations": {
+      "ko": "돼지가죽",
+      "en": "pigskin",
+      "vi": "da heo",
+      "zh": "猪皮",
+      "ja": "豚革"
+     }
+    },
+    {
+     "id": "gen_331",
+     "canonical": "rubber mixing",
+     "aliases": [
+      "혼련",
+      "고무 믹싱"
+     ],
+     "translations": {
+      "ko": "혼련",
+      "en": "rubber mixing",
+      "vi": "luyện cao su",
+      "zh": "炼胶",
+      "ja": "混練"
+     }
+    },
+    {
+     "id": "gen_332",
+     "canonical": "open mixing mill",
+     "aliases": [
+      "오픈 롤",
+      "롤 밀"
+     ],
+     "translations": {
+      "ko": "오픈 롤",
+      "en": "open mixing mill",
+      "vi": "máy cán",
+      "zh": "开炼机",
+      "ja": "オープンロール"
+     }
+    },
+    {
+     "id": "gen_333",
+     "canonical": "outsole washing",
+     "aliases": [
+      "아웃솔 수세",
+      "물 세척"
+     ],
+     "translations": {
+      "ko": "아웃솔 수세",
+      "en": "outsole washing",
+      "vi": "rửa đế",
+      "zh": "大底水洗",
+      "ja": "ソール水洗い"
+     }
+    },
+    {
+     "id": "gen_334",
+     "canonical": "mold mounting",
+     "aliases": [
+      "금형 장착",
+      "금형 올리기"
+     ],
+     "translations": {
+      "ko": "금형 장착",
+      "en": "mold mounting",
+      "vi": "lên khuôn",
+      "zh": "上模",
+      "ja": "金型取付け"
+     }
+    },
+    {
+     "id": "gen_335",
+     "canonical": "trial pressing",
+     "aliases": [
+      "시험 프레스",
+      "시압"
+     ],
+     "translations": {
+      "ko": "시험 프레스",
+      "en": "trial pressing",
+      "vi": "ép thử",
+      "zh": "试压",
+      "ja": "試しプレス"
+     }
+    },
+    {
+     "id": "gen_336",
+     "canonical": "cold pressing",
+     "aliases": [
+      "냉압",
+      "콜드 프레스"
+     ],
+     "translations": {
+      "ko": "냉압",
+      "en": "cold pressing",
+      "vi": "ép lạnh",
+      "zh": "冷压",
+      "ja": "コールドプレス"
+     }
+    },
+    {
+     "id": "gen_337",
+     "canonical": "color mixing",
+     "aliases": [
+      "조색",
+      "색 맞추기"
+     ],
+     "translations": {
+      "ko": "조색",
+      "en": "color mixing",
+      "vi": "pha màu",
+      "zh": "调色",
+      "ja": "調色"
+     }
+    },
+    {
+     "id": "gen_338",
+     "canonical": "material issuing",
+     "aliases": [
+      "자재 불출",
+      "발료"
+     ],
+     "translations": {
+      "ko": "자재 불출",
+      "en": "material issuing",
+      "vi": "phát liệu",
+      "zh": "发料",
+      "ja": "払い出し"
+     }
+    },
+    {
+     "id": "gen_339",
+     "canonical": "insole insertion",
+     "aliases": [
+      "인솔 넣기"
+     ],
+     "translations": {
+      "ko": "인솔 넣기",
+      "en": "insole insertion",
+      "vi": "đặt lót giày",
+      "zh": "放鞋垫",
+      "ja": "中敷き入れ"
+     }
+    },
+    {
+     "id": "gen_340",
+     "canonical": "die punching",
+     "aliases": [
+      "타발",
+      "펀칭"
+     ],
+     "translations": {
+      "ko": "타발",
+      "en": "die punching",
+      "vi": "dập",
+      "zh": "冲裁",
+      "ja": "打ち抜き"
+     }
+    },
+    {
+     "id": "gen_341",
+     "canonical": "pre-shipment inspection",
+     "aliases": [
+      "출하 검사",
+      "최종 검사",
+      "final inspection"
+     ],
+     "translations": {
+      "ko": "출하 검사",
+      "en": "pre-shipment inspection",
+      "vi": "kiểm xuất",
+      "zh": "出货检验",
+      "ja": "出荷前検査"
+     }
+    },
+    {
+     "id": "gen_342",
+     "canonical": "inline inspection",
+     "aliases": [
+      "인라인 검사",
+      "공정 검사"
+     ],
+     "translations": {
+      "ko": "인라인 검사",
+      "en": "inline inspection",
+      "vi": "kiểm inline",
+      "zh": "制程检验",
+      "ja": "工程内検査"
+     }
+    },
+    {
+     "id": "gen_343",
+     "canonical": "inspection booking",
+     "aliases": [
+      "검사 신청",
+      "검품 부킹"
+     ],
+     "translations": {
+      "ko": "검사 신청",
+      "en": "inspection booking",
+      "vi": "book kiểm",
+      "zh": "预约验货",
+      "ja": "検品予約"
+     }
+    },
+    {
+     "id": "gen_344",
+     "canonical": "critical",
+     "aliases": [
+      "치명",
+      "경결점",
+      "major",
+      "minor defect"
+     ],
+     "translations": {
+      "ko": "치명",
+      "en": "critical",
+      "vi": "lỗi đặc biệt nghiêm trọng",
+      "zh": "致命",
+      "ja": "致命欠点"
+     }
+    },
+    {
+     "id": "gen_345",
+     "canonical": "cosmetic defect",
+     "aliases": [
+      "외관 불량"
+     ],
+     "translations": {
+      "ko": "외관 불량",
+      "en": "cosmetic defect",
+      "vi": "lỗi ngoại quan",
+      "zh": "外观不良",
+      "ja": "外観不良"
+     }
+    },
+    {
+     "id": "gen_346",
+     "canonical": "excess glue",
+     "aliases": [
+      "본드 넘침",
+      "본드 자국",
+      "glue mark"
+     ],
+     "translations": {
+      "ko": "본드 넘침",
+      "en": "excess glue",
+      "vi": "lem keo",
+      "zh": "溢胶",
+      "ja": "接着剤のはみ出し"
+     }
+    },
+    {
+     "id": "gen_347",
+     "canonical": "sealed sample",
+     "aliases": [
+      "봉인 샘플",
+      "실링 샘플",
+      "lock sample"
+     ],
+     "translations": {
+      "ko": "봉인 샘플",
+      "en": "sealed sample",
+      "vi": "mẫu niêm phong",
+      "zh": "封样",
+      "ja": "封印見本"
+     }
+    },
+    {
+     "id": "gen_348",
+     "canonical": "color fastness",
+     "aliases": [
+      "색 견뢰도",
+      "염색 견뢰도"
+     ],
+     "translations": {
+      "ko": "색 견뢰도",
+      "en": "color fastness",
+      "vi": "độ bền màu",
+      "zh": "色牢度",
+      "ja": "染色堅ろう度"
+     }
+    },
+    {
+     "id": "gen_349",
+     "canonical": "tear strength",
+     "aliases": [
+      "인열 강도",
+      "찢김 강도"
+     ],
+     "translations": {
+      "ko": "인열 강도",
+      "en": "tear strength",
+      "vi": "độ bền xé",
+      "zh": "撕裂强度",
+      "ja": "引裂強度"
+     }
+    },
+    {
+     "id": "gen_350",
+     "canonical": "abrasion resistance",
+     "aliases": [
+      "내마모성"
+     ],
+     "translations": {
+      "ko": "내마모성",
+      "en": "abrasion resistance",
+      "vi": "độ chịu mài mòn",
+      "zh": "耐磨性",
+      "ja": "耐摩耗性"
+     }
+    },
+    {
+     "id": "gen_351",
+     "canonical": "hydrolysis",
+     "aliases": [
+      "가수분해"
+     ],
+     "translations": {
+      "ko": "가수분해",
+      "en": "hydrolysis",
+      "vi": "thủy phân",
+      "zh": "水解",
+      "ja": "加水分解"
+     }
+    },
+    {
+     "id": "gen_352",
+     "canonical": "anti-mold patch",
+     "aliases": [
+      "곰팡이 방지 패치",
+      "방미 패치"
+     ],
+     "translations": {
+      "ko": "곰팡이 방지 패치",
+      "en": "anti-mold patch",
+      "vi": "miếng dán chống mốc",
+      "zh": "防霉片",
+      "ja": "防カビシート"
+     }
+    },
+    {
+     "id": "gen_353",
+     "canonical": "silica gel",
+     "aliases": [
+      "실리카겔",
+      "방습제"
+     ],
+     "translations": {
+      "ko": "실리카겔",
+      "en": "silica gel",
+      "vi": "gói chống ẩm",
+      "zh": "干燥剂",
+      "ja": "シリカゲル"
+     }
+    },
+    {
+     "id": "gen_354",
+     "canonical": "carton sticker",
+     "aliases": [
+      "카톤 스티커"
+     ],
+     "translations": {
+      "ko": "카톤 스티커",
+      "en": "carton sticker",
+      "vi": "tem thùng",
+      "zh": "外箱贴纸",
+      "ja": "カートンラベル"
+     }
+    },
+    {
+     "id": "gen_355",
+     "canonical": "packing list",
+     "aliases": [
+      "패킹 리스트",
+      "포장 명세서"
+     ],
+     "translations": {
+      "ko": "패킹 리스트",
+      "en": "packing list",
+      "vi": "packing list",
+      "zh": "装箱单",
+      "ja": "パッキングリスト"
+     }
+    },
+    {
+     "id": "gen_356",
+     "canonical": "skiving machine",
+     "aliases": [
+      "스카이빙기"
+     ],
+     "translations": {
+      "ko": "스카이빙기",
+      "en": "skiving machine",
+      "vi": "máy lạng",
+      "zh": "削皮机",
+      "ja": "漉き機"
+     }
+    },
+    {
+     "id": "gen_357",
+     "canonical": "buffing machine",
+     "aliases": [
+      "버핑기"
+     ],
+     "translations": {
+      "ko": "버핑기",
+      "en": "buffing machine",
+      "vi": "máy mài",
+      "zh": "打粗机",
+      "ja": "バフ機"
+     }
+    },
+    {
+     "id": "gen_358",
+     "canonical": "crusher",
+     "aliases": [
+      "분쇄기",
+      "크러셔"
+     ],
+     "translations": {
+      "ko": "분쇄기",
+      "en": "crusher",
+      "vi": "máy nghiền",
+      "zh": "破碎机",
+      "ja": "粉砕機"
+     }
+    },
+    {
+     "id": "gen_359",
+     "canonical": "vulcanizing autoclave",
+     "aliases": [
+      "가류기",
+      "가류 가마"
+     ],
+     "translations": {
+      "ko": "가류기",
+      "en": "vulcanizing autoclave",
+      "vi": "lò lưu hóa",
+      "zh": "硫化罐",
+      "ja": "加硫缶"
+     }
+    },
+    {
+     "id": "gen_360",
+     "canonical": "rotary injection machine",
+     "aliases": [
+      "로터리 사출기",
+      "원형 사출기"
+     ],
+     "translations": {
+      "ko": "로터리 사출기",
+      "en": "rotary injection machine",
+      "vi": "máy ép mâm tròn",
+      "zh": "圆盘射出机",
+      "ja": "ロータリー射出成形機"
+     }
+    },
+    {
+     "id": "gen_361",
+     "canonical": "aluminum mold",
+     "aliases": [
+      "알루미늄 금형"
+     ],
+     "translations": {
+      "ko": "알루미늄 금형",
+      "en": "aluminum mold",
+      "vi": "khuôn nhôm",
+      "zh": "铝模",
+      "ja": "アルミ金型"
+     }
+    },
+    {
+     "id": "gen_362",
+     "canonical": "control cabinet",
+     "aliases": [
+      "제어반",
+      "전기 판넬"
+     ],
+     "translations": {
+      "ko": "제어반",
+      "en": "control cabinet",
+      "vi": "tủ điện",
+      "zh": "电控柜",
+      "ja": "制御盤"
+     }
+    },
+    {
+     "id": "gen_363",
+     "canonical": "temperature controller",
+     "aliases": [
+      "온도 조절기"
+     ],
+     "translations": {
+      "ko": "온도 조절기",
+      "en": "temperature controller",
+      "vi": "đồng hồ nhiệt",
+      "zh": "温控表",
+      "ja": "温度調節器"
+     }
+    },
+    {
+     "id": "gen_364",
+     "canonical": "emergency stop",
+     "aliases": [
+      "비상 정지"
+     ],
+     "translations": {
+      "ko": "비상 정지",
+      "en": "emergency stop",
+      "vi": "dừng khẩn cấp",
+      "zh": "紧急停止",
+      "ja": "非常停止"
+     }
+    },
+    {
+     "id": "gen_365",
+     "canonical": "air compressor",
+     "aliases": [
+      "에어 컴프레서"
+     ],
+     "translations": {
+      "ko": "에어 컴프레서",
+      "en": "air compressor",
+      "vi": "máy nén khí",
+      "zh": "空压机",
+      "ja": "エアコンプレッサー"
+     }
+    },
+    {
+     "id": "gen_366",
+     "canonical": "vernier caliper",
+     "aliases": [
+      "노기스",
+      "캘리퍼스"
+     ],
+     "translations": {
+      "ko": "노기스",
+      "en": "vernier caliper",
+      "vi": "thước kẹp",
+      "zh": "游标卡尺",
+      "ja": "ノギス"
+     }
+    },
+    {
+     "id": "gen_367",
+     "canonical": "grease",
+     "aliases": [
+      "구리스",
+      "×혼동: 그리스"
+     ],
+     "translations": {
+      "ko": "구리스",
+      "en": "grease",
+      "vi": "mỡ bôi trơn",
+      "zh": "黄油",
+      "ja": "グリース"
+     }
+    },
+    {
+     "id": "gen_368",
+     "canonical": "production control",
+     "aliases": [
+      "생산관리",
+      "생관"
+     ],
+     "translations": {
+      "ko": "생산관리",
+      "en": "production control",
+      "vi": "sinh quản",
+      "zh": "生管",
+      "ja": "生産管理"
+     }
+    },
+    {
+     "id": "gen_369",
+     "canonical": "progress",
+     "aliases": [
+      "진도",
+      "생산 진척"
+     ],
+     "translations": {
+      "ko": "진도",
+      "en": "progress",
+      "vi": "tiến độ",
+      "zh": "进度",
+      "ja": "進捗"
+     }
+    },
+    {
+     "id": "gen_370",
+     "canonical": "operation",
+     "aliases": [
+      "공정",
+      "작업 단계",
+      "×혼동: 공장",
+      "process step"
+     ],
+     "translations": {
+      "ko": "공정",
+      "en": "operation",
+      "vi": "công đoạn",
+      "zh": "工序",
+      "ja": "工程"
+     }
+    },
+    {
+     "id": "gen_371",
+     "canonical": "work in process",
+     "aliases": [
+      "재공",
+      "재공품",
+      "WIP"
+     ],
+     "translations": {
+      "ko": "재공",
+      "en": "work in process",
+      "vi": "hàng dở dang",
+      "zh": "在制品",
+      "ja": "仕掛品"
+     }
+    },
+    {
+     "id": "gen_372",
+     "canonical": "outsourcing",
+     "aliases": [
+      "외주",
+      "임가공",
+      "subcontracting"
+     ],
+     "translations": {
+      "ko": "외주",
+      "en": "outsourcing",
+      "vi": "gia công ngoài",
+      "zh": "外包",
+      "ja": "外注"
+     }
+    },
+    {
+     "id": "gen_373",
+     "canonical": "daily production report",
+     "aliases": [
+      "생산 일보"
+     ],
+     "translations": {
+      "ko": "생산 일보",
+      "en": "daily production report",
+      "vi": "báo cáo sản xuất ngày",
+      "zh": "生产日报表",
+      "ja": "生産日報"
+     }
+    },
+    {
+     "id": "gen_374",
+     "canonical": "work dispatching",
+     "aliases": [
+      "작업 배정",
+      "배공"
+     ],
+     "translations": {
+      "ko": "작업 배정",
+      "en": "work dispatching",
+      "vi": "phân công",
+      "zh": "派工",
+      "ja": "差立て"
+     }
+    },
+    {
+     "id": "gen_375",
+     "canonical": "capacity",
+     "aliases": [
+      "생산능력",
+      "케파"
+     ],
+     "translations": {
+      "ko": "생산능력",
+      "en": "capacity",
+      "vi": "năng lực sản xuất",
+      "zh": "产能",
+      "ja": "生産能力"
+     }
+    },
+    {
+     "id": "gen_376",
+     "canonical": "delivery delay",
+     "aliases": [
+      "납기 지연",
+      "납기 이상"
+     ],
+     "translations": {
+      "ko": "납기 지연",
+      "en": "delivery delay",
+      "vi": "chậm giao hàng",
+      "zh": "交期延误",
+      "ja": "納期遅れ"
+     }
+    },
+    {
+     "id": "gen_377",
+     "canonical": "abnormality",
+     "aliases": [
+      "이상 발생"
+     ],
+     "translations": {
+      "ko": "이상 발생",
+      "en": "abnormality",
+      "vi": "phát sinh bất thường",
+      "zh": "异常",
+      "ja": "異常発生"
+     }
+    },
+    {
+     "id": "gen_378",
+     "canonical": "follow up",
+     "aliases": [
+      "독촉",
+      "진도 독촉",
+      "expedite"
+     ],
+     "translations": {
+      "ko": "독촉",
+      "en": "follow up",
+      "vi": "đôn đốc",
+      "zh": "督促",
+      "ja": "督促"
+     }
+    },
+    {
+     "id": "gen_379",
+     "canonical": "self-inspection",
+     "aliases": [
+      "자주검사",
+      "자체 검사"
+     ],
+     "translations": {
+      "ko": "자주검사",
+      "en": "self-inspection",
+      "vi": "tự kiểm tra",
+      "zh": "自检",
+      "ja": "自主検査"
+     }
+    },
+    {
+     "id": "gen_380",
+     "canonical": "trial production",
+     "aliases": [
+      "시생산",
+      "시험 생산"
+     ],
+     "translations": {
+      "ko": "시생산",
+      "en": "trial production",
+      "vi": "sản xuất thử",
+      "zh": "试产",
+      "ja": "試作"
+     }
+    },
+    {
+     "id": "gen_381",
+     "canonical": "supplier",
+     "aliases": [
+      "협력사",
+      "공급업체"
+     ],
+     "translations": {
+      "ko": "협력사",
+      "en": "supplier",
+      "vi": "nhà cung ứng",
+      "zh": "供应商",
+      "ja": "サプライヤー"
+     }
+    },
+    {
+     "id": "gen_382",
+     "canonical": "efficiency",
+     "aliases": [
+      "생산 효율"
+     ],
+     "translations": {
+      "ko": "생산 효율",
+      "en": "efficiency",
+      "vi": "hiệu suất",
+      "zh": "效率",
+      "ja": "生産効率"
+     }
+    },
+    {
+     "id": "gen_383",
+     "canonical": "sort",
+     "aliases": [
+      "5S 정리",
+      "×혼동: 정돈"
+     ],
+     "translations": {
+      "ko": "5S 정리",
+      "en": "sort",
+      "vi": "sàng lọc",
+      "zh": "整理",
+      "ja": "整理"
+     }
+    },
+    {
+     "id": "gen_384",
+     "canonical": "set in order",
+     "aliases": [
+      "5S 정돈",
+      "×혼동: 정리"
+     ],
+     "translations": {
+      "ko": "5S 정돈",
+      "en": "set in order",
+      "vi": "sắp xếp",
+      "zh": "整顿",
+      "ja": "整頓"
+     }
+    },
+    {
+     "id": "gen_385",
+     "canonical": "shine",
+     "aliases": [
+      "5S 청소"
+     ],
+     "translations": {
+      "ko": "5S 청소",
+      "en": "shine",
+      "vi": "sạch sẽ",
+      "zh": "清扫",
+      "ja": "清掃"
+     }
+    },
+    {
+     "id": "gen_386",
+     "canonical": "sustain",
+     "aliases": [
+      "5S 습관화",
+      "생활화"
+     ],
+     "translations": {
+      "ko": "5S 습관화",
+      "en": "sustain",
+      "vi": "sẵn sàng",
+      "zh": "素养",
+      "ja": "躾"
+     }
+    },
+    {
+     "id": "gen_387",
+     "canonical": "designated location",
+     "aliases": [
+      "지정 위치"
+     ],
+     "translations": {
+      "ko": "지정 위치",
+      "en": "designated location",
+      "vi": "vị trí quy định",
+      "zh": "指定位置",
+      "ja": "所定の位置"
+     }
+    },
+    {
+     "id": "gen_388",
+     "canonical": "safety first",
+     "aliases": [
+      "안전제일"
+     ],
+     "translations": {
+      "ko": "안전제일",
+      "en": "safety first",
+      "vi": "an toàn là trên hết",
+      "zh": "安全第一",
+      "ja": "安全第一"
+     }
+    },
+    {
+     "id": "gen_389",
+     "canonical": "emergency exit",
+     "aliases": [
+      "비상구",
+      "대피로"
+     ],
+     "translations": {
+      "ko": "비상구",
+      "en": "emergency exit",
+      "vi": "lối thoát hiểm",
+      "zh": "安全出口",
+      "ja": "非常口"
+     }
+    },
+    {
+     "id": "gen_390",
+     "canonical": "forklift aisle",
+     "aliases": [
+      "지게차 통로"
+     ],
+     "translations": {
+      "ko": "지게차 통로",
+      "en": "forklift aisle",
+      "vi": "lối đi xe nâng",
+      "zh": "叉车通道",
+      "ja": "フォークリフト通路"
+     }
+    },
+    {
+     "id": "gen_391",
+     "canonical": "hazardous substance",
+     "aliases": [
+      "유해 물질"
+     ],
+     "translations": {
+      "ko": "유해 물질",
+      "en": "hazardous substance",
+      "vi": "chất độc hại",
+      "zh": "有害物质",
+      "ja": "有害物質"
+     }
+    },
+    {
+     "id": "gen_392",
+     "canonical": "face mask",
+     "aliases": [
+      "마스크"
+     ],
+     "translations": {
+      "ko": "마스크",
+      "en": "face mask",
+      "vi": "khẩu trang",
+      "zh": "口罩",
+      "ja": "マスク"
+     }
+    },
+    {
+     "id": "gen_393",
+     "canonical": "no smoking",
+     "aliases": [
+      "금연"
+     ],
+     "translations": {
+      "ko": "금연",
+      "en": "no smoking",
+      "vi": "cấm hút thuốc",
+      "zh": "禁止吸烟",
+      "ja": "禁煙"
+     }
+    },
+    {
+     "id": "gen_394",
+     "canonical": "team leader",
+     "aliases": [
+      "조장",
+      "반장"
+     ],
+     "translations": {
+      "ko": "조장",
+      "en": "team leader",
+      "vi": "tổ trưởng",
+      "zh": "组长",
+      "ja": "班長"
+     }
+    },
+    {
+     "id": "gen_395",
+     "canonical": "good product",
+     "aliases": [
+      "양품"
+     ],
+     "translations": {
+      "ko": "양품",
+      "en": "good product",
+      "vi": "hàng đạt",
+      "zh": "良品",
+      "ja": "良品"
+     }
+    },
+    {
+     "id": "gen_396",
+     "canonical": "scrap",
+     "aliases": [
+      "폐기",
+      "스크랩"
+     ],
+     "translations": {
+      "ko": "폐기",
+      "en": "scrap",
+      "vi": "báo phế",
+      "zh": "报废",
+      "ja": "廃棄"
+     }
+    },
+    {
+     "id": "gen_397",
+     "canonical": "heel height",
+     "aliases": [
+      "힐 높이"
+     ],
+     "translations": {
+      "ko": "힐 높이",
+      "en": "heel height",
+      "vi": "chiều cao gót",
+      "zh": "跟高",
+      "ja": "ヒール高"
+     }
+    },
+    {
+     "id": "gen_398",
+     "canonical": "instep",
+     "aliases": [
+      "발등"
+     ],
+     "translations": {
+      "ko": "발등",
+      "en": "instep",
+      "vi": "mu bàn chân",
+      "zh": "脚背",
+      "ja": "足の甲"
+     }
+    },
+    {
+     "id": "gen_399",
+     "canonical": "high-top",
+     "aliases": [
+      "하이탑",
+      "하이컷"
+     ],
+     "translations": {
+      "ko": "하이탑",
+      "en": "high-top",
+      "vi": "giày cao cổ",
+      "zh": "高帮鞋",
+      "ja": "ハイカット"
+     }
+    },
+    {
+     "id": "gen_400",
+     "canonical": "upper components",
+     "aliases": [
+      "갑피 부품",
+      "겉 부품"
+     ],
+     "translations": {
+      "ko": "갑피 부품",
+      "en": "upper components",
+      "vi": "chi tiết mặt",
+      "zh": "鞋面部件",
+      "ja": "アッパーパーツ"
+     }
+    },
+    {
+     "id": "gen_401",
+     "canonical": "lining components",
+     "aliases": [
+      "안감 부품"
+     ],
+     "translations": {
+      "ko": "안감 부품",
+      "en": "lining components",
+      "vi": "chi tiết lót",
+      "zh": "里布部件",
+      "ja": "ライニングパーツ"
+     }
+    },
+    {
+     "id": "gen_402",
+     "canonical": "genuine leather",
+     "aliases": [
+      "천연가죽"
+     ],
+     "translations": {
+      "ko": "천연가죽",
+      "en": "genuine leather",
+      "vi": "da thật",
+      "zh": "真皮",
+      "ja": "本革"
+     }
+    },
+    {
+     "id": "gen_403",
+     "canonical": "microfiber leather",
+     "aliases": [
+      "마이크로파이버",
+      "극세사 인조피혁"
+     ],
+     "translations": {
+      "ko": "마이크로파이버",
+      "en": "microfiber leather",
+      "vi": "da microfiber",
+      "zh": "超纤皮",
+      "ja": "マイクロファイバーレザー"
+     }
+    },
+    {
+     "id": "gen_404",
+     "canonical": "discoloration",
+     "aliases": [
+      "변색",
+      "×혼동: 색상 차이"
+     ],
+     "translations": {
+      "ko": "변색",
+      "en": "discoloration",
+      "vi": "đổi màu",
+      "zh": "变色",
+      "ja": "変色"
+     }
+    },
+    {
+     "id": "gen_405",
+     "canonical": "density",
+     "aliases": [
+      "밀도"
+     ],
+     "translations": {
+      "ko": "밀도",
+      "en": "density",
+      "vi": "mật độ",
+      "zh": "密度",
+      "ja": "密度"
+     }
+    },
+    {
+     "id": "gen_406",
+     "canonical": "thickness",
+     "aliases": [
+      "두께"
+     ],
+     "translations": {
+      "ko": "두께",
+      "en": "thickness",
+      "vi": "độ dày",
+      "zh": "厚度",
+      "ja": "厚み"
+     }
+    },
+    {
+     "id": "gen_407",
+     "canonical": "burr",
+     "aliases": [
+      "바리",
+      "×혼동: 버핑",
+      "flash"
+     ],
+     "translations": {
+      "ko": "바리",
+      "en": "burr",
+      "vi": "bavia",
+      "zh": "毛边",
+      "ja": "バリ"
+     }
+    },
+    {
+     "id": "gen_408",
+     "canonical": "contact cement",
+     "aliases": [
+      "고무 본드",
+      "황본드",
+      "neoprene"
+     ],
+     "translations": {
+      "ko": "고무 본드",
+      "en": "contact cement",
+      "vi": "keo vàng",
+      "zh": "黄胶",
+      "ja": "ゴム系接着剤"
+     }
+    },
+    {
+     "id": "gen_409",
+     "canonical": "instant glue",
+     "aliases": [
+      "순간접착제",
+      "502",
+      "super glue"
+     ],
+     "translations": {
+      "ko": "순간접착제",
+      "en": "instant glue",
+      "vi": "keo 502",
+      "zh": "502胶水",
+      "ja": "瞬間接着剤"
+     }
+    },
+    {
+     "id": "gen_410",
+     "canonical": "heat gun",
+     "aliases": [
+      "히트건",
+      "열풍기"
+     ],
+     "translations": {
+      "ko": "히트건",
+      "en": "heat gun",
+      "vi": "súng thổi hơi nóng",
+      "zh": "热风枪",
+      "ja": "ヒートガン"
+     }
+    },
+    {
+     "id": "gen_411",
+     "canonical": "spray painting",
+     "aliases": [
+      "스프레이 도장"
+     ],
+     "translations": {
+      "ko": "스프레이 도장",
+      "en": "spray painting",
+      "vi": "phun sơn",
+      "zh": "喷漆",
+      "ja": "スプレー塗装"
+     }
+    },
+    {
+     "id": "gen_412",
+     "canonical": "gloss",
+     "aliases": [
+      "광택"
+     ],
+     "translations": {
+      "ko": "광택",
+      "en": "gloss",
+      "vi": "độ bóng",
+      "zh": "光泽",
+      "ja": "光沢"
+     }
+    },
+    {
+     "id": "gen_413",
+     "canonical": "backtack",
+     "aliases": [
+      "역박음",
+      "되박기"
+     ],
+     "translations": {
+      "ko": "역박음",
+      "en": "backtack",
+      "vi": "lại mũi",
+      "zh": "倒针",
+      "ja": "返し縫い"
+     }
+    },
+    {
+     "id": "gen_414",
+     "canonical": "automatic thread trimming",
+     "aliases": [
+      "자동 사절",
+      "자동 실절단",
+      "×혼동: 실 끊기"
+     ],
+     "translations": {
+      "ko": "자동 사절",
+      "en": "automatic thread trimming",
+      "vi": "cắt chỉ tự động",
+      "zh": "自动剪线",
+      "ja": "自動糸切り"
+     }
+    },
+    {
+     "id": "gen_415",
+     "canonical": "scorch mark",
+     "aliases": [
+      "그을림",
+      "레이저 탄 자국",
+      "laser burn"
+     ],
+     "translations": {
+      "ko": "그을림",
+      "en": "scorch mark",
+      "vi": "vết cháy",
+      "zh": "焦边",
+      "ja": "焦げ跡"
+     }
+    },
+    {
+     "id": "gen_416",
+     "canonical": "UV blacklight",
+     "aliases": [
+      "UV 검사등",
+      "블랙라이트",
+      "×혼동: UV 조사"
+     ],
+     "translations": {
+      "ko": "UV 검사등",
+      "en": "UV blacklight",
+      "vi": "đèn UV",
+      "zh": "紫光灯",
+      "ja": "ブラックライト"
+     }
+    },
+    {
+     "id": "gen_417",
+     "canonical": "peel strength",
+     "aliases": [
+      "박리강도",
+      "×혼동: 접착 테스트"
+     ],
+     "translations": {
+      "ko": "박리강도",
+      "en": "peel strength",
+      "vi": "độ bền bóc tách",
+      "zh": "剥离强度",
+      "ja": "剥離強度"
+     }
+    },
+    {
+     "id": "gen_418",
+     "canonical": "lasting pincers",
+     "aliases": [
+      "라스팅 집게"
+     ],
+     "translations": {
+      "ko": "라스팅 집게",
+      "en": "lasting pincers",
+      "vi": "kìm gò",
+      "zh": "攀帮钳",
+      "ja": "つり込みワニ"
+     }
+    },
+    {
+     "id": "gen_419",
+     "canonical": "pneumatic tacker",
+     "aliases": [
+      "에어 타카",
+      "staple gun"
+     ],
+     "translations": {
+      "ko": "에어 타카",
+      "en": "pneumatic tacker",
+      "vi": "súng bắn đinh hơi",
+      "zh": "气钉枪",
+      "ja": "エアタッカー"
+     }
+    },
+    {
+     "id": "gen_420",
+     "canonical": "degassing",
+     "aliases": [
+      "탈기",
+      "가스빼기",
+      "bumping"
+     ],
+     "translations": {
+      "ko": "탈기",
+      "en": "degassing",
+      "vi": "xả khí",
+      "zh": "脱气",
+      "ja": "ガス抜き"
+     }
+    },
+    {
+     "id": "gen_421",
+     "canonical": "color migration",
+     "aliases": [
+      "이염",
+      "색 번짐",
+      "color bleeding"
+     ],
+     "translations": {
+      "ko": "이염",
+      "en": "color migration",
+      "vi": "lem màu",
+      "zh": "沾色",
+      "ja": "色移り"
+     }
+    },
+    {
+     "id": "gen_422",
+     "canonical": "pattern matching",
+     "aliases": [
+      "무늬맞춤"
+     ],
+     "translations": {
+      "ko": "무늬맞춤",
+      "en": "pattern matching",
+      "vi": "khớp hoa văn",
+      "zh": "对花",
+      "ja": "柄合わせ"
+     }
+    },
+    {
+     "id": "gen_423",
+     "canonical": "defect rate",
+     "aliases": [
+      "불량률"
+     ],
+     "translations": {
+      "ko": "불량률",
+      "en": "defect rate",
+      "vi": "tỷ lệ lỗi",
+      "zh": "不良率",
+      "ja": "不良率"
+     }
+    },
+    {
+     "id": "gen_424",
+     "canonical": "defective goods area",
+     "aliases": [
+      "불량품 구역"
+     ],
+     "translations": {
+      "ko": "불량품 구역",
+      "en": "defective goods area",
+      "vi": "khu vực hàng lỗi",
+      "zh": "不良品区",
+      "ja": "不良品置場"
+     }
+    },
+    {
+     "id": "gen_425",
+     "canonical": "goods pending inspection",
+     "aliases": [
+      "검사 대기품"
+     ],
+     "translations": {
+      "ko": "검사 대기품",
+      "en": "goods pending inspection",
+      "vi": "hàng chờ kiểm",
+      "zh": "待检品",
+      "ja": "検査待ち品"
+     }
+    },
+    {
+     "id": "gen_426",
+     "canonical": "press mark",
+     "aliases": [
+      "눌림 자국",
+      "indentation"
+     ],
+     "translations": {
+      "ko": "눌림 자국",
+      "en": "press mark",
+      "vi": "vết hằn",
+      "zh": "压痕",
+      "ja": "圧痕"
+     }
+    },
+    {
+     "id": "gen_427",
+     "canonical": "insufficient glue",
+     "aliases": [
+      "본드 부족",
+      "접착제 부족"
+     ],
+     "translations": {
+      "ko": "본드 부족",
+      "en": "insufficient glue",
+      "vi": "thiếu keo",
+      "zh": "缺胶",
+      "ja": "接着剤不足"
+     }
+    },
+    {
+     "id": "gen_428",
+     "canonical": "crack",
+     "aliases": [
+      "크랙",
+      "균열"
+     ],
+     "translations": {
+      "ko": "크랙",
+      "en": "crack",
+      "vi": "vết nứt",
+      "zh": "开裂",
+      "ja": "亀裂"
+     }
+    },
+    {
+     "id": "gen_429",
+     "canonical": "dimensional defect",
+     "aliases": [
+      "치수 불량"
+     ],
+     "translations": {
+      "ko": "치수 불량",
+      "en": "dimensional defect",
+      "vi": "lỗi kích thước",
+      "zh": "尺寸不良",
+      "ja": "寸法不良"
+     }
+    },
+    {
+     "id": "gen_430",
+     "canonical": "customer complaint",
+     "aliases": [
+      "고객 클레임",
+      "고객 불만"
+     ],
+     "translations": {
+      "ko": "고객 클레임",
+      "en": "customer complaint",
+      "vi": "khiếu nại của khách hàng",
+      "zh": "客诉",
+      "ja": "顧客クレーム"
+     }
+    },
+    {
+     "id": "gen_431",
+     "canonical": "corrective action",
+     "aliases": [
+      "시정 조치"
+     ],
+     "translations": {
+      "ko": "시정 조치",
+      "en": "corrective action",
+      "vi": "hành động khắc phục",
+      "zh": "纠正措施",
+      "ja": "是正処置"
+     }
+    },
+    {
+     "id": "gen_432",
+     "canonical": "occurrence cause",
+     "aliases": [
+      "발생 원인"
+     ],
+     "translations": {
+      "ko": "발생 원인",
+      "en": "occurrence cause",
+      "vi": "nguyên nhân phát sinh",
+      "zh": "发生原因",
+      "ja": "発生原因"
+     }
+    },
+    {
+     "id": "gen_433",
+     "canonical": "escape cause",
+     "aliases": [
+      "유출 원인"
+     ],
+     "translations": {
+      "ko": "유출 원인",
+      "en": "escape cause",
+      "vi": "nguyên nhân lọt lỗi",
+      "zh": "流出原因",
+      "ja": "流出原因"
+     }
+    },
+    {
+     "id": "gen_434",
+     "canonical": "traceability",
+     "aliases": [
+      "이력 추적",
+      "추적성"
+     ],
+     "translations": {
+      "ko": "이력 추적",
+      "en": "traceability",
+      "vi": "truy xuất",
+      "zh": "追溯",
+      "ja": "トレーサビリティ"
+     }
+    }
+   ]
+  }
+ }
+}
