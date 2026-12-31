@@ -1,0 +1,779 @@
+{
+ "generated_at": "2026-12-31T21:21:26.014743Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=yrfc7c_csIA",
+   "topic": "Vietnamese video teaching Korean machine names ending in -기 (기계), factory machines and tools",
+   "errors": [],
+   "video_title": "Từ vựng tiếng Hàn về máy móc thiết bị có đuôi 기 (기계)",
+   "language_of_video": "vi",
+   "terms": [
+    {
+     "ko": "기계",
+     "vi": "máy móc",
+     "zh": "机械",
+     "en": "machine",
+     "ja": "機械",
+     "evidence": "00:20 on-screen '기계 MÁY MÓC'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "절단기",
+     "vi": "máy cắt",
+     "zh": "裁断机",
+     "en": "cutting machine",
+     "ja": "裁断機",
+     "evidence": "04:45 '절단기 Máy cắt'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "프레스기",
+     "vi": "máy đột dập",
+     "zh": "冲压机",
+     "en": "press machine",
+     "ja": "プレス機",
+     "evidence": "06:01 '프레스기 Máy đột dập'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밴딩기",
+     "vi": "máy đóng gói",
+     "zh": "捆扎机",
+     "en": "strapping machine",
+     "ja": "梱包機",
+     "evidence": "06:14 '밴딩기 Máy đóng gói'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "용접기",
+     "vi": "máy hàn",
+     "zh": "电焊机",
+     "en": "welding machine",
+     "ja": "溶接機",
+     "evidence": "05:48 '용접기 Máy hàn'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "환풍기",
+     "vi": "quạt thông gió",
+     "zh": "排风扇",
+     "en": "ventilation fan",
+     "ja": "換気扇",
+     "evidence": "03:08 '환풍기 Quạt thông gió'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화기",
+     "vi": "bình cứu hỏa",
+     "zh": "灭火器",
+     "en": "fire extinguisher",
+     "ja": "消火器",
+     "evidence": "03:40 '소화기 Bình cứu hỏa'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "청소기",
+     "vi": "máy hút bụi",
+     "zh": "吸尘器",
+     "en": "vacuum cleaner",
+     "ja": "掃除機",
+     "evidence": "02:54 '청소기 Máy hút bụi'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "승강기",
+     "vi": "vận thăng",
+     "zh": "升降机",
+     "en": "freight elevator",
+     "ja": "昇降機",
+     "evidence": "04:57 '승강기 Vận thăng'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기중기",
+     "vi": "cần cẩu",
+     "zh": "起重机",
+     "en": "crane",
+     "ja": "起重機",
+     "evidence": "04:34 '기중기 Cần cẩu'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "냉방기",
+     "vi": "máy lạnh",
+     "zh": "冷气机",
+     "en": "air cooler",
+     "ja": "冷房機",
+     "evidence": "03:26 '냉방기 Máy lạnh'",
+     "confusable": "난방기",
+     "confidence": "high"
+    },
+    {
+     "ko": "선풍기",
+     "vi": "quạt điện",
+     "zh": "电风扇",
+     "en": "electric fan",
+     "ja": "扇風機",
+     "evidence": "02:01 '선풍기 Quạt điện'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "충전기",
+     "vi": "sạc pin",
+     "zh": "充电器",
+     "en": "battery charger",
+     "ja": "充電器",
+     "evidence": "05:20 '충전기 Sạc pin'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정수기",
+     "vi": "máy lọc nước",
+     "zh": "饮水机",
+     "en": "water purifier",
+     "ja": "浄水器",
+     "evidence": "02:14 '정수기 Máy lọc nước'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "복사기",
+     "vi": "máy photo",
+     "zh": "复印机",
+     "en": "photocopier",
+     "ja": "複写機",
+     "evidence": "03:54 '복사기 Máy photo'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "계산기",
+     "vi": "máy tính",
+     "zh": "计算器",
+     "en": "calculator",
+     "ja": "計算機",
+     "evidence": "01:32 '계산기 Máy tính'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 94.5
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=X-CMG7ufVrU",
+   "topic": "Vietnamese-Chinese 200 factory words, garment/sewing industry: sewing machines, equipment, tools, parts",
+   "errors": [],
+   "video_title": "Học Nhanh 200 Từ Vựng Tiếng Trung Công Xưởng Phần 1 - Ngành may mặc",
+   "language_of_video": "Vietnamese, Chinese",
+   "terms": [
+    {
+     "ko": "미싱 테이블",
+     "vi": "bàn",
+     "zh": "台板",
+     "en": "sewing table",
+     "ja": "ミシンテーブル",
+     "evidence": "00:11 bàn - 台板",
+     "confusable": "bàn / bản / bán",
+     "confidence": "high"
+    },
+    {
+     "ko": "흡입 다림판",
+     "vi": "bàn hút",
+     "zh": "抽湿烫床",
+     "en": "vacuum ironing board",
+     "ja": "バキュームアイロン台",
+     "evidence": "00:15 bàn hút - 抽湿烫床",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "침위 게이지 세트",
+     "vi": "bộ cự ly",
+     "zh": "针位组",
+     "en": "needle gauge set",
+     "ja": "ゲージセット",
+     "evidence": "00:19 bộ cự ly - 针位组",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "북집",
+     "vi": "suốt",
+     "zh": "锁壳",
+     "en": "bobbin case",
+     "ja": "ボビンケース",
+     "evidence": "00:23 suốt - 锁壳",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "실 장력 클램프",
+     "vi": "kẹp chỉ",
+     "zh": "线夹",
+     "en": "thread clamp",
+     "ja": "糸調子器",
+     "evidence": "00:27 Kẹp chỉ - 线夹",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉제기 부품",
+     "vi": "linh kiện máy may",
+     "zh": "缝纫机零件",
+     "en": "sewing machine parts",
+     "ja": "ミシン部品",
+     "evidence": "00:31 linh kiện máy may - 缝纫机零件",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전기다리미",
+     "vi": "bàn là điện",
+     "zh": "电烫斗",
+     "en": "electric iron",
+     "ja": "電気アイロン",
+     "evidence": "00:35 bàn là điện - 电烫斗",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "페달",
+     "vi": "bàn đạp",
+     "zh": "压脚踏板",
+     "en": "foot pedal",
+     "ja": "フットペダル",
+     "evidence": "00:39 bàn đạp - 压脚踏板",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "노루발",
+     "vi": "chân vịt",
+     "zh": "押脚",
+     "en": "presser foot",
+     "ja": "押さえ足",
+     "evidence": "00:43 chân vịt - 押脚",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "스팀다리미",
+     "vi": "bàn ủi hơi nước",
+     "zh": "蒸汽烫斗",
+     "en": "steam iron",
+     "ja": "スチームアイロン",
+     "evidence": "00:47 bàn ủi hơi nước - 蒸汽烫斗",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "봉사 오일",
+     "vi": "dầu chỉ",
+     "zh": "线油",
+     "en": "thread lubricant",
+     "ja": "糸用オイル",
+     "evidence": "00:51 dầu chỉ - 线油",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "실패꽂이",
+     "vi": "giá chỉ",
+     "zh": "线架",
+     "en": "thread stand",
+     "ja": "糸立て台",
+     "evidence": "00:55 giá chỉ - 线架",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "아일릿 단추구멍기",
+     "vi": "thùa khuy mắt phụng",
+     "zh": "凤眼机",
+     "en": "eyelet buttonhole machine",
+     "ja": "ハトメ穴かがりミシン",
+     "evidence": "00:59 thùa khuy mắt phụng - 凤眼机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보빈 (밑실타래)",
+     "vi": "thuyền",
+     "zh": "锁芯",
+     "en": "bobbin",
+     "ja": "ボビン",
+     "evidence": "01:03 thuyền - 锁芯",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "테이프 재단기",
+     "vi": "máy cắt nhám",
+     "zh": "断带机",
+     "en": "tape cutter machine",
+     "ja": "テープカッター機",
+     "evidence": "01:07 máy cắt nhám - 断带机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "침판",
+     "vi": "mặt nguyệt",
+     "zh": "针板",
+     "en": "needle plate",
+     "ja": "針板",
+     "evidence": "01:11 mặt nguyệt - 针板",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "루퍼 / 코바늘",
+     "vi": "móc",
+     "zh": "钩针",
+     "en": "looper / crochet needle",
+     "ja": "ルーパー / かぎ針",
+     "evidence": "01:15 móc - 钩针",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "포켓 웰팅기",
+     "vi": "máy bổ túi",
+     "zh": "开袋机",
+     "en": "pocket welting machine",
+     "ja": "玉縁縫いミシン",
+     "evidence": "01:19 máy bổ túi - 开袋机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고무줄 미싱",
+     "vi": "máy căn size",
+     "zh": "橡筋机",
+     "en": "elastic waistband sewing machine",
+     "ja": "ゴム入れミシン",
+     "evidence": "01:23 máy căn size - 橡筋机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "피코트 재봉기",
+     "vi": "máy đánh bông",
+     "zh": "狗牙车",
+     "en": "picot machine",
+     "ja": "ピコットミシン",
+     "evidence": "01:27 máy đánh bông - 狗牙车",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "바텍기 (도메기)",
+     "vi": "máy đính bọ",
+     "zh": "套结机",
+     "en": "bartacking machine",
+     "ja": "カン止めミシン",
+     "evidence": "01:31 máy đính bọ - 套结机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원형 원단 시편 절단기",
+     "vi": "máy cắt vải mẫu tròn",
+     "zh": "圆形取样机",
+     "en": "circular fabric sample cutter",
+     "ja": "円形サンプルカッター",
+     "evidence": "01:35 máy cắt vải mẫu tròn - 圆形取样机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원통형 봉제기",
+     "vi": "máy cuốn ống",
+     "zh": "麦夹机",
+     "en": "feed-off-the-arm sewing machine",
+     "ja": "腕ミシン",
+     "evidence": "01:39 máy cuốn ống - 麦夹机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원단 절단기",
+     "vi": "máy cắt vải",
+     "zh": "段布机",
+     "en": "fabric cutting machine",
+     "ja": "裁断機",
+     "evidence": "01:43 máy cắt vải - 段布机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "원단 롤링기",
+     "vi": "máy cuộn vải",
+     "zh": "卷布机",
+     "en": "fabric rolling machine",
+     "ja": "生地巻き取り機",
+     "evidence": "01:47 máy cuộn vải - 卷布机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "단추달이 미싱",
+     "vi": "máy đính cúc",
+     "zh": "钉扣机",
+     "en": "button attaching machine",
+     "ja": "ボタン付けミシン",
+     "evidence": "01:51 máy đính cúc - 钉扣机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "심지 접착기",
+     "vi": "máy ép keo",
+     "zh": "粘合机",
+     "en": "fusing press machine",
+     "ja": "接着プレス機",
+     "evidence": "01:55 máy ép keo - 粘合机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "판 건조기",
+     "vi": "máy sấy khung in",
+     "zh": "烤网机",
+     "en": "screen printing drying machine",
+     "ja": "製版乾燥機",
+     "evidence": "01:59 máy sấy khung in - 烤网机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "단추구멍기",
+     "vi": "máy thùa khuy",
+     "zh": "锁眼机",
+     "en": "buttonhole machine",
+     "ja": "ボタン穴かがりミシン",
+     "evidence": "02:03 máy thùa khuy - 锁眼机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "2본침 재봉기",
+     "vi": "máy hai kim",
+     "zh": "双针机",
+     "en": "double needle sewing machine",
+     "ja": "二本針ミシン",
+     "evidence": "02:07 máy hai kim - 双针机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "적외선 건조기",
+     "vi": "máy sấy UV",
+     "zh": "红外线锅炉机",
+     "en": "infrared drying machine",
+     "ja": "赤外線乾燥機",
+     "evidence": "02:11 máy sấy UV - 红外线锅炉机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자수기",
+     "vi": "máy thêu",
+     "zh": "绣花机",
+     "en": "embroidery machine",
+     "ja": "刺繍機",
+     "evidence": "02:15 máy thêu - 绣花机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "칼부착 본봉기",
+     "vi": "máy một kim xén",
+     "zh": "带刀平缝机",
+     "en": "single needle sewing machine with edge cutter",
+     "ja": "ナイフ付き一本針本縫いミシン",
+     "evidence": "02:19 máy một kim xén - 带刀平缝机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검침기",
+     "vi": "máy kiểm kim",
+     "zh": "检针机",
+     "en": "needle detector machine",
+     "ja": "検針機",
+     "evidence": "02:23 máy kiểm kim - 检针机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검단기 (원단 검사기)",
+     "vi": "máy kiểm vải",
+     "zh": "验布机",
+     "en": "fabric inspection machine",
+     "ja": "検反機",
+     "evidence": "02:27 máy kiểm vải - 验布机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재봉틀 (미싱)",
+     "vi": "máy may",
+     "zh": "缝纫机",
+     "en": "sewing machine",
+     "ja": "ミシン",
+     "evidence": "02:31 máy may - 缝纫机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공기 압축기",
+     "vi": "máy nén khí",
+     "zh": "空气压缩机",
+     "en": "air compressor",
+     "ja": "エアーコンプレッサー",
+     "evidence": "02:35 máy nén khí - 空气压缩机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "오버록 미싱",
+     "vi": "máy vắt sổ",
+     "zh": "包缝机",
+     "en": "overlock sewing machine",
+     "ja": "オーバーロックミシン",
+     "evidence": "02:55 máy vắt sổ - 包缝机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "삼봉 미싱 (인터록)",
+     "vi": "máy trần đè",
+     "zh": "绷缝机",
+     "en": "interlock / coverstitch sewing machine",
+     "ja": "偏平縫いミシン",
+     "evidence": "03:07 máy trần đè - 绷缝机",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "미싱 바늘",
+     "vi": "kim may",
+     "zh": "缝纫针",
+     "en": "sewing needle",
+     "ja": "ミシン針",
+     "evidence": "03:11 kim may - 缝纫针",
+     "confusable": "kim / kìm",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 39.1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=G9YuDJyVBxs",
+   "topic": "Jenyee JY-567 shoe upper and sole activation (heat-activation) machine 鞋面鞋底活化机, footwear equipment",
+   "errors": [],
+   "video_title": "Jenyee JY-567 shoe upper and sole activation machine",
+   "language_of_video": "zh",
+   "terms": [
+    {
+     "ko": "갑피 밑창 열활성화기",
+     "vi": "máy kích hoạt keo quai và đế giày",
+     "zh": "鞋面鞋底活化机",
+     "en": "shoe upper and sole activation machine",
+     "ja": "甲・底接着剤活性化機",
+     "evidence": "topic hint / machine function shown in video",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정위 (JENYEE)",
+     "vi": "JENYEE",
+     "zh": "精怡",
+     "en": "JENYEE",
+     "ja": "JENYEE",
+     "evidence": "00:00 on-screen logo 'JENYEE 精怡'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "열활성화",
+     "vi": "kích hoạt nhiệt",
+     "zh": "活化",
+     "en": "heat activation",
+     "ja": "熱活性化",
+     "evidence": "topic hint & heating process (00:01-00:08)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피",
+     "vi": "mũ giày",
+     "zh": "鞋面",
+     "en": "shoe upper",
+     "ja": "甲被",
+     "evidence": "upper tray loading mechanism shown in video",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "밑창 (아웃솔)",
+     "vi": "đế giày",
+     "zh": "鞋底",
+     "en": "shoe sole",
+     "ja": "靴底",
+     "evidence": "sole activation slot/chamber on top/front (00:01)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비상 정지",
+     "vi": "dừng khẩn cấp",
+     "zh": "急停",
+     "en": "emergency stop",
+     "ja": "非常停止",
+     "evidence": "00:00 red emergency stop push button on control panel",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "발판 스위치 (풋 스위치)",
+     "vi": "công tắc đạp chân",
+     "zh": "脚踏开关",
+     "en": "foot pedal switch",
+     "ja": "フットスイッチ",
+     "evidence": "00:01 green pedal switch at bottom of machine",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고온 주의",
+     "vi": "cảnh báo nhiệt độ cao",
+     "zh": "高温警告",
+     "en": "caution high temperature",
+     "ja": "高温注意",
+     "evidence": "00:00 yellow triangle heat warning symbol on front hood",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "온도조절기",
+     "vi": "bộ điều khiển nhiệt độ",
+     "zh": "温控表",
+     "en": "temperature controller",
+     "ja": "温度調節器",
+     "evidence": "00:01 digital temperature controllers on front panel",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 16.9
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=qJq9dr3xzzk",
+   "topic": "Shoe toe moulding / toe part forming machine, footwear equipment and parts",
+   "errors": [],
+   "video_title": "Shoe Toe Moulding / Shaping Machine Demonstration",
+   "language_of_video": "zh",
+   "terms": [
+    {
+     "ko": "열성형 압력 조절",
+     "vi": "Điều chỉnh áp suất khuôn nóng",
+     "zh": "热模压力调节",
+     "en": "hot mould pressure adjustment",
+     "ja": "熱型圧力調整",
+     "evidence": "00:03 on-screen label 'HOT MOULD PRESSURE ADJUSTMENT'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "화상 주의",
+     "vi": "Cẩn thận bỏng tay",
+     "zh": "小心烫手",
+     "en": "beware of hot surface",
+     "ja": "火傷注意",
+     "evidence": "00:23 warning label '温度60°以上小心烫手'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "선심 성형기 / 토우 몰딩기",
+     "vi": "Máy định hình mũi giày",
+     "zh": "鞋头定型机",
+     "en": "shoe toe moulding machine",
+     "ja": "先芯成形機",
+     "evidence": "00:15 - 00:45 toe moulding process",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "선심",
+     "vi": "Mũi giày / Phần gia cố mũi",
+     "zh": "鞋头港宝",
+     "en": "toe puff",
+     "ja": "先芯",
+     "evidence": "00:16 material inserted into heating slot",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "갑피",
+     "vi": "Mui giày / Thân giày",
+     "zh": "鞋面",
+     "en": "shoe upper",
+     "ja": "甲被",
+     "evidence": "00:41 operator placing upper onto mould",
+     "confusable": "mui / mũi",
+     "confidence": "high"
+    },
+    {
+     "ko": "성형 몰드",
+     "vi": "Khuôn định hình",
+     "zh": "定型模具",
+     "en": "forming mould",
+     "ja": "成形金型",
+     "evidence": "00:43 toe last / mould block",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비상정지 버튼",
+     "vi": "Nút dừng khẩn cấp",
+     "zh": "急停按钮",
+     "en": "emergency stop button",
+     "ja": "非常停止ボタン",
+     "evidence": "00:18 red button on machine",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "온도 제어기",
+     "vi": "Bộ điều khiển nhiệt độ",
+     "zh": "温控表 / 温控面板",
+     "en": "temperature controller panel",
+     "ja": "温度コントローラー",
+     "evidence": "00:05 digital display panel",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 11.6
+  }
+ ]
+}
