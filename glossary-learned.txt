@@ -197,3 +197,15 @@ UV 검사등(블랙라이트) (×혼동: UV 조사) = đèn UV = 紫光灯 = UV 
 발생 원인 = nguyên nhân phát sinh = 发生原因 = occurrence cause = 発生原因
 유출 원인 = nguyên nhân lọt lỗi = 流出原因 = escape cause = 流出原因
 이력 추적(추적성) = truy xuất (truy xuất nguồn gốc) = 追溯 = traceability = トレーサビリティ
+# 2027-01-01 설비·공구·금형 (유튜브: 한국어 '-기' 기계 이름 어휘 / 봉제 공장 중국어 설비 어휘 200개 / 갑피·밑창 활성화기 JY-567 / 앞코 성형기)
+앞코 성형기(토 몰딩기) = máy định hình mũi giày = 鞋头定型机 = toe moulding machine = 
+활성화기(열활성화기) = máy hoạt hóa keo (máy kích hoạt keo) = 活化机 = heat activator (activation machine) = 
+미싱(재봉틀) = máy may = 针车 (缝纫机) = sewing machine = ミシン
+미싱 바늘 = kim máy may = 机针 = sewing machine needle = ミシン針
+노루발 = chân vịt = 压脚 = presser foot = 押さえ
+침판(바늘판) = mặt nguyệt = 针板 = needle plate = 針板
+북집(보빈 케이스) = thuyền (ổ thuyền) = 梭壳 (锁壳) = bobbin case = ボビンケース
+보빈(밑실) = suốt chỉ = 梭芯 (锁芯) = bobbin = ボビン
+풋 스위치(발판 스위치) = công tắc bàn đạp = 脚踏开关 = foot switch = フットスイッチ
+화상 주의(뜨거움 주의) = cẩn thận bỏng tay = 小心烫手 = caution: hot surface = 火傷注意
+검단기(원단 검사기) (×혼동: 검단) = máy kiểm vải = 验布机 = fabric inspection machine = 検反機
