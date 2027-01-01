@@ -209,3 +209,19 @@ UV 검사등(블랙라이트) (×혼동: UV 조사) = đèn UV = 紫光灯 = UV 
 풋 스위치(발판 스위치) = công tắc bàn đạp = 脚踏开关 = foot switch = フットスイッチ
 화상 주의(뜨거움 주의) = cẩn thận bỏng tay = 小心烫手 = caution: hot surface = 火傷注意
 검단기(원단 검사기) (×혼동: 검단) = máy kiểm vải = 验布机 = fabric inspection machine = 検反機
+# 2027-01-02 생산관리·납기·회의·지시 표현 (유튜브: 공장 중국어 회화(휴가·교대·재고·인계) / 한국 회사 필수 문장 200 P2·P3(근태·부서) / 공장 중국어 듣기 P.1(고장·수리·회의))
+휴가 신청 = xin nghỉ phép = 请假 = leave request = 休暇申請
+병가 = nghỉ ốm = 病假 = sick leave = 病気休暇
+출산휴가 = nghỉ thai sản (nghỉ đẻ) = 产假 = maternity leave = 産休
+결혼휴가 = nghỉ cưới = 婚假 = marriage leave = 結婚休暇
+조퇴 = về sớm = 早退 = leave early = 早退
+결근 = nghỉ làm (vắng mặt) = 缺勤 = absence = 欠勤
+무단결근 = nghỉ không phép = 旷工 = absence without leave = 無断欠勤
+퇴사(그만둠) = nghỉ việc = 离职 = resignation / quit = 退職
+오전조 = ca sáng = 早班 = morning shift = 早番
+인수인계(교대 인계) = bàn giao (giao ca) = 交接 (交接班) = handover = 引き継ぎ
+자재 코드 (×혼동: 개발 품번) = mã liệu (mã vật tư) = 料号 = material code / part number = 品目コード
+재고 실사(재고 조사) = kiểm kê = 盘点 = stocktaking / inventory count = 棚卸し
+생산부 = bộ phận sản xuất = 生产部 = production department = 生産部
+인사부(인사팀) = bộ phận nhân sự (phòng nhân sự) = 人事部 = HR department = 人事部
+정비공(기계 수리 담당) = thợ máy (thợ sửa máy) = 机修 (维修人员) = mechanic / maintenance technician = 保全員
