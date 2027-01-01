@@ -1,0 +1,939 @@
+{
+ "generated_at": "2027-01-01T21:21:45.594750Z",
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=4isnNPqUYrQ",
+   "topic": "Vietnamese-Chinese factory conversation sentences: work instructions, production plan, delivery, meetings, overtime (retry of 2026-12-26 503 failure)",
+   "errors": [],
+   "video_title": "Giao tiếp tiếng Trung trong công xưởng nhà máy",
+   "language_of_video": "vi, zh",
+   "terms": [
+    {
+     "ko": "공장장",
+     "vi": "quản đốc",
+     "zh": "厂长",
+     "en": "factory manager",
+     "ja": "工場長",
+     "evidence": "01:09 陈厂长, 您好! / Chào quản đốc Trần",
+     "confusable": "chǎngzhǎng vs chángzhǎng",
+     "confidence": "high"
+    },
+    {
+     "ko": "휴가 신청",
+     "vi": "xin nghỉ phép",
+     "zh": "请假",
+     "en": "request leave",
+     "ja": "休暇申請",
+     "evidence": "02:19 我今天想请假 / Hôm nay tôi muốn xin nghỉ phép",
+     "confusable": "qǐngjià vs qīngjiā",
+     "confidence": "high"
+    },
+    {
+     "ko": "병가",
+     "vi": "nghỉ ốm",
+     "zh": "病假",
+     "en": "sick leave",
+     "ja": "病気休暇",
+     "evidence": "04:32 我想请病假 / Tôi muốn xin nghỉ phép ốm",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "결혼휴가",
+     "vi": "nghỉ cưới",
+     "zh": "婚假",
+     "en": "marriage leave",
+     "ja": "結婚休暇",
+     "evidence": "04:32 婚假 / nghỉ cưới",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "출산휴가",
+     "vi": "nghỉ đẻ",
+     "zh": "产假",
+     "en": "maternity leave",
+     "ja": "産休",
+     "evidence": "04:32 产假 / nghỉ đẻ",
+     "confusable": "chǎnjià vs chǎnliàng",
+     "confidence": "high"
+    },
+    {
+     "ko": "문서",
+     "vi": "tài liệu",
+     "zh": "文件",
+     "en": "document",
+     "ja": "書類",
+     "evidence": "05:07 这份文件 / tài liệu này",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "지각",
+     "vi": "đến muộn",
+     "zh": "来晚",
+     "en": "arrive late",
+     "ja": "遅刻",
+     "evidence": "05:58 请允许我来晚一个小时 / Xin phép cho tôi đến muộn một tiếng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조퇴",
+     "vi": "về sớm",
+     "zh": "早点走",
+     "en": "leave early",
+     "ja": "早退",
+     "evidence": "06:41 我早点走可以吗? / Tôi có thể về sớm một chút được không?",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "퇴근",
+     "vi": "tan ca",
+     "zh": "下班",
+     "en": "clock out",
+     "ja": "退勤",
+     "evidence": "07:46 我早点下班可以吗? / Tôi có thể tan ca sớm không?",
+     "confusable": "xiàbān vs shàngbān",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산 라인",
+     "vi": "dây chuyền sản xuất",
+     "zh": "生产线",
+     "en": "production line",
+     "ja": "生産ライン",
+     "evidence": "08:34 生产线是全自动的 / Dây chuyền sản xuất ở đây hoàn toàn tự động",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전자동",
+     "vi": "toàn tự động",
+     "zh": "全自动",
+     "en": "fully automatic",
+     "ja": "全自動",
+     "evidence": "08:34 全自动 / hoàn toàn tự động",
+     "confusable": "zìdòng vs bèidòng",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업 시연",
+     "vi": "làm mẫu thao tác",
+     "zh": "操作演示",
+     "en": "operation demonstration",
+     "ja": "作業デモ",
+     "evidence": "09:05 看看我们的操作演示 / tham quan dây chuyền sản xuất (thao tác mẫu)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공장",
+     "vi": "công xưởng",
+     "zh": "工厂",
+     "en": "factory",
+     "ja": "工場",
+     "evidence": "10:00 工厂中 / Trong công xưởng",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고용하다",
+     "vi": "tuyển dụng",
+     "zh": "雇佣",
+     "en": "hire",
+     "ja": "雇用する",
+     "evidence": "10:00 雇佣了男女工人 / có tuyển dụng cả công nhân nam và nữ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업자",
+     "vi": "công nhân",
+     "zh": "工人",
+     "en": "worker",
+     "ja": "作業員",
+     "evidence": "10:00 男女工人 / công nhân nam và nữ",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "청소하다",
+     "vi": "dọn dẹp",
+     "zh": "打扫",
+     "en": "clean up",
+     "ja": "清掃する",
+     "evidence": "10:44 开始打扫 / Dọn dẹp đi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업 완료",
+     "vi": "xong việc",
+     "zh": "完工",
+     "en": "finish work",
+     "ja": "完工",
+     "evidence": "11:14 什么时候完工? / Khi nào thì xong việc?",
+     "confusable": "wángōng vs kāigōng",
+     "confidence": "high"
+    },
+    {
+     "ko": "주의하다",
+     "vi": "cẩn thận",
+     "zh": "小心",
+     "en": "be careful",
+     "ja": "注意する",
+     "evidence": "11:55 小心 / Cẩn thận",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "주간조",
+     "vi": "ca sáng",
+     "zh": "早班",
+     "en": "morning shift",
+     "ja": "早番",
+     "evidence": "12:11 早班从7点半开始 / Ca sáng sẽ bắt đầu từ 7h30",
+     "confusable": "zǎobān vs yèbān",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전 주의",
+     "vi": "chú ý an toàn",
+     "zh": "注意安全",
+     "en": "pay attention to safety",
+     "ja": "安全注意",
+     "evidence": "12:50 注意安全 / Chú ý an toàn!",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전모",
+     "vi": "mũ bảo hộ",
+     "zh": "安全帽",
+     "en": "safety helmet",
+     "ja": "安全帽",
+     "evidence": "13:02 请戴上安全帽! / Hãy đội mũ bảo hộ đi!",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "완료하다",
+     "vi": "hoàn thành",
+     "zh": "完成",
+     "en": "complete",
+     "ja": "完成する",
+     "evidence": "13:32 5天内完成 / hoàn thành công việc trong 5 ngày",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "자재 번호",
+     "vi": "mã vật liệu",
+     "zh": "物料号",
+     "en": "material number",
+     "ja": "品番",
+     "evidence": "14:04 这个物料号是谁管? / Mã liệu này do ai quản lý?",
+     "confusable": "wùliào vs wùliú",
+     "confidence": "high"
+    },
+    {
+     "ko": "품번",
+     "vi": "mã liệu",
+     "zh": "料号",
+     "en": "part number",
+     "ja": "品目コード",
+     "evidence": "14:36 这个料号 / mã liệu này",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "재고 조사",
+     "vi": "kiểm kê",
+     "zh": "盘点",
+     "en": "inventory count",
+     "ja": "棚卸し",
+     "evidence": "14:36 盘点一下吧 / Cậu kiểm kê lại mã liệu này đi",
+     "confusable": "pándiǎn vs fēndiǎn",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산부",
+     "vi": "bộ phận sản xuất",
+     "zh": "生产部门",
+     "en": "production department",
+     "ja": "製造部",
+     "evidence": "15:12 生产部门打电话过来 / Bộ phận sản xuất gọi điện tới",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "야간조",
+     "vi": "ca đêm",
+     "zh": "夜班",
+     "en": "night shift",
+     "ja": "夜勤",
+     "evidence": "16:00 把工作交给夜班吧 / Giao công việc cho ca đêm đi",
+     "confusable": "yèbān vs rìbān",
+     "confidence": "high"
+    },
+    {
+     "ko": "업무 인계",
+     "vi": "giao công việc",
+     "zh": "交接工作",
+     "en": "hand over work",
+     "ja": "業務引継ぎ",
+     "evidence": "16:00 把工作交给夜班 / Giao công việc cho ca đêm",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업 배정",
+     "vi": "sắp xếp công việc",
+     "zh": "安排工作",
+     "en": "arrange work",
+     "ja": "仕事の段取り",
+     "evidence": "16:26 要安排好工作吧 / nhớ sắp xếp ổn thỏa công việc nhé",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "급여 인상",
+     "vi": "tăng lương",
+     "zh": "加薪水",
+     "en": "salary raise",
+     "ja": "昇給",
+     "evidence": "17:15 把我薪水加一点 / tăng lương cho em một chút",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "급여",
+     "vi": "tiền lương",
+     "zh": "薪水",
+     "en": "salary",
+     "ja": "給料",
+     "evidence": "17:15 薪水 / lương",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "잔업 수당",
+     "vi": "lương làm thêm giờ",
+     "zh": "加班工资",
+     "en": "overtime pay",
+     "ja": "残業手当",
+     "evidence": "17:55 我的加班工资你算错了 / Chị tính sai lương làm thêm giờ của tôi rồi",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "잔업",
+     "vi": "làm thêm giờ",
+     "zh": "加班",
+     "en": "overtime work",
+     "ja": "残業",
+     "evidence": "17:55 加班 / làm thêm giờ",
+     "confusable": "jiābān vs xiàbān",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 37.9
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ixEAwegnVv0",
+   "topic": "200 essential Korean sentences in the factory, part 3, Vietnamese workers: supervisor instructions, output, overtime, reporting (retry of 2026-12-26 503 failure)",
+   "errors": [],
+   "video_title": "200 Câu Cần Thiết Trong Công Ty Hàn Quốc P3",
+   "language_of_video": "ko, vi",
+   "terms": [
+    {
+     "ko": "신입 사원",
+     "vi": "nhân viên mới",
+     "zh": "新员工",
+     "en": "new employee",
+     "ja": "新入社員",
+     "evidence": "00:26 on-screen text: '21. 신입 사원을 면접해요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "사원",
+     "vi": "nhân viên",
+     "zh": "员工",
+     "en": "employee / staff",
+     "ja": "社員",
+     "evidence": "02:05 on-screen text: '22. 사원을 채용해요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "채용하다",
+     "vi": "tuyển dụng",
+     "zh": "招聘 / 录用",
+     "en": "to hire / recruit",
+     "ja": "採用する",
+     "evidence": "02:05 on-screen text: '22. 사원을 채용해요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "인사부",
+     "vi": "bộ phận nhân sự",
+     "zh": "人事部",
+     "en": "personnel department / HR department",
+     "ja": "人事部",
+     "evidence": "02:51 on-screen text: '23. 인사부에서 진행하고 있어요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "생산부",
+     "vi": "bộ phận sản xuất",
+     "zh": "生产部",
+     "en": "production department",
+     "ja": "生産部",
+     "evidence": "04:52 on-screen text: '24. 생산부에서 일하고 있어요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업",
+     "vi": "tác nghiệp / công việc",
+     "zh": "作业 / 操作",
+     "en": "work / operation",
+     "ja": "作業",
+     "evidence": "06:36 on-screen text: '25. 작업할 때 안전모를 꼭 써야 돼요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업하다",
+     "vi": "làm việc / thao tác",
+     "zh": "作业 / 操作",
+     "en": "to work / operate",
+     "ja": "作業する",
+     "evidence": "06:36 on-screen text: '25. 작업할 때 안전모를 꼭 써야 돼요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전모",
+     "vi": "mũ bảo hộ",
+     "zh": "安全帽",
+     "en": "safety helmet / hard hat",
+     "ja": "安全帽 / ヘルメット",
+     "evidence": "06:36 on-screen text: '25. 작업할 때 안전모를 꼭 써야 돼요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "작업을 시작하다",
+     "vi": "bắt đầu công việc / bắt đầu tác nghiệp",
+     "zh": "开始作业",
+     "en": "start work / begin operation",
+     "ja": "作業を始める",
+     "evidence": "10:52 on-screen text: '26. 작업을 시작하기 전에 뭘 해야 돼요?'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부품",
+     "vi": "phụ tùng / linh kiện",
+     "zh": "零部件 / 配件",
+     "en": "parts / components",
+     "ja": "部品",
+     "evidence": "20:29 on-screen text: '30. 부품을 조립하는데 잘 안 돼요'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조립하다",
+     "vi": "lắp ráp",
+     "zh": "组装 / 装配",
+     "en": "to assemble",
+     "ja": "組み立てる",
+     "evidence": "20:29 on-screen text: '30. 부품을 조립하는데 잘 안 돼요'",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 26.9
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NPx9ihBwB8A",
+   "topic": "200 essential Korean sentences in the factory, part 2, Vietnamese workers: work instructions, production, schedule",
+   "errors": [],
+   "video_title": "200 Câu Cần Thiết Trong Công Ty Hàn Quốc P2",
+   "language_of_video": "ko, vi",
+   "terms": [
+    {
+     "ko": "근로계약",
+     "vi": "hợp đồng lao động",
+     "zh": "劳动合同",
+     "en": "labor contract",
+     "ja": "労働契約",
+     "evidence": "00:36 (11. 근로계약을 취소해 주세요)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "취소하다",
+     "vi": "hủy",
+     "zh": "取消",
+     "en": "cancel",
+     "ja": "取り消す",
+     "evidence": "00:38 (취소해 주세요)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "면접을 보다",
+     "vi": "phỏng vấn",
+     "zh": "面试",
+     "en": "have a job interview",
+     "ja": "面接を受ける",
+     "evidence": "10:19 (15. 면접을 봤어요)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "조퇴하다",
+     "vi": "về sớm (trước giờ)",
+     "zh": "早退",
+     "en": "leave work early",
+     "ja": "早退する",
+     "evidence": "12:26 (17. 오늘은 조퇴해야 될 것 같아요)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "허락하다",
+     "vi": "cho phép",
+     "zh": "批准",
+     "en": "permit / allow",
+     "ja": "許可する",
+     "evidence": "16:06 (18. 허락해주시기 바랍니다)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "무단 결근",
+     "vi": "nghỉ không phép",
+     "zh": "旷工",
+     "en": "absence without leave (AWOL)",
+     "ja": "無断欠勤",
+     "evidence": "17:45 (19. 하루 무단 결근했습니다)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "결근하다",
+     "vi": "nghỉ làm",
+     "zh": "缺勤",
+     "en": "be absent from work",
+     "ja": "欠勤する",
+     "evidence": "18:48 (결근하다)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "그만두다",
+     "vi": "nghỉ việc",
+     "zh": "离职",
+     "en": "quit work",
+     "ja": "退職する",
+     "evidence": "19:02 (그만두다)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "경리부",
+     "vi": "bộ phận kế toán",
+     "zh": "财务部",
+     "en": "accounting department",
+     "ja": "経理部",
+     "evidence": "20:14 (20. 회사 경리부에 제출하세요)",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "제출하다",
+     "vi": "nộp, đệ trình",
+     "zh": "提交",
+     "en": "submit",
+     "ja": "提出する",
+     "evidence": "20:16 (제출하세요)",
+     "confusable": "",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 28.1
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Gyv5Wu9GzVU",
+   "topic": "Common Chinese communication sentences in a company / factory, episode 1: office, meetings, reporting, production management",
+   "errors": [],
+   "video_title": "LUYỆN NGHE TIẾNG TRUNG GIAO TIẾP CÔNG XƯỞNG P.1",
+   "language_of_video": "zh, vi",
+   "terms": [
+    {
+     "ko": "지각하다",
+     "vi": "đi muộn",
+     "zh": "迟到",
+     "en": "be late",
+     "ja": "遅刻する",
+     "evidence": "02:21 '我迟到了，不好意思。'",
+     "confusable": "迟到 (chídào) vs 吃到 (chīdào)",
+     "confidence": "high"
+    },
+    {
+     "ko": "조작하다, 작업하다",
+     "vi": "vận hành, thao tác",
+     "zh": "操作",
+     "en": "operate",
+     "ja": "操作する",
+     "evidence": "05:17 '我不会操作。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "공구, 도구",
+     "vi": "dụng cụ, công cụ",
+     "zh": "工具",
+     "en": "tools",
+     "ja": "工具",
+     "evidence": "08:26 '我去拿工具。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "드라이버",
+     "vi": "tua vít",
+     "zh": "螺丝刀",
+     "en": "screwdriver",
+     "ja": "ドライバー",
+     "evidence": "09:05 '给我螺丝刀。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "기계",
+     "vi": "máy móc",
+     "zh": "机器",
+     "en": "machine",
+     "ja": "機械",
+     "evidence": "10:02 '机器出故障了。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "고장",
+     "vi": "sự cố, trục trặc",
+     "zh": "故障",
+     "en": "malfunction, breakdown",
+     "ja": "故障",
+     "evidence": "10:02 '机器出故障了。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "수리, 보수",
+     "vi": "sửa chữa, bảo trì",
+     "zh": "维修",
+     "en": "repair, maintenance",
+     "ja": "修理, メンテナンス",
+     "evidence": "10:25 '需要维修吗？'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "정비원, 수리공",
+     "vi": "thợ sửa, nhân viên bảo trì",
+     "zh": "维修人员",
+     "en": "maintenance personnel",
+     "ja": "修理担当者",
+     "evidence": "10:44 '叫维修人员吧。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "주임, 관리자",
+     "vi": "quản lý, chủ quản",
+     "zh": "主管",
+     "en": "supervisor",
+     "ja": "主任, 管理者",
+     "evidence": "11:06 '我去找主管。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "검사하다, 점검하다",
+     "vi": "kiểm tra",
+     "zh": "检查",
+     "en": "inspect, check",
+     "ja": "検査する, 点検する",
+     "evidence": "11:26 '检查过了吗？'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전원",
+     "vi": "nguồn điện",
+     "zh": "电源",
+     "en": "power supply",
+     "ja": "電源",
+     "evidence": "12:06 '电源关了吗？'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "전원을 끄다",
+     "vi": "tắt nguồn điện",
+     "zh": "关掉电源",
+     "en": "shut off power",
+     "ja": "電源を切る",
+     "evidence": "12:27 '关掉电源再修。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "누전",
+     "vi": "rò điện",
+     "zh": "漏电",
+     "en": "electric leakage",
+     "ja": "漏電",
+     "evidence": "12:50 '小心漏电！'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "미끄럽다",
+     "vi": "trơn",
+     "zh": "滑",
+     "en": "slippery",
+     "ja": "滑る",
+     "evidence": "13:30 '这里很滑，小心。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전모",
+     "vi": "mũ bảo hộ",
+     "zh": "安全帽",
+     "en": "safety helmet, hard hat",
+     "ja": "安全ヘルメット",
+     "evidence": "13:57 '戴好安全帽。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "장갑",
+     "vi": "găng tay, bao tay",
+     "zh": "手套",
+     "en": "gloves",
+     "ja": "手袋",
+     "evidence": "14:19 '戴手套。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "마스크",
+     "vi": "khẩu trang",
+     "zh": "口罩",
+     "en": "face mask",
+     "ja": "マスク",
+     "evidence": "14:36 '戴口罩。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "보안경",
+     "vi": "kính bảo hộ",
+     "zh": "防护眼镜",
+     "en": "safety glasses, goggles",
+     "ja": "保護メガネ",
+     "evidence": "14:56 '戴防护眼镜。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전화",
+     "vi": "giày bảo hộ",
+     "zh": "安全鞋",
+     "en": "safety shoes",
+     "ja": "安全靴",
+     "evidence": "15:17 '穿安全鞋。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "안전벨트, 안전대",
+     "vi": "dây an toàn",
+     "zh": "安全带",
+     "en": "safety belt, harness",
+     "ja": "安全帯",
+     "evidence": "15:37 '系好安全带。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "위험",
+     "vi": "nguy hiểm",
+     "zh": "危险",
+     "en": "danger, hazard",
+     "ja": "危険",
+     "evidence": "16:45 '有危险，不要过去。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "크레인, 기중기",
+     "vi": "cần cẩu",
+     "zh": "吊车",
+     "en": "crane",
+     "ja": "クレーン",
+     "evidence": "17:10 '远离吊车。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "지게차",
+     "vi": "xe nâng",
+     "zh": "叉车",
+     "en": "forklift",
+     "ja": "フォークリフト",
+     "evidence": "17:31 '小心叉车。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "컨베이어 벨트",
+     "vi": "băng chuyền, băng tải",
+     "zh": "输送带",
+     "en": "conveyor belt",
+     "ja": "コンベアベルト",
+     "evidence": "18:11 '输送带启动了。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "흡연 금지",
+     "vi": "cấm hút thuốc",
+     "zh": "禁止吸烟",
+     "en": "no smoking",
+     "ja": "禁煙",
+     "evidence": "19:04 '这里禁止吸烟。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "비상구",
+     "vi": "lối thoát hiểm",
+     "zh": "紧急出口",
+     "en": "emergency exit",
+     "ja": "非常口",
+     "evidence": "19:27 '紧急出口在那里。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "화재",
+     "vi": "hỏa hoạn, cháy",
+     "zh": "火灾",
+     "en": "fire, conflagration",
+     "ja": "火災",
+     "evidence": "19:51 '发生火灾怎么办？'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "소화기",
+     "vi": "bình chữa cháy",
+     "zh": "灭火器",
+     "en": "fire extinguisher",
+     "ja": "消火器",
+     "evidence": "20:15 '拿灭火器灭火。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "구급함",
+     "vi": "hộp sơ cứu",
+     "zh": "急救箱",
+     "en": "first aid kit",
+     "ja": "救急箱",
+     "evidence": "20:38 '哪里有急救箱？'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "부상을 입다",
+     "vi": "bị thương",
+     "zh": "受伤",
+     "en": "get injured",
+     "ja": "怪我をする",
+     "evidence": "21:02 '他受伤了。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "잔업하다, 야근하다",
+     "vi": "tăng ca",
+     "zh": "加班",
+     "en": "work overtime",
+     "ja": "残業する",
+     "evidence": "23:36 '明天要加班吗？'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "구내식당",
+     "vi": "căn tin, nhà ăn",
+     "zh": "食堂",
+     "en": "canteen, cafeteria",
+     "ja": "食堂",
+     "evidence": "24:43 '去食堂吧。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "회의하다",
+     "vi": "họp",
+     "zh": "开会",
+     "en": "hold a meeting",
+     "ja": "会議をする",
+     "evidence": "28:07 '有，三点开会。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "퇴근하다",
+     "vi": "tan ca",
+     "zh": "下班",
+     "en": "get off work",
+     "ja": "退勤する",
+     "evidence": "28:53 '下班了。'",
+     "confusable": "",
+     "confidence": "high"
+    },
+    {
+     "ko": "휴가를 내다, 결근계를 내다",
+     "vi": "xin nghỉ",
+     "zh": "请假",
+     "en": "ask for leave",
+     "ja": "休暇を取る",
+     "evidence": "34:50 '我想请假。'",
+     "confusable": "请假 (qǐngjià) vs 请客 (qǐngkè)",
+     "confidence": "high"
+    }
+   ],
+   "model": "gemini-3.8-flash",
+   "seconds": 87.3
+  }
+ ]
+}
